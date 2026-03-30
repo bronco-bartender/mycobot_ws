@@ -1,0 +1,41 @@
+[0.501s] Invoking command in '/home/lanea/ros2_ws/build/mycobot_280rdkx5_moveit2': AMENT_PREFIX_PATH=/home/lanea/ros2_ws/install/mycobot_description:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/opt/ros/humble PYTHONPATH=/home/lanea/ros2_ws/build/mycobot_description:/home/lanea/ros2_ws/install/mycobot_description/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/cmake --build /home/lanea/ros2_ws/build/mycobot_280rdkx5_moveit2 -- -j12 -l12
+[2.864s] Invoked command in '/home/lanea/ros2_ws/build/mycobot_280rdkx5_moveit2' returned '0': AMENT_PREFIX_PATH=/home/lanea/ros2_ws/install/mycobot_description:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/opt/ros/humble PYTHONPATH=/home/lanea/ros2_ws/build/mycobot_description:/home/lanea/ros2_ws/install/mycobot_description/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/cmake --build /home/lanea/ros2_ws/build/mycobot_280rdkx5_moveit2 -- -j12 -l12
+[2.867s] Invoking command in '/home/lanea/ros2_ws/build/mycobot_280rdkx5_moveit2': AMENT_PREFIX_PATH=/home/lanea/ros2_ws/install/mycobot_description:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/opt/ros/humble PYTHONPATH=/home/lanea/ros2_ws/build/mycobot_description:/home/lanea/ros2_ws/install/mycobot_description/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/cmake --install /home/lanea/ros2_ws/build/mycobot_280rdkx5_moveit2
+[2.872s] -- Install configuration: ""
+[2.872s] -- Execute custom install script
+[2.874s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mycobot_280rdkx5_moveit2/share/ament_index/resource_index/package_run_dependencies/mycobot_280rdkx5_moveit2
+[2.875s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mycobot_280rdkx5_moveit2/share/ament_index/resource_index/parent_prefix_path/mycobot_280rdkx5_moveit2
+[2.875s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mycobot_280rdkx5_moveit2/share/mycobot_280rdkx5_moveit2/environment/ament_prefix_path.sh
+[2.875s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mycobot_280rdkx5_moveit2/share/mycobot_280rdkx5_moveit2/environment/ament_prefix_path.dsv
+[2.876s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mycobot_280rdkx5_moveit2/share/mycobot_280rdkx5_moveit2/environment/path.sh
+[2.876s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mycobot_280rdkx5_moveit2/share/mycobot_280rdkx5_moveit2/environment/path.dsv
+[2.876s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mycobot_280rdkx5_moveit2/share/mycobot_280rdkx5_moveit2/local_setup.bash
+[2.877s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mycobot_280rdkx5_moveit2/share/mycobot_280rdkx5_moveit2/local_setup.sh
+[2.877s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mycobot_280rdkx5_moveit2/share/mycobot_280rdkx5_moveit2/local_setup.zsh
+[2.877s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mycobot_280rdkx5_moveit2/share/mycobot_280rdkx5_moveit2/local_setup.dsv
+[2.877s] -- Symlinking: /home/lanea/ros2_ws/install/mycobot_280rdkx5_moveit2/share/mycobot_280rdkx5_moveit2/package.dsv
+[2.882s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mycobot_280rdkx5_moveit2/share/ament_index/resource_index/packages/mycobot_280rdkx5_moveit2
+[2.883s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mycobot_280rdkx5_moveit2/share/mycobot_280rdkx5_moveit2/cmake/mycobot_280rdkx5_moveit2Config.cmake
+[2.883s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mycobot_280rdkx5_moveit2/share/mycobot_280rdkx5_moveit2/cmake/mycobot_280rdkx5_moveit2Config-version.cmake
+[2.884s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mycobot_280rdkx5_moveit2/share/mycobot_280rdkx5_moveit2/package.xml
+[2.884s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mycobot_280rdkx5_moveit2/share/mycobot_280rdkx5_moveit2/launch/demo.launch.py
+[2.884s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mycobot_280rdkx5_moveit2/share/mycobot_280rdkx5_moveit2/launch/move_group.launch.py
+[2.885s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mycobot_280rdkx5_moveit2/share/mycobot_280rdkx5_moveit2/launch/moveit_rviz.launch.py
+[2.885s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mycobot_280rdkx5_moveit2/share/mycobot_280rdkx5_moveit2/launch/rsp.launch.py
+[2.886s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mycobot_280rdkx5_moveit2/share/mycobot_280rdkx5_moveit2/launch/setup_assistant.launch.py
+[2.886s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mycobot_280rdkx5_moveit2/share/mycobot_280rdkx5_moveit2/launch/spawn_controllers.launch.py
+[2.887s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mycobot_280rdkx5_moveit2/share/mycobot_280rdkx5_moveit2/launch/static_virtual_joint_tfs.launch.py
+[2.887s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mycobot_280rdkx5_moveit2/share/mycobot_280rdkx5_moveit2/launch/warehouse_db.launch.py
+[2.887s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mycobot_280rdkx5_moveit2/share/mycobot_280rdkx5_moveit2/config/firefighter.ros2_control.xacro
+[2.887s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mycobot_280rdkx5_moveit2/share/mycobot_280rdkx5_moveit2/config/firefighter.srdf
+[2.888s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mycobot_280rdkx5_moveit2/share/mycobot_280rdkx5_moveit2/config/firefighter.urdf.xacro
+[2.888s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mycobot_280rdkx5_moveit2/share/mycobot_280rdkx5_moveit2/config/initial_positions.yaml
+[2.888s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mycobot_280rdkx5_moveit2/share/mycobot_280rdkx5_moveit2/config/joint_limits.yaml
+[2.889s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mycobot_280rdkx5_moveit2/share/mycobot_280rdkx5_moveit2/config/kinematics.yaml
+[2.890s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mycobot_280rdkx5_moveit2/share/mycobot_280rdkx5_moveit2/config/moveit.rviz
+[2.890s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mycobot_280rdkx5_moveit2/share/mycobot_280rdkx5_moveit2/config/moveit_controllers.yaml
+[2.890s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mycobot_280rdkx5_moveit2/share/mycobot_280rdkx5_moveit2/config/pilz_cartesian_limits.yaml
+[2.890s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mycobot_280rdkx5_moveit2/share/mycobot_280rdkx5_moveit2/config/ros2_controllers.yaml
+[2.890s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mycobot_280rdkx5_moveit2/share/mycobot_280rdkx5_moveit2/config/sensors_3d.yaml
+[2.890s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mycobot_280rdkx5_moveit2/share/mycobot_280rdkx5_moveit2/.setup_assistant
+[2.958s] Invoked command in '/home/lanea/ros2_ws/build/mycobot_280rdkx5_moveit2' returned '0': AMENT_PREFIX_PATH=/home/lanea/ros2_ws/install/mycobot_description:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/opt/ros/humble PYTHONPATH=/home/lanea/ros2_ws/build/mycobot_description:/home/lanea/ros2_ws/install/mycobot_description/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/cmake --install /home/lanea/ros2_ws/build/mycobot_280rdkx5_moveit2

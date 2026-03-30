@@ -1,0 +1,24 @@
+[3.183s] Invoking command in '/home/lanea/ros2_ws/build/mecharm': AMENT_PREFIX_PATH=/home/lanea/ros2_ws/install/mycobot_description:${AMENT_PREFIX_PATH} PYTHONPATH=/home/lanea/ros2_ws/build/mecharm/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/lanea/ros2_ws/install/mecharm/lib/python3.10/site-packages:/home/lanea/ros2_ws/build/mycobot_description:/home/lanea/ros2_ws/install/mycobot_description/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/lanea/ros2_ws/build/mecharm/build --no-deps symlink_data
+[4.291s] running develop
+[4.850s] running egg_info
+[4.851s] writing mecharm.egg-info/PKG-INFO
+[4.852s] writing dependency_links to mecharm.egg-info/dependency_links.txt
+[4.854s] writing entry points to mecharm.egg-info/entry_points.txt
+[4.855s] writing requirements to mecharm.egg-info/requires.txt
+[4.856s] writing top-level names to mecharm.egg-info/top_level.txt
+[4.864s] reading manifest file 'mecharm.egg-info/SOURCES.txt'
+[4.869s] writing manifest file 'mecharm.egg-info/SOURCES.txt'
+[4.875s] running build_ext
+[4.876s] Creating /home/lanea/ros2_ws/install/mecharm/lib/python3.10/site-packages/mecharm.egg-link (link to .)
+[4.878s] Installing follow_display script to /home/lanea/ros2_ws/install/mecharm/lib/mecharm
+[4.880s] Installing listen_real script to /home/lanea/ros2_ws/install/mecharm/lib/mecharm
+[4.884s] Installing listen_real_of_topic script to /home/lanea/ros2_ws/install/mecharm/lib/mecharm
+[4.884s] Installing listen_real_service script to /home/lanea/ros2_ws/install/mecharm/lib/mecharm
+[4.886s] Installing simple_gui script to /home/lanea/ros2_ws/install/mecharm/lib/mecharm
+[4.887s] Installing slider_control script to /home/lanea/ros2_ws/install/mecharm/lib/mecharm
+[4.887s] Installing slider_control_adaptive_gripper script to /home/lanea/ros2_ws/install/mecharm/lib/mecharm
+[4.889s] Installing teleop_keyboard script to /home/lanea/ros2_ws/install/mecharm/lib/mecharm
+[4.891s] 
+[4.891s] Installed /home/lanea/ros2_ws/build/mecharm
+[4.891s] running symlink_data
+[5.667s] Invoked command in '/home/lanea/ros2_ws/build/mecharm' returned '0': AMENT_PREFIX_PATH=/home/lanea/ros2_ws/install/mycobot_description:${AMENT_PREFIX_PATH} PYTHONPATH=/home/lanea/ros2_ws/build/mecharm/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/lanea/ros2_ws/install/mecharm/lib/python3.10/site-packages:/home/lanea/ros2_ws/build/mycobot_description:/home/lanea/ros2_ws/install/mycobot_description/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/lanea/ros2_ws/build/mecharm/build --no-deps symlink_data

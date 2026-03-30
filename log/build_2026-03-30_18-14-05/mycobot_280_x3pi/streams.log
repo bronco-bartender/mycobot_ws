@@ -1,0 +1,24 @@
+[3.162s] Invoking command in '/home/lanea/ros2_ws/build/mycobot_280_x3pi': AMENT_PREFIX_PATH=/home/lanea/ros2_ws/install/mycobot_description:${AMENT_PREFIX_PATH} PYTHONPATH=/home/lanea/ros2_ws/build/mycobot_280_x3pi/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/lanea/ros2_ws/install/mycobot_280_x3pi/lib/python3.10/site-packages:/home/lanea/ros2_ws/build/mycobot_description:/home/lanea/ros2_ws/install/mycobot_description/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/lanea/ros2_ws/build/mycobot_280_x3pi/build --no-deps symlink_data
+[3.945s] running develop
+[4.300s] running egg_info
+[4.301s] writing mycobot_280_x3pi.egg-info/PKG-INFO
+[4.302s] writing dependency_links to mycobot_280_x3pi.egg-info/dependency_links.txt
+[4.302s] writing entry points to mycobot_280_x3pi.egg-info/entry_points.txt
+[4.302s] writing requirements to mycobot_280_x3pi.egg-info/requires.txt
+[4.302s] writing top-level names to mycobot_280_x3pi.egg-info/top_level.txt
+[4.307s] reading manifest file 'mycobot_280_x3pi.egg-info/SOURCES.txt'
+[4.309s] writing manifest file 'mycobot_280_x3pi.egg-info/SOURCES.txt'
+[4.312s] running build_ext
+[4.312s] Creating /home/lanea/ros2_ws/install/mycobot_280_x3pi/lib/python3.10/site-packages/mycobot-280-x3pi.egg-link (link to .)
+[4.314s] Installing camera_display script to /home/lanea/ros2_ws/install/mycobot_280_x3pi/lib/mycobot_280_x3pi
+[4.315s] Installing follow_display script to /home/lanea/ros2_ws/install/mycobot_280_x3pi/lib/mycobot_280_x3pi
+[4.316s] Installing listen_real script to /home/lanea/ros2_ws/install/mycobot_280_x3pi/lib/mycobot_280_x3pi
+[4.316s] Installing listen_real_of_topic script to /home/lanea/ros2_ws/install/mycobot_280_x3pi/lib/mycobot_280_x3pi
+[4.317s] Installing opencv_camera script to /home/lanea/ros2_ws/install/mycobot_280_x3pi/lib/mycobot_280_x3pi
+[4.318s] Installing simple_gui script to /home/lanea/ros2_ws/install/mycobot_280_x3pi/lib/mycobot_280_x3pi
+[4.318s] Installing slider_control script to /home/lanea/ros2_ws/install/mycobot_280_x3pi/lib/mycobot_280_x3pi
+[4.320s] Installing teleop_keyboard script to /home/lanea/ros2_ws/install/mycobot_280_x3pi/lib/mycobot_280_x3pi
+[4.321s] 
+[4.322s] Installed /home/lanea/ros2_ws/build/mycobot_280_x3pi
+[4.322s] running symlink_data
+[6.336s] Invoked command in '/home/lanea/ros2_ws/build/mycobot_280_x3pi' returned '0': AMENT_PREFIX_PATH=/home/lanea/ros2_ws/install/mycobot_description:${AMENT_PREFIX_PATH} PYTHONPATH=/home/lanea/ros2_ws/build/mycobot_280_x3pi/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/lanea/ros2_ws/install/mycobot_280_x3pi/lib/python3.10/site-packages:/home/lanea/ros2_ws/build/mycobot_description:/home/lanea/ros2_ws/install/mycobot_description/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/lanea/ros2_ws/build/mycobot_280_x3pi/build --no-deps symlink_data

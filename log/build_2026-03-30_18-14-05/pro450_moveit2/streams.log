@@ -1,0 +1,40 @@
+[0.726s] Invoking command in '/home/lanea/ros2_ws/build/pro450_moveit2': AMENT_PREFIX_PATH=/home/lanea/ros2_ws/install/mycobot_description:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/opt/ros/humble PYTHONPATH=/home/lanea/ros2_ws/build/mycobot_description:/home/lanea/ros2_ws/install/mycobot_description/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/cmake --build /home/lanea/ros2_ws/build/pro450_moveit2 -- -j12 -l12
+[1.409s] Invoked command in '/home/lanea/ros2_ws/build/pro450_moveit2' returned '0': AMENT_PREFIX_PATH=/home/lanea/ros2_ws/install/mycobot_description:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/opt/ros/humble PYTHONPATH=/home/lanea/ros2_ws/build/mycobot_description:/home/lanea/ros2_ws/install/mycobot_description/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/cmake --build /home/lanea/ros2_ws/build/pro450_moveit2 -- -j12 -l12
+[1.411s] Invoking command in '/home/lanea/ros2_ws/build/pro450_moveit2': AMENT_PREFIX_PATH=/home/lanea/ros2_ws/install/mycobot_description:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/opt/ros/humble PYTHONPATH=/home/lanea/ros2_ws/build/mycobot_description:/home/lanea/ros2_ws/install/mycobot_description/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/cmake --install /home/lanea/ros2_ws/build/pro450_moveit2
+[1.529s] -- Install configuration: ""
+[1.529s] -- Execute custom install script
+[1.530s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/pro450_moveit2/share/ament_index/resource_index/package_run_dependencies/pro450_moveit2
+[1.530s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/pro450_moveit2/share/ament_index/resource_index/parent_prefix_path/pro450_moveit2
+[1.531s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/pro450_moveit2/share/pro450_moveit2/environment/ament_prefix_path.sh
+[1.531s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/pro450_moveit2/share/pro450_moveit2/environment/ament_prefix_path.dsv
+[1.531s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/pro450_moveit2/share/pro450_moveit2/environment/path.sh
+[1.531s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/pro450_moveit2/share/pro450_moveit2/environment/path.dsv
+[1.533s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/pro450_moveit2/share/pro450_moveit2/local_setup.bash
+[1.533s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/pro450_moveit2/share/pro450_moveit2/local_setup.sh
+[1.534s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/pro450_moveit2/share/pro450_moveit2/local_setup.zsh
+[1.536s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/pro450_moveit2/share/pro450_moveit2/local_setup.dsv
+[1.536s] -- Symlinking: /home/lanea/ros2_ws/install/pro450_moveit2/share/pro450_moveit2/package.dsv
+[1.537s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/pro450_moveit2/share/ament_index/resource_index/packages/pro450_moveit2
+[1.537s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/pro450_moveit2/share/pro450_moveit2/cmake/pro450_moveit2Config.cmake
+[1.537s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/pro450_moveit2/share/pro450_moveit2/cmake/pro450_moveit2Config-version.cmake
+[1.537s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/pro450_moveit2/share/pro450_moveit2/package.xml
+[1.537s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/pro450_moveit2/share/pro450_moveit2/launch/demo.launch.py
+[1.537s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/pro450_moveit2/share/pro450_moveit2/launch/move_group.launch.py
+[1.537s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/pro450_moveit2/share/pro450_moveit2/launch/moveit_rviz.launch.py
+[1.538s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/pro450_moveit2/share/pro450_moveit2/launch/rsp.launch.py
+[1.538s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/pro450_moveit2/share/pro450_moveit2/launch/setup_assistant.launch.py
+[1.538s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/pro450_moveit2/share/pro450_moveit2/launch/spawn_controllers.launch.py
+[1.538s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/pro450_moveit2/share/pro450_moveit2/launch/static_virtual_joint_tfs.launch.py
+[1.538s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/pro450_moveit2/share/pro450_moveit2/launch/warehouse_db.launch.py
+[1.538s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/pro450_moveit2/share/pro450_moveit2/config/firefighter.ros2_control.xacro
+[1.539s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/pro450_moveit2/share/pro450_moveit2/config/firefighter.srdf
+[1.546s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/pro450_moveit2/share/pro450_moveit2/config/firefighter.urdf.xacro
+[1.546s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/pro450_moveit2/share/pro450_moveit2/config/initial_positions.yaml
+[1.546s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/pro450_moveit2/share/pro450_moveit2/config/joint_limits.yaml
+[1.547s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/pro450_moveit2/share/pro450_moveit2/config/kinematics.yaml
+[1.547s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/pro450_moveit2/share/pro450_moveit2/config/moveit.rviz
+[1.547s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/pro450_moveit2/share/pro450_moveit2/config/moveit_controllers.yaml
+[1.547s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/pro450_moveit2/share/pro450_moveit2/config/pilz_cartesian_limits.yaml
+[1.547s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/pro450_moveit2/share/pro450_moveit2/config/ros2_controllers.yaml
+[1.548s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/pro450_moveit2/share/pro450_moveit2/.setup_assistant
+[1.552s] Invoked command in '/home/lanea/ros2_ws/build/pro450_moveit2' returned '0': AMENT_PREFIX_PATH=/home/lanea/ros2_ws/install/mycobot_description:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/opt/ros/humble PYTHONPATH=/home/lanea/ros2_ws/build/mycobot_description:/home/lanea/ros2_ws/install/mycobot_description/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/cmake --install /home/lanea/ros2_ws/build/pro450_moveit2

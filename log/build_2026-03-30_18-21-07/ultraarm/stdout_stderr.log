@@ -1,0 +1,15 @@
+running develop
+running egg_info
+writing ultraarm.egg-info/PKG-INFO
+writing dependency_links to ultraarm.egg-info/dependency_links.txt
+writing entry points to ultraarm.egg-info/entry_points.txt
+writing requirements to ultraarm.egg-info/requires.txt
+writing top-level names to ultraarm.egg-info/top_level.txt
+reading manifest file 'ultraarm.egg-info/SOURCES.txt'
+writing manifest file 'ultraarm.egg-info/SOURCES.txt'
+running build_ext
+Creating /home/lanea/ros2_ws/install/ultraarm/lib/python3.10/site-packages/ultraarm.egg-link (link to .)
+Installing slider_control script to /home/lanea/ros2_ws/install/ultraarm/lib/ultraarm
+
+Installed /home/lanea/ros2_ws/build/ultraarm
+running symlink_data

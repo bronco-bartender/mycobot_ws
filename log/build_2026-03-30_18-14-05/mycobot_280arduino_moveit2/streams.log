@@ -1,0 +1,40 @@
+[0.481s] Invoking command in '/home/lanea/ros2_ws/build/mycobot_280arduino_moveit2': AMENT_PREFIX_PATH=/home/lanea/ros2_ws/install/mycobot_description:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/opt/ros/humble PYTHONPATH=/home/lanea/ros2_ws/build/mycobot_description:/home/lanea/ros2_ws/install/mycobot_description/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/cmake --build /home/lanea/ros2_ws/build/mycobot_280arduino_moveit2 -- -j12 -l12
+[2.132s] Invoked command in '/home/lanea/ros2_ws/build/mycobot_280arduino_moveit2' returned '0': AMENT_PREFIX_PATH=/home/lanea/ros2_ws/install/mycobot_description:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/opt/ros/humble PYTHONPATH=/home/lanea/ros2_ws/build/mycobot_description:/home/lanea/ros2_ws/install/mycobot_description/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/cmake --build /home/lanea/ros2_ws/build/mycobot_280arduino_moveit2 -- -j12 -l12
+[2.132s] Invoking command in '/home/lanea/ros2_ws/build/mycobot_280arduino_moveit2': AMENT_PREFIX_PATH=/home/lanea/ros2_ws/install/mycobot_description:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/opt/ros/humble PYTHONPATH=/home/lanea/ros2_ws/build/mycobot_description:/home/lanea/ros2_ws/install/mycobot_description/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/cmake --install /home/lanea/ros2_ws/build/mycobot_280arduino_moveit2
+[2.180s] -- Install configuration: ""
+[2.184s] -- Execute custom install script
+[2.186s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mycobot_280arduino_moveit2/share/ament_index/resource_index/package_run_dependencies/mycobot_280arduino_moveit2
+[2.186s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mycobot_280arduino_moveit2/share/ament_index/resource_index/parent_prefix_path/mycobot_280arduino_moveit2
+[2.187s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mycobot_280arduino_moveit2/share/mycobot_280arduino_moveit2/environment/ament_prefix_path.sh
+[2.187s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mycobot_280arduino_moveit2/share/mycobot_280arduino_moveit2/environment/ament_prefix_path.dsv
+[2.187s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mycobot_280arduino_moveit2/share/mycobot_280arduino_moveit2/environment/path.sh
+[2.188s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mycobot_280arduino_moveit2/share/mycobot_280arduino_moveit2/environment/path.dsv
+[2.189s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mycobot_280arduino_moveit2/share/mycobot_280arduino_moveit2/local_setup.bash
+[2.189s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mycobot_280arduino_moveit2/share/mycobot_280arduino_moveit2/local_setup.sh
+[2.189s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mycobot_280arduino_moveit2/share/mycobot_280arduino_moveit2/local_setup.zsh
+[2.189s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mycobot_280arduino_moveit2/share/mycobot_280arduino_moveit2/local_setup.dsv
+[2.189s] -- Symlinking: /home/lanea/ros2_ws/install/mycobot_280arduino_moveit2/share/mycobot_280arduino_moveit2/package.dsv
+[2.192s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mycobot_280arduino_moveit2/share/ament_index/resource_index/packages/mycobot_280arduino_moveit2
+[2.194s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mycobot_280arduino_moveit2/share/mycobot_280arduino_moveit2/cmake/mycobot_280arduino_moveit2Config.cmake
+[2.195s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mycobot_280arduino_moveit2/share/mycobot_280arduino_moveit2/cmake/mycobot_280arduino_moveit2Config-version.cmake
+[2.196s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mycobot_280arduino_moveit2/share/mycobot_280arduino_moveit2/package.xml
+[2.197s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mycobot_280arduino_moveit2/share/mycobot_280arduino_moveit2/launch/demo.launch.py
+[2.197s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mycobot_280arduino_moveit2/share/mycobot_280arduino_moveit2/launch/move_group.launch.py
+[2.197s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mycobot_280arduino_moveit2/share/mycobot_280arduino_moveit2/launch/moveit_rviz.launch.py
+[2.197s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mycobot_280arduino_moveit2/share/mycobot_280arduino_moveit2/launch/rsp.launch.py
+[2.202s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mycobot_280arduino_moveit2/share/mycobot_280arduino_moveit2/launch/setup_assistant.launch.py
+[2.203s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mycobot_280arduino_moveit2/share/mycobot_280arduino_moveit2/launch/spawn_controllers.launch.py
+[2.205s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mycobot_280arduino_moveit2/share/mycobot_280arduino_moveit2/launch/static_virtual_joint_tfs.launch.py
+[2.207s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mycobot_280arduino_moveit2/share/mycobot_280arduino_moveit2/launch/warehouse_db.launch.py
+[2.212s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mycobot_280arduino_moveit2/share/mycobot_280arduino_moveit2/config/firefighter.ros2_control.xacro
+[2.213s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mycobot_280arduino_moveit2/share/mycobot_280arduino_moveit2/config/firefighter.srdf
+[2.213s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mycobot_280arduino_moveit2/share/mycobot_280arduino_moveit2/config/firefighter.urdf.xacro
+[2.213s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mycobot_280arduino_moveit2/share/mycobot_280arduino_moveit2/config/initial_positions.yaml
+[2.213s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mycobot_280arduino_moveit2/share/mycobot_280arduino_moveit2/config/joint_limits.yaml
+[2.214s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mycobot_280arduino_moveit2/share/mycobot_280arduino_moveit2/config/kinematics.yaml
+[2.214s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mycobot_280arduino_moveit2/share/mycobot_280arduino_moveit2/config/moveit.rviz
+[2.214s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mycobot_280arduino_moveit2/share/mycobot_280arduino_moveit2/config/moveit_controllers.yaml
+[2.214s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mycobot_280arduino_moveit2/share/mycobot_280arduino_moveit2/config/pilz_cartesian_limits.yaml
+[2.217s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mycobot_280arduino_moveit2/share/mycobot_280arduino_moveit2/config/ros2_controllers.yaml
+[2.217s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mycobot_280arduino_moveit2/share/mycobot_280arduino_moveit2/.setup_assistant
+[2.543s] Invoked command in '/home/lanea/ros2_ws/build/mycobot_280arduino_moveit2' returned '0': AMENT_PREFIX_PATH=/home/lanea/ros2_ws/install/mycobot_description:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/opt/ros/humble PYTHONPATH=/home/lanea/ros2_ws/build/mycobot_description:/home/lanea/ros2_ws/install/mycobot_description/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/cmake --install /home/lanea/ros2_ws/build/mycobot_280arduino_moveit2

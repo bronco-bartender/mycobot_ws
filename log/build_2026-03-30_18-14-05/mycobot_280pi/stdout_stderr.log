@@ -1,0 +1,24 @@
+running develop
+running egg_info
+writing mycobot_280pi.egg-info/PKG-INFO
+writing dependency_links to mycobot_280pi.egg-info/dependency_links.txt
+writing entry points to mycobot_280pi.egg-info/entry_points.txt
+writing requirements to mycobot_280pi.egg-info/requires.txt
+writing top-level names to mycobot_280pi.egg-info/top_level.txt
+reading manifest file 'mycobot_280pi.egg-info/SOURCES.txt'
+writing manifest file 'mycobot_280pi.egg-info/SOURCES.txt'
+running build_ext
+Creating /home/lanea/ros2_ws/install/mycobot_280pi/lib/python3.10/site-packages/mycobot-280pi.egg-link (link to .)
+Installing camera_display script to /home/lanea/ros2_ws/install/mycobot_280pi/lib/mycobot_280pi
+Installing follow_display script to /home/lanea/ros2_ws/install/mycobot_280pi/lib/mycobot_280pi
+Installing listen_real script to /home/lanea/ros2_ws/install/mycobot_280pi/lib/mycobot_280pi
+Installing listen_real_of_topic script to /home/lanea/ros2_ws/install/mycobot_280pi/lib/mycobot_280pi
+Installing listen_real_service script to /home/lanea/ros2_ws/install/mycobot_280pi/lib/mycobot_280pi
+Installing opencv_camera script to /home/lanea/ros2_ws/install/mycobot_280pi/lib/mycobot_280pi
+Installing simple_gui script to /home/lanea/ros2_ws/install/mycobot_280pi/lib/mycobot_280pi
+Installing slider_control script to /home/lanea/ros2_ws/install/mycobot_280pi/lib/mycobot_280pi
+Installing slider_control_adaptive_gripper script to /home/lanea/ros2_ws/install/mycobot_280pi/lib/mycobot_280pi
+Installing teleop_keyboard script to /home/lanea/ros2_ws/install/mycobot_280pi/lib/mycobot_280pi
+
+Installed /home/lanea/ros2_ws/build/mycobot_280pi
+running symlink_data
