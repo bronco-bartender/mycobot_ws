@@ -1,0 +1,65 @@
+[2.740s] Invoking command in '/home/lanea/ros2_ws/build/mycobot_280_rdkx5': AMENT_PREFIX_PATH=/home/lanea/ros2_ws/install/mycobot_communication:/home/lanea/ros2_ws/install/mycobot_interfaces:/home/lanea/ros2_ws/install/mycobot_description:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/lanea/ros2_ws/install/mycobot_interfaces LD_LIBRARY_PATH=/home/lanea/ros2_ws/install/mycobot_interfaces/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/lanea/ros2_ws/build/mycobot_280_rdkx5/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/lanea/ros2_ws/install/mycobot_280_rdkx5/lib/python3.10/site-packages:/home/lanea/ros2_ws/install/mycobot_communication/lib/python3.10/site-packages:/home/lanea/ros2_ws/install/mycobot_interfaces/local/lib/python3.10/dist-packages:/home/lanea/ros2_ws/install/mycobot_description/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --uninstall --editable --build-directory /home/lanea/ros2_ws/build/mycobot_280_rdkx5/build
+[3.131s] running develop
+[3.390s] Removing /home/lanea/ros2_ws/install/mycobot_280_rdkx5/lib/python3.10/site-packages/mycobot-280-rdkx5.egg-link (link to .)
+[3.461s] Invoked command in '/home/lanea/ros2_ws/build/mycobot_280_rdkx5' returned '0': AMENT_PREFIX_PATH=/home/lanea/ros2_ws/install/mycobot_communication:/home/lanea/ros2_ws/install/mycobot_interfaces:/home/lanea/ros2_ws/install/mycobot_description:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/lanea/ros2_ws/install/mycobot_interfaces LD_LIBRARY_PATH=/home/lanea/ros2_ws/install/mycobot_interfaces/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/lanea/ros2_ws/build/mycobot_280_rdkx5/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/lanea/ros2_ws/install/mycobot_280_rdkx5/lib/python3.10/site-packages:/home/lanea/ros2_ws/install/mycobot_communication/lib/python3.10/site-packages:/home/lanea/ros2_ws/install/mycobot_interfaces/local/lib/python3.10/dist-packages:/home/lanea/ros2_ws/install/mycobot_description/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --uninstall --editable --build-directory /home/lanea/ros2_ws/build/mycobot_280_rdkx5/build
+[3.467s] Invoking command in '/home/lanea/ros2_ws/src/mycobot_ros2/mycobot_280/mycobot_280_rdkx5': AMENT_PREFIX_PATH=/home/lanea/ros2_ws/install/mycobot_communication:/home/lanea/ros2_ws/install/mycobot_interfaces:/home/lanea/ros2_ws/install/mycobot_description:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/lanea/ros2_ws/install/mycobot_interfaces LD_LIBRARY_PATH=/home/lanea/ros2_ws/install/mycobot_interfaces/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/lanea/ros2_ws/build/mycobot_280_rdkx5/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/lanea/ros2_ws/install/mycobot_280_rdkx5/lib/python3.10/site-packages:/home/lanea/ros2_ws/install/mycobot_communication/lib/python3.10/site-packages:/home/lanea/ros2_ws/install/mycobot_interfaces/local/lib/python3.10/dist-packages:/home/lanea/ros2_ws/install/mycobot_description/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../../../build/mycobot_280_rdkx5 build --build-base /home/lanea/ros2_ws/build/mycobot_280_rdkx5/build install --record /home/lanea/ros2_ws/build/mycobot_280_rdkx5/install.log --single-version-externally-managed install_data --force
+[3.781s] running egg_info
+[3.781s] writing ../../../../build/mycobot_280_rdkx5/mycobot_280_rdkx5.egg-info/PKG-INFO
+[3.782s] writing dependency_links to ../../../../build/mycobot_280_rdkx5/mycobot_280_rdkx5.egg-info/dependency_links.txt
+[3.782s] writing entry points to ../../../../build/mycobot_280_rdkx5/mycobot_280_rdkx5.egg-info/entry_points.txt
+[3.783s] writing requirements to ../../../../build/mycobot_280_rdkx5/mycobot_280_rdkx5.egg-info/requires.txt
+[3.783s] writing top-level names to ../../../../build/mycobot_280_rdkx5/mycobot_280_rdkx5.egg-info/top_level.txt
+[3.786s] reading manifest file '../../../../build/mycobot_280_rdkx5/mycobot_280_rdkx5.egg-info/SOURCES.txt'
+[3.787s] adding license file 'LICENSE'
+[3.788s] writing manifest file '../../../../build/mycobot_280_rdkx5/mycobot_280_rdkx5.egg-info/SOURCES.txt'
+[3.788s] running build
+[3.788s] running build_py
+[3.789s] creating /home/lanea/ros2_ws/build/mycobot_280_rdkx5/build
+[3.789s] creating /home/lanea/ros2_ws/build/mycobot_280_rdkx5/build/lib
+[3.790s] creating /home/lanea/ros2_ws/build/mycobot_280_rdkx5/build/lib/mycobot_280_rdkx5
+[3.790s] copying mycobot_280_rdkx5/__init__.py -> /home/lanea/ros2_ws/build/mycobot_280_rdkx5/build/lib/mycobot_280_rdkx5
+[3.790s] copying mycobot_280_rdkx5/slider_control.py -> /home/lanea/ros2_ws/build/mycobot_280_rdkx5/build/lib/mycobot_280_rdkx5
+[3.790s] copying mycobot_280_rdkx5/simple_gui.py -> /home/lanea/ros2_ws/build/mycobot_280_rdkx5/build/lib/mycobot_280_rdkx5
+[3.791s] copying mycobot_280_rdkx5/teleop_keyboard.py -> /home/lanea/ros2_ws/build/mycobot_280_rdkx5/build/lib/mycobot_280_rdkx5
+[3.792s] copying mycobot_280_rdkx5/follow_display.py -> /home/lanea/ros2_ws/build/mycobot_280_rdkx5/build/lib/mycobot_280_rdkx5
+[3.792s] copying mycobot_280_rdkx5/slider_control_adaptive_gripper.py -> /home/lanea/ros2_ws/build/mycobot_280_rdkx5/build/lib/mycobot_280_rdkx5
+[3.793s] copying mycobot_280_rdkx5/listen_real.py -> /home/lanea/ros2_ws/build/mycobot_280_rdkx5/build/lib/mycobot_280_rdkx5
+[3.794s] running install
+[3.795s] running install_lib
+[3.796s] creating /home/lanea/ros2_ws/install/mycobot_280_rdkx5/lib/python3.10/site-packages/mycobot_280_rdkx5
+[3.796s] copying /home/lanea/ros2_ws/build/mycobot_280_rdkx5/build/lib/mycobot_280_rdkx5/__init__.py -> /home/lanea/ros2_ws/install/mycobot_280_rdkx5/lib/python3.10/site-packages/mycobot_280_rdkx5
+[3.797s] copying /home/lanea/ros2_ws/build/mycobot_280_rdkx5/build/lib/mycobot_280_rdkx5/slider_control.py -> /home/lanea/ros2_ws/install/mycobot_280_rdkx5/lib/python3.10/site-packages/mycobot_280_rdkx5
+[3.797s] copying /home/lanea/ros2_ws/build/mycobot_280_rdkx5/build/lib/mycobot_280_rdkx5/simple_gui.py -> /home/lanea/ros2_ws/install/mycobot_280_rdkx5/lib/python3.10/site-packages/mycobot_280_rdkx5
+[3.798s] copying /home/lanea/ros2_ws/build/mycobot_280_rdkx5/build/lib/mycobot_280_rdkx5/teleop_keyboard.py -> /home/lanea/ros2_ws/install/mycobot_280_rdkx5/lib/python3.10/site-packages/mycobot_280_rdkx5
+[3.798s] copying /home/lanea/ros2_ws/build/mycobot_280_rdkx5/build/lib/mycobot_280_rdkx5/follow_display.py -> /home/lanea/ros2_ws/install/mycobot_280_rdkx5/lib/python3.10/site-packages/mycobot_280_rdkx5
+[3.799s] copying /home/lanea/ros2_ws/build/mycobot_280_rdkx5/build/lib/mycobot_280_rdkx5/slider_control_adaptive_gripper.py -> /home/lanea/ros2_ws/install/mycobot_280_rdkx5/lib/python3.10/site-packages/mycobot_280_rdkx5
+[3.799s] copying /home/lanea/ros2_ws/build/mycobot_280_rdkx5/build/lib/mycobot_280_rdkx5/listen_real.py -> /home/lanea/ros2_ws/install/mycobot_280_rdkx5/lib/python3.10/site-packages/mycobot_280_rdkx5
+[3.800s] byte-compiling /home/lanea/ros2_ws/install/mycobot_280_rdkx5/lib/python3.10/site-packages/mycobot_280_rdkx5/__init__.py to __init__.cpython-310.pyc
+[3.801s] byte-compiling /home/lanea/ros2_ws/install/mycobot_280_rdkx5/lib/python3.10/site-packages/mycobot_280_rdkx5/slider_control.py to slider_control.cpython-310.pyc
+[3.802s] byte-compiling /home/lanea/ros2_ws/install/mycobot_280_rdkx5/lib/python3.10/site-packages/mycobot_280_rdkx5/simple_gui.py to simple_gui.cpython-310.pyc
+[3.808s] byte-compiling /home/lanea/ros2_ws/install/mycobot_280_rdkx5/lib/python3.10/site-packages/mycobot_280_rdkx5/teleop_keyboard.py to teleop_keyboard.cpython-310.pyc
+[3.810s] byte-compiling /home/lanea/ros2_ws/install/mycobot_280_rdkx5/lib/python3.10/site-packages/mycobot_280_rdkx5/follow_display.py to follow_display.cpython-310.pyc
+[3.812s] byte-compiling /home/lanea/ros2_ws/install/mycobot_280_rdkx5/lib/python3.10/site-packages/mycobot_280_rdkx5/slider_control_adaptive_gripper.py to slider_control_adaptive_gripper.cpython-310.pyc
+[3.812s] byte-compiling /home/lanea/ros2_ws/install/mycobot_280_rdkx5/lib/python3.10/site-packages/mycobot_280_rdkx5/listen_real.py to listen_real.cpython-310.pyc
+[3.814s] running install_data
+[3.814s] copying resource/mycobot_280_rdkx5 -> /home/lanea/ros2_ws/install/mycobot_280_rdkx5/share/ament_index/resource_index/packages
+[3.815s] copying package.xml -> /home/lanea/ros2_ws/install/mycobot_280_rdkx5/share/mycobot_280_rdkx5
+[3.815s] copying launch/test.launch.py -> /home/lanea/ros2_ws/install/mycobot_280_rdkx5/share/mycobot_280_rdkx5/launch
+[3.816s] copying launch/simple_gui.launch.py -> /home/lanea/ros2_ws/install/mycobot_280_rdkx5/share/mycobot_280_rdkx5/launch
+[3.816s] copying launch/slider_control.launch.py -> /home/lanea/ros2_ws/install/mycobot_280_rdkx5/share/mycobot_280_rdkx5/launch
+[3.817s] copying launch/mycobot_follow.launch.py -> /home/lanea/ros2_ws/install/mycobot_280_rdkx5/share/mycobot_280_rdkx5/launch
+[3.818s] copying launch/slider_control_adaptive_gripper.launch.py -> /home/lanea/ros2_ws/install/mycobot_280_rdkx5/share/mycobot_280_rdkx5/launch
+[3.819s] copying launch/teleop_keyboard.launch.py -> /home/lanea/ros2_ws/install/mycobot_280_rdkx5/share/mycobot_280_rdkx5/launch
+[3.820s] copying launch/test_adaptive_gripper.launch.py -> /home/lanea/ros2_ws/install/mycobot_280_rdkx5/share/mycobot_280_rdkx5/launch
+[3.821s] copying config/mycobot_280_rdkx5.rviz -> /home/lanea/ros2_ws/install/mycobot_280_rdkx5/share/mycobot_280_rdkx5/config
+[3.822s] running install_egg_info
+[3.825s] Copying ../../../../build/mycobot_280_rdkx5/mycobot_280_rdkx5.egg-info to /home/lanea/ros2_ws/install/mycobot_280_rdkx5/lib/python3.10/site-packages/mycobot_280_rdkx5-0.0.0-py3.10.egg-info
+[3.826s] running install_scripts
+[3.853s] Installing follow_display script to /home/lanea/ros2_ws/install/mycobot_280_rdkx5/lib/mycobot_280_rdkx5
+[3.853s] Installing listen_real script to /home/lanea/ros2_ws/install/mycobot_280_rdkx5/lib/mycobot_280_rdkx5
+[3.853s] Installing simple_gui script to /home/lanea/ros2_ws/install/mycobot_280_rdkx5/lib/mycobot_280_rdkx5
+[3.854s] Installing slider_control script to /home/lanea/ros2_ws/install/mycobot_280_rdkx5/lib/mycobot_280_rdkx5
+[3.854s] Installing slider_control_adaptive_gripper script to /home/lanea/ros2_ws/install/mycobot_280_rdkx5/lib/mycobot_280_rdkx5
+[3.854s] Installing teleop_keyboard script to /home/lanea/ros2_ws/install/mycobot_280_rdkx5/lib/mycobot_280_rdkx5
+[3.855s] writing list of installed files to '/home/lanea/ros2_ws/build/mycobot_280_rdkx5/install.log'
+[3.886s] Invoked command in '/home/lanea/ros2_ws/src/mycobot_ros2/mycobot_280/mycobot_280_rdkx5' returned '0': AMENT_PREFIX_PATH=/home/lanea/ros2_ws/install/mycobot_communication:/home/lanea/ros2_ws/install/mycobot_interfaces:/home/lanea/ros2_ws/install/mycobot_description:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/lanea/ros2_ws/install/mycobot_interfaces LD_LIBRARY_PATH=/home/lanea/ros2_ws/install/mycobot_interfaces/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/lanea/ros2_ws/build/mycobot_280_rdkx5/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/lanea/ros2_ws/install/mycobot_280_rdkx5/lib/python3.10/site-packages:/home/lanea/ros2_ws/install/mycobot_communication/lib/python3.10/site-packages:/home/lanea/ros2_ws/install/mycobot_interfaces/local/lib/python3.10/dist-packages:/home/lanea/ros2_ws/install/mycobot_description/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../../../build/mycobot_280_rdkx5 build --build-base /home/lanea/ros2_ws/build/mycobot_280_rdkx5/build install --record /home/lanea/ros2_ws/build/mycobot_280_rdkx5/install.log --single-version-externally-managed install_data --force

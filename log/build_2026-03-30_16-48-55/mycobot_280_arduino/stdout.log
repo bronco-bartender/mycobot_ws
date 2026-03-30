@@ -1,0 +1,36 @@
+running develop
+running egg_info
+writing mycobot_280_arduino.egg-info/PKG-INFO
+writing dependency_links to mycobot_280_arduino.egg-info/dependency_links.txt
+writing entry points to mycobot_280_arduino.egg-info/entry_points.txt
+writing requirements to mycobot_280_arduino.egg-info/requires.txt
+writing top-level names to mycobot_280_arduino.egg-info/top_level.txt
+reading manifest file 'mycobot_280_arduino.egg-info/SOURCES.txt'
+writing manifest file 'mycobot_280_arduino.egg-info/SOURCES.txt'
+running build_ext
+Creating /home/lanea/ros2_ws/install/mycobot_280_arduino/lib/python3.10/site-packages/mycobot-280-arduino.egg-link (link to .)
+Installing camera_display script to /home/lanea/ros2_ws/install/mycobot_280_arduino/lib/mycobot_280_arduino
+Installing detect_marker script to /home/lanea/ros2_ws/install/mycobot_280_arduino/lib/mycobot_280_arduino
+Installing follow_display script to /home/lanea/ros2_ws/install/mycobot_280_arduino/lib/mycobot_280_arduino
+Installing following_marker script to /home/lanea/ros2_ws/install/mycobot_280_arduino/lib/mycobot_280_arduino
+Installing listen_real script to /home/lanea/ros2_ws/install/mycobot_280_arduino/lib/mycobot_280_arduino
+Installing listen_real_of_topic script to /home/lanea/ros2_ws/install/mycobot_280_arduino/lib/mycobot_280_arduino
+Installing listen_real_service script to /home/lanea/ros2_ws/install/mycobot_280_arduino/lib/mycobot_280_arduino
+Installing opencv_camera script to /home/lanea/ros2_ws/install/mycobot_280_arduino/lib/mycobot_280_arduino
+Installing simple_gui script to /home/lanea/ros2_ws/install/mycobot_280_arduino/lib/mycobot_280_arduino
+Installing slider_control script to /home/lanea/ros2_ws/install/mycobot_280_arduino/lib/mycobot_280_arduino
+Installing slider_control_adaptive_gripper script to /home/lanea/ros2_ws/install/mycobot_280_arduino/lib/mycobot_280_arduino
+Installing teleop_keyboard script to /home/lanea/ros2_ws/install/mycobot_280_arduino/lib/mycobot_280_arduino
+
+Installed /home/lanea/ros2_ws/build/mycobot_280_arduino
+running symlink_data
+symbolically linking /home/lanea/ros2_ws/build/mycobot_280_arduino/resource/mycobot_280_arduino -> /home/lanea/ros2_ws/install/mycobot_280_arduino/share/ament_index/resource_index/packages
+symbolically linking /home/lanea/ros2_ws/build/mycobot_280_arduino/package.xml -> /home/lanea/ros2_ws/install/mycobot_280_arduino/share/mycobot_280_arduino
+symbolically linking /home/lanea/ros2_ws/build/mycobot_280_arduino/launch/test.launch.py -> /home/lanea/ros2_ws/install/mycobot_280_arduino/share/mycobot_280_arduino/launch
+symbolically linking /home/lanea/ros2_ws/build/mycobot_280_arduino/launch/simple_gui.launch.py -> /home/lanea/ros2_ws/install/mycobot_280_arduino/share/mycobot_280_arduino/launch
+symbolically linking /home/lanea/ros2_ws/build/mycobot_280_arduino/launch/slider_control.launch.py -> /home/lanea/ros2_ws/install/mycobot_280_arduino/share/mycobot_280_arduino/launch
+symbolically linking /home/lanea/ros2_ws/build/mycobot_280_arduino/launch/mycobot_follow.launch.py -> /home/lanea/ros2_ws/install/mycobot_280_arduino/share/mycobot_280_arduino/launch
+symbolically linking /home/lanea/ros2_ws/build/mycobot_280_arduino/launch/test_gripper.launch.py -> /home/lanea/ros2_ws/install/mycobot_280_arduino/share/mycobot_280_arduino/launch
+symbolically linking /home/lanea/ros2_ws/build/mycobot_280_arduino/launch/slider_control_adaptive_gripper.launch.py -> /home/lanea/ros2_ws/install/mycobot_280_arduino/share/mycobot_280_arduino/launch
+symbolically linking /home/lanea/ros2_ws/build/mycobot_280_arduino/launch/teleop_keyboard.launch.py -> /home/lanea/ros2_ws/install/mycobot_280_arduino/share/mycobot_280_arduino/launch
+symbolically linking /home/lanea/ros2_ws/build/mycobot_280_arduino/config/mycobot_ar.rviz -> /home/lanea/ros2_ws/install/mycobot_280_arduino/share/mycobot_280_arduino/config

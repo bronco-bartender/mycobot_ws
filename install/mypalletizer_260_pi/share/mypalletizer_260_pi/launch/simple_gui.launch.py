@@ -1,0 +1,1 @@
+/home/lanea/ros2_ws/build/mypalletizer_260_pi/launch/simple_gui.launch.py

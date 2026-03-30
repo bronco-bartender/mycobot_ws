@@ -1,0 +1,1 @@
+/home/lanea/ros2_ws/build/mecharm_interfaces/rosidl_typesupport_fastrtps_c/mecharm_interfaces/srv/detail/get_angles__rosidl_typesupport_fastrtps_c.h

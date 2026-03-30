@@ -1,0 +1,1 @@
+/home/lanea/ros2_ws/build/mypalletizer_interfaces/rosidl_typesupport_fastrtps_cpp/mypalletizer_interfaces/srv/detail/get_coords__rosidl_typesupport_fastrtps_cpp.hpp

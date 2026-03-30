@@ -1,0 +1,42 @@
+[2.495s] Invoking command in '/home/lanea/ros2_ws/build/myarm_m750': AMENT_PREFIX_PATH=/home/lanea/ros2_ws/install/mycobot_communication:/home/lanea/ros2_ws/install/mycobot_interfaces:/home/lanea/ros2_ws/install/mycobot_description:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/lanea/ros2_ws/install/mycobot_interfaces LD_LIBRARY_PATH=/home/lanea/ros2_ws/install/mycobot_interfaces/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/lanea/ros2_ws/build/myarm_m750/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/lanea/ros2_ws/install/myarm_m750/lib/python3.10/site-packages:/home/lanea/ros2_ws/build/mycobot_communication:/home/lanea/ros2_ws/install/mycobot_communication/lib/python3.10/site-packages:/home/lanea/ros2_ws/install/mycobot_interfaces/local/lib/python3.10/dist-packages:/home/lanea/ros2_ws/build/mycobot_description:/home/lanea/ros2_ws/install/mycobot_description/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/lanea/ros2_ws/build/myarm_m750/build --no-deps symlink_data
+[2.699s] running develop
+[2.835s] running egg_info
+[2.835s] creating myarm_m750.egg-info
+[2.835s] writing myarm_m750.egg-info/PKG-INFO
+[2.836s] writing dependency_links to myarm_m750.egg-info/dependency_links.txt
+[2.836s] writing entry points to myarm_m750.egg-info/entry_points.txt
+[2.836s] writing requirements to myarm_m750.egg-info/requires.txt
+[2.837s] writing top-level names to myarm_m750.egg-info/top_level.txt
+[2.837s] writing manifest file 'myarm_m750.egg-info/SOURCES.txt'
+[2.839s] reading manifest file 'myarm_m750.egg-info/SOURCES.txt'
+[2.840s] writing manifest file 'myarm_m750.egg-info/SOURCES.txt'
+[2.842s] running build_ext
+[2.842s] Creating /home/lanea/ros2_ws/install/myarm_m750/lib/python3.10/site-packages/myarm-m750.egg-link (link to .)
+[2.843s] Installing combined_control script to /home/lanea/ros2_ws/install/myarm_m750/lib/myarm_m750
+[2.844s] Installing follow_display script to /home/lanea/ros2_ws/install/myarm_m750/lib/myarm_m750
+[2.844s] Installing read_control script to /home/lanea/ros2_ws/install/myarm_m750/lib/myarm_m750
+[2.844s] Installing simple_gui script to /home/lanea/ros2_ws/install/myarm_m750/lib/myarm_m750
+[2.844s] Installing slider_control script to /home/lanea/ros2_ws/install/myarm_m750/lib/myarm_m750
+[2.845s] Installing teleop_keyboard script to /home/lanea/ros2_ws/install/myarm_m750/lib/myarm_m750
+[2.845s] 
+[2.845s] Installed /home/lanea/ros2_ws/build/myarm_m750
+[2.845s] running symlink_data
+[2.846s] creating /home/lanea/ros2_ws/install/myarm_m750/share/ament_index
+[2.846s] creating /home/lanea/ros2_ws/install/myarm_m750/share/ament_index/resource_index
+[2.846s] creating /home/lanea/ros2_ws/install/myarm_m750/share/ament_index/resource_index/packages
+[2.846s] symbolically linking /home/lanea/ros2_ws/build/myarm_m750/resource/myarm_m750 -> /home/lanea/ros2_ws/install/myarm_m750/share/ament_index/resource_index/packages
+[2.847s] symbolically linking /home/lanea/ros2_ws/build/myarm_m750/package.xml -> /home/lanea/ros2_ws/install/myarm_m750/share/myarm_m750
+[2.847s] creating /home/lanea/ros2_ws/install/myarm_m750/share/myarm_m750/launch
+[2.847s] symbolically linking /home/lanea/ros2_ws/build/myarm_m750/launch/test.launch.py -> /home/lanea/ros2_ws/install/myarm_m750/share/myarm_m750/launch
+[2.847s] symbolically linking /home/lanea/ros2_ws/build/myarm_m750/launch/simple_gui.launch.py -> /home/lanea/ros2_ws/install/myarm_m750/share/myarm_m750/launch
+[2.847s] symbolically linking /home/lanea/ros2_ws/build/myarm_m750/launch/combined_control.launch.py -> /home/lanea/ros2_ws/install/myarm_m750/share/myarm_m750/launch
+[2.848s] symbolically linking /home/lanea/ros2_ws/build/myarm_m750/launch/debug.launch.py -> /home/lanea/ros2_ws/install/myarm_m750/share/myarm_m750/launch
+[2.848s] symbolically linking /home/lanea/ros2_ws/build/myarm_m750/launch/slider_control.launch.py -> /home/lanea/ros2_ws/install/myarm_m750/share/myarm_m750/launch
+[2.848s] symbolically linking /home/lanea/ros2_ws/build/myarm_m750/launch/mycobot_follow.launch.py -> /home/lanea/ros2_ws/install/myarm_m750/share/myarm_m750/launch
+[2.848s] symbolically linking /home/lanea/ros2_ws/build/myarm_m750/launch/teleop_keyboard.launch.py -> /home/lanea/ros2_ws/install/myarm_m750/share/myarm_m750/launch
+[2.848s] creating /home/lanea/ros2_ws/install/myarm_m750/share/myarm_m750/config
+[2.848s] symbolically linking /home/lanea/ros2_ws/build/myarm_m750/config/mycobot_with_marker.rviz -> /home/lanea/ros2_ws/install/myarm_m750/share/myarm_m750/config
+[2.848s] symbolically linking /home/lanea/ros2_ws/build/myarm_m750/config/myarm_m750.rviz -> /home/lanea/ros2_ws/install/myarm_m750/share/myarm_m750/config
+[2.848s] symbolically linking /home/lanea/ros2_ws/build/myarm_m750/config/myarm_m750_with_myarm_c650.rviz -> /home/lanea/ros2_ws/install/myarm_m750/share/myarm_m750/config
+[2.849s] symbolically linking /home/lanea/ros2_ws/build/myarm_m750/config/myarm_m_with_myarm_c650.rviz -> /home/lanea/ros2_ws/install/myarm_m750/share/myarm_m750/config
+[2.874s] Invoked command in '/home/lanea/ros2_ws/build/myarm_m750' returned '0': AMENT_PREFIX_PATH=/home/lanea/ros2_ws/install/mycobot_communication:/home/lanea/ros2_ws/install/mycobot_interfaces:/home/lanea/ros2_ws/install/mycobot_description:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/lanea/ros2_ws/install/mycobot_interfaces LD_LIBRARY_PATH=/home/lanea/ros2_ws/install/mycobot_interfaces/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/lanea/ros2_ws/build/myarm_m750/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/lanea/ros2_ws/install/myarm_m750/lib/python3.10/site-packages:/home/lanea/ros2_ws/build/mycobot_communication:/home/lanea/ros2_ws/install/mycobot_communication/lib/python3.10/site-packages:/home/lanea/ros2_ws/install/mycobot_interfaces/local/lib/python3.10/dist-packages:/home/lanea/ros2_ws/build/mycobot_description:/home/lanea/ros2_ws/install/mycobot_description/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/lanea/ros2_ws/build/myarm_m750/build --no-deps symlink_data

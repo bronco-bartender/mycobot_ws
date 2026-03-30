@@ -1,0 +1,45 @@
+[3.104s] Invoking command in '/home/lanea/ros2_ws/build/mycobot_280_arduino': AMENT_PREFIX_PATH=/home/lanea/ros2_ws/install/mycobot_description:${AMENT_PREFIX_PATH} PYTHONPATH=/home/lanea/ros2_ws/build/mycobot_280_arduino/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/lanea/ros2_ws/install/mycobot_280_arduino/lib/python3.10/site-packages:/home/lanea/ros2_ws/build/mycobot_description:/home/lanea/ros2_ws/install/mycobot_description/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/lanea/ros2_ws/build/mycobot_280_arduino/build --no-deps symlink_data
+[3.966s] running develop
+[4.435s] running egg_info
+[4.436s] creating mycobot_280_arduino.egg-info
+[4.436s] writing mycobot_280_arduino.egg-info/PKG-INFO
+[4.438s] writing dependency_links to mycobot_280_arduino.egg-info/dependency_links.txt
+[4.439s] writing entry points to mycobot_280_arduino.egg-info/entry_points.txt
+[4.439s] writing requirements to mycobot_280_arduino.egg-info/requires.txt
+[4.439s] writing top-level names to mycobot_280_arduino.egg-info/top_level.txt
+[4.440s] writing manifest file 'mycobot_280_arduino.egg-info/SOURCES.txt'
+[4.459s] reading manifest file 'mycobot_280_arduino.egg-info/SOURCES.txt'
+[4.459s] writing manifest file 'mycobot_280_arduino.egg-info/SOURCES.txt'
+[4.460s] running build_ext
+[4.461s] Creating /home/lanea/ros2_ws/install/mycobot_280_arduino/lib/python3.10/site-packages/mycobot-280-arduino.egg-link (link to .)
+[4.469s] Installing camera_display script to /home/lanea/ros2_ws/install/mycobot_280_arduino/lib/mycobot_280_arduino
+[4.470s] Installing detect_marker script to /home/lanea/ros2_ws/install/mycobot_280_arduino/lib/mycobot_280_arduino
+[4.470s] Installing follow_display script to /home/lanea/ros2_ws/install/mycobot_280_arduino/lib/mycobot_280_arduino
+[4.471s] Installing following_marker script to /home/lanea/ros2_ws/install/mycobot_280_arduino/lib/mycobot_280_arduino
+[4.471s] Installing listen_real script to /home/lanea/ros2_ws/install/mycobot_280_arduino/lib/mycobot_280_arduino
+[4.475s] Installing listen_real_of_topic script to /home/lanea/ros2_ws/install/mycobot_280_arduino/lib/mycobot_280_arduino
+[4.475s] Installing listen_real_service script to /home/lanea/ros2_ws/install/mycobot_280_arduino/lib/mycobot_280_arduino
+[4.476s] Installing opencv_camera script to /home/lanea/ros2_ws/install/mycobot_280_arduino/lib/mycobot_280_arduino
+[4.476s] Installing simple_gui script to /home/lanea/ros2_ws/install/mycobot_280_arduino/lib/mycobot_280_arduino
+[4.476s] Installing slider_control script to /home/lanea/ros2_ws/install/mycobot_280_arduino/lib/mycobot_280_arduino
+[4.477s] Installing slider_control_adaptive_gripper script to /home/lanea/ros2_ws/install/mycobot_280_arduino/lib/mycobot_280_arduino
+[4.478s] Installing teleop_keyboard script to /home/lanea/ros2_ws/install/mycobot_280_arduino/lib/mycobot_280_arduino
+[4.478s] 
+[4.478s] Installed /home/lanea/ros2_ws/build/mycobot_280_arduino
+[4.478s] running symlink_data
+[4.478s] creating /home/lanea/ros2_ws/install/mycobot_280_arduino/share/ament_index
+[4.480s] creating /home/lanea/ros2_ws/install/mycobot_280_arduino/share/ament_index/resource_index
+[4.480s] creating /home/lanea/ros2_ws/install/mycobot_280_arduino/share/ament_index/resource_index/packages
+[4.482s] symbolically linking /home/lanea/ros2_ws/build/mycobot_280_arduino/resource/mycobot_280_arduino -> /home/lanea/ros2_ws/install/mycobot_280_arduino/share/ament_index/resource_index/packages
+[4.482s] symbolically linking /home/lanea/ros2_ws/build/mycobot_280_arduino/package.xml -> /home/lanea/ros2_ws/install/mycobot_280_arduino/share/mycobot_280_arduino
+[4.483s] creating /home/lanea/ros2_ws/install/mycobot_280_arduino/share/mycobot_280_arduino/launch
+[4.484s] symbolically linking /home/lanea/ros2_ws/build/mycobot_280_arduino/launch/test.launch.py -> /home/lanea/ros2_ws/install/mycobot_280_arduino/share/mycobot_280_arduino/launch
+[4.486s] symbolically linking /home/lanea/ros2_ws/build/mycobot_280_arduino/launch/simple_gui.launch.py -> /home/lanea/ros2_ws/install/mycobot_280_arduino/share/mycobot_280_arduino/launch
+[4.487s] symbolically linking /home/lanea/ros2_ws/build/mycobot_280_arduino/launch/slider_control.launch.py -> /home/lanea/ros2_ws/install/mycobot_280_arduino/share/mycobot_280_arduino/launch
+[4.488s] symbolically linking /home/lanea/ros2_ws/build/mycobot_280_arduino/launch/mycobot_follow.launch.py -> /home/lanea/ros2_ws/install/mycobot_280_arduino/share/mycobot_280_arduino/launch
+[4.488s] symbolically linking /home/lanea/ros2_ws/build/mycobot_280_arduino/launch/test_gripper.launch.py -> /home/lanea/ros2_ws/install/mycobot_280_arduino/share/mycobot_280_arduino/launch
+[4.489s] symbolically linking /home/lanea/ros2_ws/build/mycobot_280_arduino/launch/slider_control_adaptive_gripper.launch.py -> /home/lanea/ros2_ws/install/mycobot_280_arduino/share/mycobot_280_arduino/launch
+[4.490s] symbolically linking /home/lanea/ros2_ws/build/mycobot_280_arduino/launch/teleop_keyboard.launch.py -> /home/lanea/ros2_ws/install/mycobot_280_arduino/share/mycobot_280_arduino/launch
+[4.491s] creating /home/lanea/ros2_ws/install/mycobot_280_arduino/share/mycobot_280_arduino/config
+[4.495s] symbolically linking /home/lanea/ros2_ws/build/mycobot_280_arduino/config/mycobot_ar.rviz -> /home/lanea/ros2_ws/install/mycobot_280_arduino/share/mycobot_280_arduino/config
+[4.622s] Invoked command in '/home/lanea/ros2_ws/build/mycobot_280_arduino' returned '0': AMENT_PREFIX_PATH=/home/lanea/ros2_ws/install/mycobot_description:${AMENT_PREFIX_PATH} PYTHONPATH=/home/lanea/ros2_ws/build/mycobot_280_arduino/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/lanea/ros2_ws/install/mycobot_280_arduino/lib/python3.10/site-packages:/home/lanea/ros2_ws/build/mycobot_description:/home/lanea/ros2_ws/install/mycobot_description/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/lanea/ros2_ws/build/mycobot_280_arduino/build --no-deps symlink_data

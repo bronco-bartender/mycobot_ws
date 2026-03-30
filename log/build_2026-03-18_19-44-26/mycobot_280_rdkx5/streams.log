@@ -1,0 +1,39 @@
+[2.682s] Invoking command in '/home/lanea/ros2_ws/build/mycobot_280_rdkx5': AMENT_PREFIX_PATH=/home/lanea/ros2_ws/install/mycobot_communication:/home/lanea/ros2_ws/install/mycobot_interfaces:/home/lanea/ros2_ws/install/mycobot_description:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/lanea/ros2_ws/install/mycobot_interfaces LD_LIBRARY_PATH=/home/lanea/ros2_ws/install/mycobot_interfaces/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/lanea/ros2_ws/build/mycobot_280_rdkx5/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/lanea/ros2_ws/install/mycobot_280_rdkx5/lib/python3.10/site-packages:/home/lanea/ros2_ws/build/mycobot_communication:/home/lanea/ros2_ws/install/mycobot_communication/lib/python3.10/site-packages:/home/lanea/ros2_ws/install/mycobot_interfaces/local/lib/python3.10/dist-packages:/home/lanea/ros2_ws/build/mycobot_description:/home/lanea/ros2_ws/install/mycobot_description/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/lanea/ros2_ws/build/mycobot_280_rdkx5/build --no-deps symlink_data
+[2.896s] running develop
+[3.030s] running egg_info
+[3.030s] creating mycobot_280_rdkx5.egg-info
+[3.031s] writing mycobot_280_rdkx5.egg-info/PKG-INFO
+[3.031s] writing dependency_links to mycobot_280_rdkx5.egg-info/dependency_links.txt
+[3.031s] writing entry points to mycobot_280_rdkx5.egg-info/entry_points.txt
+[3.031s] writing requirements to mycobot_280_rdkx5.egg-info/requires.txt
+[3.031s] writing top-level names to mycobot_280_rdkx5.egg-info/top_level.txt
+[3.031s] writing manifest file 'mycobot_280_rdkx5.egg-info/SOURCES.txt'
+[3.034s] reading manifest file 'mycobot_280_rdkx5.egg-info/SOURCES.txt'
+[3.034s] writing manifest file 'mycobot_280_rdkx5.egg-info/SOURCES.txt'
+[3.035s] running build_ext
+[3.036s] Creating /home/lanea/ros2_ws/install/mycobot_280_rdkx5/lib/python3.10/site-packages/mycobot-280-rdkx5.egg-link (link to .)
+[3.036s] Installing follow_display script to /home/lanea/ros2_ws/install/mycobot_280_rdkx5/lib/mycobot_280_rdkx5
+[3.037s] Installing listen_real script to /home/lanea/ros2_ws/install/mycobot_280_rdkx5/lib/mycobot_280_rdkx5
+[3.037s] Installing simple_gui script to /home/lanea/ros2_ws/install/mycobot_280_rdkx5/lib/mycobot_280_rdkx5
+[3.037s] Installing slider_control script to /home/lanea/ros2_ws/install/mycobot_280_rdkx5/lib/mycobot_280_rdkx5
+[3.037s] Installing slider_control_adaptive_gripper script to /home/lanea/ros2_ws/install/mycobot_280_rdkx5/lib/mycobot_280_rdkx5
+[3.037s] Installing teleop_keyboard script to /home/lanea/ros2_ws/install/mycobot_280_rdkx5/lib/mycobot_280_rdkx5
+[3.038s] 
+[3.038s] Installed /home/lanea/ros2_ws/build/mycobot_280_rdkx5
+[3.038s] running symlink_data
+[3.038s] creating /home/lanea/ros2_ws/install/mycobot_280_rdkx5/share/ament_index
+[3.038s] creating /home/lanea/ros2_ws/install/mycobot_280_rdkx5/share/ament_index/resource_index
+[3.038s] creating /home/lanea/ros2_ws/install/mycobot_280_rdkx5/share/ament_index/resource_index/packages
+[3.039s] symbolically linking /home/lanea/ros2_ws/build/mycobot_280_rdkx5/resource/mycobot_280_rdkx5 -> /home/lanea/ros2_ws/install/mycobot_280_rdkx5/share/ament_index/resource_index/packages
+[3.039s] symbolically linking /home/lanea/ros2_ws/build/mycobot_280_rdkx5/package.xml -> /home/lanea/ros2_ws/install/mycobot_280_rdkx5/share/mycobot_280_rdkx5
+[3.039s] creating /home/lanea/ros2_ws/install/mycobot_280_rdkx5/share/mycobot_280_rdkx5/launch
+[3.039s] symbolically linking /home/lanea/ros2_ws/build/mycobot_280_rdkx5/launch/test.launch.py -> /home/lanea/ros2_ws/install/mycobot_280_rdkx5/share/mycobot_280_rdkx5/launch
+[3.039s] symbolically linking /home/lanea/ros2_ws/build/mycobot_280_rdkx5/launch/simple_gui.launch.py -> /home/lanea/ros2_ws/install/mycobot_280_rdkx5/share/mycobot_280_rdkx5/launch
+[3.039s] symbolically linking /home/lanea/ros2_ws/build/mycobot_280_rdkx5/launch/slider_control.launch.py -> /home/lanea/ros2_ws/install/mycobot_280_rdkx5/share/mycobot_280_rdkx5/launch
+[3.039s] symbolically linking /home/lanea/ros2_ws/build/mycobot_280_rdkx5/launch/mycobot_follow.launch.py -> /home/lanea/ros2_ws/install/mycobot_280_rdkx5/share/mycobot_280_rdkx5/launch
+[3.039s] symbolically linking /home/lanea/ros2_ws/build/mycobot_280_rdkx5/launch/slider_control_adaptive_gripper.launch.py -> /home/lanea/ros2_ws/install/mycobot_280_rdkx5/share/mycobot_280_rdkx5/launch
+[3.039s] symbolically linking /home/lanea/ros2_ws/build/mycobot_280_rdkx5/launch/teleop_keyboard.launch.py -> /home/lanea/ros2_ws/install/mycobot_280_rdkx5/share/mycobot_280_rdkx5/launch
+[3.040s] symbolically linking /home/lanea/ros2_ws/build/mycobot_280_rdkx5/launch/test_adaptive_gripper.launch.py -> /home/lanea/ros2_ws/install/mycobot_280_rdkx5/share/mycobot_280_rdkx5/launch
+[3.040s] creating /home/lanea/ros2_ws/install/mycobot_280_rdkx5/share/mycobot_280_rdkx5/config
+[3.040s] symbolically linking /home/lanea/ros2_ws/build/mycobot_280_rdkx5/config/mycobot_280_rdkx5.rviz -> /home/lanea/ros2_ws/install/mycobot_280_rdkx5/share/mycobot_280_rdkx5/config
+[3.069s] Invoked command in '/home/lanea/ros2_ws/build/mycobot_280_rdkx5' returned '0': AMENT_PREFIX_PATH=/home/lanea/ros2_ws/install/mycobot_communication:/home/lanea/ros2_ws/install/mycobot_interfaces:/home/lanea/ros2_ws/install/mycobot_description:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/lanea/ros2_ws/install/mycobot_interfaces LD_LIBRARY_PATH=/home/lanea/ros2_ws/install/mycobot_interfaces/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/lanea/ros2_ws/build/mycobot_280_rdkx5/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/lanea/ros2_ws/install/mycobot_280_rdkx5/lib/python3.10/site-packages:/home/lanea/ros2_ws/build/mycobot_communication:/home/lanea/ros2_ws/install/mycobot_communication/lib/python3.10/site-packages:/home/lanea/ros2_ws/install/mycobot_interfaces/local/lib/python3.10/dist-packages:/home/lanea/ros2_ws/build/mycobot_description:/home/lanea/ros2_ws/install/mycobot_description/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/lanea/ros2_ws/build/mycobot_280_rdkx5/build --no-deps symlink_data

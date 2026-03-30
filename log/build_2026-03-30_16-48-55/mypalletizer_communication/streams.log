@@ -1,0 +1,25 @@
+[3.245s] Invoking command in '/home/lanea/ros2_ws/build/mypalletizer_communication': AMENT_PREFIX_PATH=/home/lanea/ros2_ws/install/mypalletizer_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/lanea/ros2_ws/install/mypalletizer_interfaces LD_LIBRARY_PATH=/home/lanea/ros2_ws/install/mypalletizer_interfaces/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/lanea/ros2_ws/build/mypalletizer_communication/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/lanea/ros2_ws/install/mypalletizer_communication/lib/python3.10/site-packages:/home/lanea/ros2_ws/install/mypalletizer_interfaces/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/lanea/ros2_ws/build/mypalletizer_communication/build --no-deps symlink_data --force
+[4.394s] running develop
+[4.394s] running egg_info
+[4.394s] writing mypalletizer_communication.egg-info/PKG-INFO
+[4.395s] writing dependency_links to mypalletizer_communication.egg-info/dependency_links.txt
+[4.395s] writing entry points to mypalletizer_communication.egg-info/entry_points.txt
+[4.395s] writing requirements to mypalletizer_communication.egg-info/requires.txt
+[4.395s] writing top-level names to mypalletizer_communication.egg-info/top_level.txt
+[4.396s] reading manifest file 'mypalletizer_communication.egg-info/SOURCES.txt'
+[4.396s] writing manifest file 'mypalletizer_communication.egg-info/SOURCES.txt'
+[4.396s] running build_ext
+[4.396s] Creating /home/lanea/ros2_ws/install/mypalletizer_communication/lib/python3.10/site-packages/mypalletizer-communication.egg-link (link to .)
+[4.397s] Installing mypalletizer_services script to /home/lanea/ros2_ws/install/mypalletizer_communication/lib/mypalletizer_communication
+[4.397s] Installing mypalletizer_topics script to /home/lanea/ros2_ws/install/mypalletizer_communication/lib/mypalletizer_communication
+[4.397s] Installing mypalletizer_topics_seeed script to /home/lanea/ros2_ws/install/mypalletizer_communication/lib/mypalletizer_communication
+[4.397s] 
+[4.397s] Installed /home/lanea/ros2_ws/build/mypalletizer_communication
+[4.397s] running symlink_data
+[4.397s] symbolically linking /home/lanea/ros2_ws/build/mypalletizer_communication/resource/mypalletizer_communication -> /home/lanea/ros2_ws/install/mypalletizer_communication/share/ament_index/resource_index/packages
+[4.398s] symbolically linking /home/lanea/ros2_ws/build/mypalletizer_communication/package.xml -> /home/lanea/ros2_ws/install/mypalletizer_communication/share/mypalletizer_communication
+[4.398s] symbolically linking /home/lanea/ros2_ws/build/mypalletizer_communication/launch/communication_seeed.launch.py -> /home/lanea/ros2_ws/install/mypalletizer_communication/share/mypalletizer_communication/launch
+[4.398s] symbolically linking /home/lanea/ros2_ws/build/mypalletizer_communication/launch/communication_service.launch.py -> /home/lanea/ros2_ws/install/mypalletizer_communication/share/mypalletizer_communication/launch
+[4.399s] symbolically linking /home/lanea/ros2_ws/build/mypalletizer_communication/launch/communication_topic.launch.py -> /home/lanea/ros2_ws/install/mypalletizer_communication/share/mypalletizer_communication/launch
+[4.400s] symbolically linking /home/lanea/ros2_ws/build/mypalletizer_communication/launch/communication_topic_pi.launch.py -> /home/lanea/ros2_ws/install/mypalletizer_communication/share/mypalletizer_communication/launch
+[4.443s] Invoked command in '/home/lanea/ros2_ws/build/mypalletizer_communication' returned '0': AMENT_PREFIX_PATH=/home/lanea/ros2_ws/install/mypalletizer_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/lanea/ros2_ws/install/mypalletizer_interfaces LD_LIBRARY_PATH=/home/lanea/ros2_ws/install/mypalletizer_interfaces/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/lanea/ros2_ws/build/mypalletizer_communication/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/lanea/ros2_ws/install/mypalletizer_communication/lib/python3.10/site-packages:/home/lanea/ros2_ws/install/mypalletizer_interfaces/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/lanea/ros2_ws/build/mypalletizer_communication/build --no-deps symlink_data --force

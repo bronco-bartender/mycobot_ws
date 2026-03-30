@@ -1,0 +1,42 @@
+running develop
+running egg_info
+creating mycobot_320pi.egg-info
+writing mycobot_320pi.egg-info/PKG-INFO
+writing dependency_links to mycobot_320pi.egg-info/dependency_links.txt
+writing entry points to mycobot_320pi.egg-info/entry_points.txt
+writing requirements to mycobot_320pi.egg-info/requires.txt
+writing top-level names to mycobot_320pi.egg-info/top_level.txt
+writing manifest file 'mycobot_320pi.egg-info/SOURCES.txt'
+reading manifest file 'mycobot_320pi.egg-info/SOURCES.txt'
+writing manifest file 'mycobot_320pi.egg-info/SOURCES.txt'
+running build_ext
+Creating /home/lanea/ros2_ws/install/mycobot_320pi/lib/python3.10/site-packages/mycobot-320pi.egg-link (link to .)
+Installing camera_display script to /home/lanea/ros2_ws/install/mycobot_320pi/lib/mycobot_320pi
+Installing follow_display script to /home/lanea/ros2_ws/install/mycobot_320pi/lib/mycobot_320pi
+Installing listen_real script to /home/lanea/ros2_ws/install/mycobot_320pi/lib/mycobot_320pi
+Installing listen_real_of_topic script to /home/lanea/ros2_ws/install/mycobot_320pi/lib/mycobot_320pi
+Installing listen_real_service script to /home/lanea/ros2_ws/install/mycobot_320pi/lib/mycobot_320pi
+Installing simple_gui script to /home/lanea/ros2_ws/install/mycobot_320pi/lib/mycobot_320pi
+Installing slider_control script to /home/lanea/ros2_ws/install/mycobot_320pi/lib/mycobot_320pi
+Installing slider_control_adaptive_gripper script to /home/lanea/ros2_ws/install/mycobot_320pi/lib/mycobot_320pi
+Installing teleop_keyboard script to /home/lanea/ros2_ws/install/mycobot_320pi/lib/mycobot_320pi
+
+Installed /home/lanea/ros2_ws/build/mycobot_320pi
+running symlink_data
+creating /home/lanea/ros2_ws/install/mycobot_320pi/share/ament_index
+creating /home/lanea/ros2_ws/install/mycobot_320pi/share/ament_index/resource_index
+creating /home/lanea/ros2_ws/install/mycobot_320pi/share/ament_index/resource_index/packages
+symbolically linking /home/lanea/ros2_ws/build/mycobot_320pi/resource/mycobot_320pi -> /home/lanea/ros2_ws/install/mycobot_320pi/share/ament_index/resource_index/packages
+symbolically linking /home/lanea/ros2_ws/build/mycobot_320pi/package.xml -> /home/lanea/ros2_ws/install/mycobot_320pi/share/mycobot_320pi
+creating /home/lanea/ros2_ws/install/mycobot_320pi/share/mycobot_320pi/launch
+symbolically linking /home/lanea/ros2_ws/build/mycobot_320pi/launch/test.launch.py -> /home/lanea/ros2_ws/install/mycobot_320pi/share/mycobot_320pi/launch
+symbolically linking /home/lanea/ros2_ws/build/mycobot_320pi/launch/slider_control_force_gripper.launch.py -> /home/lanea/ros2_ws/install/mycobot_320pi/share/mycobot_320pi/launch
+symbolically linking /home/lanea/ros2_ws/build/mycobot_320pi/launch/simple_gui.launch.py -> /home/lanea/ros2_ws/install/mycobot_320pi/share/mycobot_320pi/launch
+symbolically linking /home/lanea/ros2_ws/build/mycobot_320pi/launch/test_force_gripper.launch.py -> /home/lanea/ros2_ws/install/mycobot_320pi/share/mycobot_320pi/launch
+symbolically linking /home/lanea/ros2_ws/build/mycobot_320pi/launch/slider_control.launch.py -> /home/lanea/ros2_ws/install/mycobot_320pi/share/mycobot_320pi/launch
+symbolically linking /home/lanea/ros2_ws/build/mycobot_320pi/launch/mycobot_follow.launch.py -> /home/lanea/ros2_ws/install/mycobot_320pi/share/mycobot_320pi/launch
+symbolically linking /home/lanea/ros2_ws/build/mycobot_320pi/launch/slider_control_adaptive_gripper.launch.py -> /home/lanea/ros2_ws/install/mycobot_320pi/share/mycobot_320pi/launch
+symbolically linking /home/lanea/ros2_ws/build/mycobot_320pi/launch/teleop_keyboard.launch.py -> /home/lanea/ros2_ws/install/mycobot_320pi/share/mycobot_320pi/launch
+symbolically linking /home/lanea/ros2_ws/build/mycobot_320pi/launch/test_adaptive_gripper.launch.py -> /home/lanea/ros2_ws/install/mycobot_320pi/share/mycobot_320pi/launch
+creating /home/lanea/ros2_ws/install/mycobot_320pi/share/mycobot_320pi/config
+symbolically linking /home/lanea/ros2_ws/build/mycobot_320pi/config/mycobot_320_pi.rviz -> /home/lanea/ros2_ws/install/mycobot_320pi/share/mycobot_320pi/config

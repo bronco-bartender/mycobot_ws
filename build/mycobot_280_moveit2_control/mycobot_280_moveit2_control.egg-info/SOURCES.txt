@@ -1,0 +1,16 @@
+package.xml
+setup.cfg
+setup.py
+mycobot_280_moveit2_control/__init__.py
+mycobot_280_moveit2_control/sync_plan.py
+mycobot_280_moveit2_control/sync_plan_arduino.py
+mycobot_280_moveit2_control/sync_plan_rdkx5.py
+mycobot_280_moveit2_control/test.py
+mycobot_280_moveit2_control.egg-info/PKG-INFO
+mycobot_280_moveit2_control.egg-info/SOURCES.txt
+mycobot_280_moveit2_control.egg-info/dependency_links.txt
+mycobot_280_moveit2_control.egg-info/entry_points.txt
+mycobot_280_moveit2_control.egg-info/requires.txt
+mycobot_280_moveit2_control.egg-info/top_level.txt
+mycobot_280_moveit2_control.egg-info/zip-safe
+resource/mycobot_280_moveit2_control

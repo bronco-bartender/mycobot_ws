@@ -1,0 +1,17 @@
+running develop
+running egg_info
+writing pro450_moveit2_control.egg-info/PKG-INFO
+writing dependency_links to pro450_moveit2_control.egg-info/dependency_links.txt
+writing entry points to pro450_moveit2_control.egg-info/entry_points.txt
+writing requirements to pro450_moveit2_control.egg-info/requires.txt
+writing top-level names to pro450_moveit2_control.egg-info/top_level.txt
+reading manifest file 'pro450_moveit2_control.egg-info/SOURCES.txt'
+writing manifest file 'pro450_moveit2_control.egg-info/SOURCES.txt'
+running build_ext
+Creating /home/lanea/ros2_ws/install/pro450_moveit2_control/lib/python3.10/site-packages/pro450-moveit2-control.egg-link (link to .)
+Installing sync_plan script to /home/lanea/ros2_ws/install/pro450_moveit2_control/lib/pro450_moveit2_control
+
+Installed /home/lanea/ros2_ws/build/pro450_moveit2_control
+running symlink_data
+symbolically linking /home/lanea/ros2_ws/build/pro450_moveit2_control/resource/pro450_moveit2_control -> /home/lanea/ros2_ws/install/pro450_moveit2_control/share/ament_index/resource_index/packages
+symbolically linking /home/lanea/ros2_ws/build/pro450_moveit2_control/package.xml -> /home/lanea/ros2_ws/install/pro450_moveit2_control/share/pro450_moveit2_control

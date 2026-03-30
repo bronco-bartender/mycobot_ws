@@ -1,0 +1,505 @@
+[0.273s] Invoking command in '/home/lanea/ros2_ws/build/mecharm_interfaces': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/lanea/ros2_ws/src/mycobot_ros2/mecharm/mecharm_interfaces -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/lanea/ros2_ws/install/mecharm_interfaces
+[1.002s] -- The C compiler identification is GNU 11.4.0
+[2.147s] -- The CXX compiler identification is GNU 11.4.0
+[2.695s] -- Detecting C compiler ABI info
+[2.881s] -- Detecting C compiler ABI info - done
+[2.888s] -- Check for working C compiler: /usr/bin/cc - skipped
+[2.888s] -- Detecting C compile features
+[2.889s] -- Detecting C compile features - done
+[2.892s] -- Detecting CXX compiler ABI info
+[3.112s] -- Detecting CXX compiler ABI info - done
+[3.123s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[3.123s] -- Detecting CXX compile features
+[3.124s] -- Detecting CXX compile features - done
+[3.127s] -- Found ament_cmake: 1.3.13 (/opt/ros/humble/share/ament_cmake/cmake)
+[3.301s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[3.388s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[3.419s] -- Found rosidl_default_generators: 1.2.0 (/opt/ros/humble/share/rosidl_default_generators/cmake)
+[3.426s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[3.439s] -- Found rosidl_adapter: 3.1.8 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[3.644s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[3.701s] -- Found rclpy: 3.3.20 (/opt/ros/humble/share/rclpy/cmake)
+[3.704s] -- Found std_msgs: 4.9.1 (/opt/ros/humble/share/std_msgs/cmake)
+[4.234s] -- Found ament_cmake_ros: 0.10.0 (/opt/ros/humble/share/ament_cmake_ros/cmake)
+[5.201s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[6.630s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[7.388s] -- Found PythonInterp: /usr/bin/python3 (found suitable version "3.10.12", minimum required is "3.6") 
+[7.391s] -- Found python_cmake_module: 0.10.0 (/opt/ros/humble/share/python_cmake_module/cmake)
+[8.301s] -- Found PythonLibs: /usr/lib/x86_64-linux-gnu/libpython3.10.so (found suitable version "3.10.12", minimum required is "3.5") 
+[8.302s] -- Using PYTHON_EXECUTABLE: /usr/bin/python3
+[8.302s] -- Using PYTHON_INCLUDE_DIRS: /usr/include/python3.10
+[8.302s] -- Using PYTHON_LIBRARIES: /usr/lib/x86_64-linux-gnu/libpython3.10.so
+[8.353s] -- Found PythonExtra: .so  
+[8.680s] -- Found ament_lint_auto: 0.12.15 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[8.793s] -- Added test 'copyright' to check source files copyright and LICENSE
+[8.807s] -- Added test 'lint_cmake' to check CMake code style
+[8.814s] -- Added test 'xmllint' to check XML markup files
+[8.832s] -- Configuring done
+[9.057s] -- Generating done
+[9.100s] -- Build files have been written to: /home/lanea/ros2_ws/build/mecharm_interfaces
+[9.321s] Invoked command in '/home/lanea/ros2_ws/build/mecharm_interfaces' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/lanea/ros2_ws/src/mycobot_ros2/mecharm/mecharm_interfaces -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/lanea/ros2_ws/install/mecharm_interfaces
+[9.332s] Invoking command in '/home/lanea/ros2_ws/build/mecharm_interfaces': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/lanea/ros2_ws/build/mecharm_interfaces -- -j12 -l12
+[9.453s] [  1%] [34m[1mGenerating C code for ROS interfaces[0m
+[9.538s] [  1%] [34m[1mGenerating C++ code for ROS interfaces[0m
+[9.568s] [  1%] Built target ament_cmake_python_symlink_mecharm_interfaces
+[10.938s] running egg_info
+[10.939s] creating mecharm_interfaces.egg-info
+[10.939s] writing mecharm_interfaces.egg-info/PKG-INFO
+[10.939s] writing dependency_links to mecharm_interfaces.egg-info/dependency_links.txt
+[10.940s] writing top-level names to mecharm_interfaces.egg-info/top_level.txt
+[10.940s] writing manifest file 'mecharm_interfaces.egg-info/SOURCES.txt'
+[10.942s] reading manifest file 'mecharm_interfaces.egg-info/SOURCES.txt'
+[10.943s] writing manifest file 'mecharm_interfaces.egg-info/SOURCES.txt'
+[11.002s] [  1%] Built target ament_cmake_python_build_mecharm_interfaces_egg
+[13.673s] [  1%] Built target mecharm_interfaces__cpp
+[13.729s] [  2%] [34m[1mGenerating C++ introspection for ROS interfaces[0m
+[13.740s] [  3%] [34m[1mGenerating C++ type support dispatch for ROS interfaces[0m
+[13.743s] [  3%] [34m[1mGenerating C++ type support for eProsima Fast-RTPS[0m
+[14.548s] [  4%] [32mBuilding C object CMakeFiles/mecharm_interfaces__rosidl_generator_c.dir/rosidl_generator_c/mecharm_interfaces/msg/detail/mecharm_set_angles__functions.c.o[0m
+[14.569s] [  5%] [32mBuilding C object CMakeFiles/mecharm_interfaces__rosidl_generator_c.dir/rosidl_generator_c/mecharm_interfaces/msg/detail/mecharm_angles__functions.c.o[0m
+[14.570s] [  6%] [32mBuilding C object CMakeFiles/mecharm_interfaces__rosidl_generator_c.dir/rosidl_generator_c/mecharm_interfaces/msg/detail/mecharm_pump_status__functions.c.o[0m
+[14.601s] [  7%] [32mBuilding C object CMakeFiles/mecharm_interfaces__rosidl_generator_c.dir/rosidl_generator_c/mecharm_interfaces/msg/detail/mecharm_gripper_status__functions.c.o[0m
+[14.618s] [  8%] [32mBuilding C object CMakeFiles/mecharm_interfaces__rosidl_generator_c.dir/rosidl_generator_c/mecharm_interfaces/srv/detail/get_angles__functions.c.o[0m
+[14.630s] [  9%] [32mBuilding C object CMakeFiles/mecharm_interfaces__rosidl_generator_c.dir/rosidl_generator_c/mecharm_interfaces/srv/detail/set_angles__functions.c.o[0m
+[14.631s] [  9%] [32mBuilding C object CMakeFiles/mecharm_interfaces__rosidl_generator_c.dir/rosidl_generator_c/mecharm_interfaces/msg/detail/mecharm_set_coords__functions.c.o[0m
+[14.633s] [ 10%] [32mBuilding C object CMakeFiles/mecharm_interfaces__rosidl_generator_c.dir/rosidl_generator_c/mecharm_interfaces/msg/detail/mecharm_coords__functions.c.o[0m
+[14.672s] [ 11%] [32mBuilding C object CMakeFiles/mecharm_interfaces__rosidl_generator_c.dir/rosidl_generator_c/mecharm_interfaces/srv/detail/get_coords__functions.c.o[0m
+[15.033s] [ 11%] [32mBuilding C object CMakeFiles/mecharm_interfaces__rosidl_generator_c.dir/rosidl_generator_c/mecharm_interfaces/srv/detail/set_coords__functions.c.o[0m
+[15.070s] [ 12%] [32mBuilding C object CMakeFiles/mecharm_interfaces__rosidl_generator_c.dir/rosidl_generator_c/mecharm_interfaces/srv/detail/pump_status__functions.c.o[0m
+[15.087s] [ 13%] [32mBuilding C object CMakeFiles/mecharm_interfaces__rosidl_generator_c.dir/rosidl_generator_c/mecharm_interfaces/srv/detail/gripper_status__functions.c.o[0m
+[15.742s] [ 14%] [32m[1mLinking C shared library libmecharm_interfaces__rosidl_generator_c.so[0m
+[17.791s] [ 14%] Built target mecharm_interfaces__rosidl_generator_c
+[17.990s] [ 15%] [34m[1mGenerating C type support for eProsima Fast-RTPS[0m
+[17.991s] [ 16%] [34m[1mGenerating C type support dispatch for ROS interfaces[0m
+[17.991s] [ 17%] [34m[1mGenerating C introspection for ROS interfaces[0m
+[18.593s] [ 18%] [32mBuilding CXX object CMakeFiles/mecharm_interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/mecharm_interfaces/msg/detail/dds_fastrtps/mecharm_angles__type_support.cpp.o[0m
+[18.604s] [ 19%] [32mBuilding CXX object CMakeFiles/mecharm_interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/mecharm_interfaces/msg/detail/dds_fastrtps/mecharm_set_coords__type_support.cpp.o[0m
+[18.618s] [ 20%] [32mBuilding CXX object CMakeFiles/mecharm_interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/mecharm_interfaces/msg/detail/dds_fastrtps/mecharm_set_angles__type_support.cpp.o[0m
+[18.618s] [ 21%] [32mBuilding CXX object CMakeFiles/mecharm_interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/mecharm_interfaces/msg/detail/dds_fastrtps/mecharm_coords__type_support.cpp.o[0m
+[18.640s] [ 22%] [32mBuilding CXX object CMakeFiles/mecharm_interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/mecharm_interfaces/msg/detail/dds_fastrtps/mecharm_gripper_status__type_support.cpp.o[0m
+[18.660s] [ 22%] [32mBuilding CXX object CMakeFiles/mecharm_interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/mecharm_interfaces/msg/detail/dds_fastrtps/mecharm_pump_status__type_support.cpp.o[0m
+[18.667s] [ 23%] [32mBuilding CXX object CMakeFiles/mecharm_interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/mecharm_interfaces/srv/detail/dds_fastrtps/get_angles__type_support.cpp.o[0m
+[19.421s] [ 24%] [32mBuilding CXX object CMakeFiles/mecharm_interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/mecharm_interfaces/msg/mecharm_angles__type_support.cpp.o[0m
+[23.365s] [ 24%] [32mBuilding CXX object CMakeFiles/mecharm_interfaces__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/mecharm_interfaces/msg/detail/mecharm_angles__type_support.cpp.o[0m
+[23.845s] [ 25%] [32mBuilding CXX object CMakeFiles/mecharm_interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/mecharm_interfaces/srv/detail/dds_fastrtps/set_angles__type_support.cpp.o[0m
+[23.941s] [ 26%] [32mBuilding CXX object CMakeFiles/mecharm_interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/mecharm_interfaces/srv/detail/dds_fastrtps/set_coords__type_support.cpp.o[0m
+[24.067s] [ 27%] [32mBuilding CXX object CMakeFiles/mecharm_interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/mecharm_interfaces/srv/detail/dds_fastrtps/get_coords__type_support.cpp.o[0m
+[26.826s] [ 28%] [32mBuilding CXX object CMakeFiles/mecharm_interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/mecharm_interfaces/msg/mecharm_coords__type_support.cpp.o[0m
+[27.783s] [ 29%] [32mBuilding C object CMakeFiles/mecharm_interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/mecharm_interfaces/msg/detail/mecharm_angles__type_support.c.o[0m
+[28.121s] [ 30%] [32mBuilding C object CMakeFiles/mecharm_interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/mecharm_interfaces/msg/detail/mecharm_coords__type_support.c.o[0m
+[28.659s] [ 31%] [32mBuilding C object CMakeFiles/mecharm_interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/mecharm_interfaces/msg/detail/mecharm_set_angles__type_support.c.o[0m
+[28.896s] [ 31%] [32mBuilding C object CMakeFiles/mecharm_interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/mecharm_interfaces/msg/detail/mecharm_set_coords__type_support.c.o[0m
+[29.116s] [ 32%] [32mBuilding CXX object CMakeFiles/mecharm_interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/mecharm_interfaces/msg/detail/mecharm_angles__type_support_c.cpp.o[0m
+[29.232s] [ 33%] [32mBuilding C object CMakeFiles/mecharm_interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/mecharm_interfaces/msg/detail/mecharm_gripper_status__type_support.c.o[0m
+[29.361s] [ 34%] [32mBuilding CXX object CMakeFiles/mecharm_interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/mecharm_interfaces/msg/mecharm_set_coords__type_support.cpp.o[0m
+[29.588s] [ 35%] [32mBuilding C object CMakeFiles/mecharm_interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/mecharm_interfaces/msg/detail/mecharm_pump_status__type_support.c.o[0m
+[29.867s] [ 36%] [32mBuilding C object CMakeFiles/mecharm_interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/mecharm_interfaces/srv/detail/get_angles__type_support.c.o[0m
+[30.153s] [ 37%] [32mBuilding C object CMakeFiles/mecharm_interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/mecharm_interfaces/srv/detail/set_angles__type_support.c.o[0m
+[30.224s] [ 37%] [32mBuilding CXX object CMakeFiles/mecharm_interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/mecharm_interfaces/srv/detail/dds_fastrtps/pump_status__type_support.cpp.o[0m
+[30.421s] [ 38%] [32mBuilding C object CMakeFiles/mecharm_interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/mecharm_interfaces/srv/detail/get_coords__type_support.c.o[0m
+[30.645s] [ 39%] [32mBuilding C object CMakeFiles/mecharm_interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/mecharm_interfaces/srv/detail/set_coords__type_support.c.o[0m
+[30.705s] [ 40%] [32mBuilding CXX object CMakeFiles/mecharm_interfaces__rosidl_typesupport_c.dir/rosidl_typesupport_c/mecharm_interfaces/msg/mecharm_angles__type_support.cpp.o[0m
+[30.917s] [ 40%] [32mBuilding CXX object CMakeFiles/mecharm_interfaces__rosidl_typesupport_c.dir/rosidl_typesupport_c/mecharm_interfaces/msg/mecharm_coords__type_support.cpp.o[0m
+[31.135s] [ 40%] [32mBuilding C object CMakeFiles/mecharm_interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/mecharm_interfaces/srv/detail/gripper_status__type_support.c.o[0m
+[31.190s] [ 41%] [32mBuilding CXX object CMakeFiles/mecharm_interfaces__rosidl_typesupport_c.dir/rosidl_typesupport_c/mecharm_interfaces/msg/mecharm_set_angles__type_support.cpp.o[0m
+[31.540s] [ 42%] [32mBuilding C object CMakeFiles/mecharm_interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/mecharm_interfaces/srv/detail/pump_status__type_support.c.o[0m
+[31.577s] [ 43%] [32mBuilding CXX object CMakeFiles/mecharm_interfaces__rosidl_typesupport_c.dir/rosidl_typesupport_c/mecharm_interfaces/msg/mecharm_set_coords__type_support.cpp.o[0m
+[31.722s] [ 44%] [32m[1mLinking C shared library libmecharm_interfaces__rosidl_typesupport_introspection_c.so[0m
+[31.774s] [ 45%] [32mBuilding CXX object CMakeFiles/mecharm_interfaces__rosidl_typesupport_c.dir/rosidl_typesupport_c/mecharm_interfaces/msg/mecharm_gripper_status__type_support.cpp.o[0m
+[32.009s] [ 46%] [32mBuilding CXX object CMakeFiles/mecharm_interfaces__rosidl_typesupport_c.dir/rosidl_typesupport_c/mecharm_interfaces/msg/mecharm_pump_status__type_support.cpp.o[0m
+[32.348s] [ 47%] [32mBuilding CXX object CMakeFiles/mecharm_interfaces__rosidl_typesupport_c.dir/rosidl_typesupport_c/mecharm_interfaces/srv/get_angles__type_support.cpp.o[0m
+[32.408s] [ 48%] [32mBuilding CXX object CMakeFiles/mecharm_interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/mecharm_interfaces/msg/mecharm_set_angles__type_support.cpp.o[0m
+[32.560s] [ 49%] [32mBuilding CXX object CMakeFiles/mecharm_interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/mecharm_interfaces/srv/detail/dds_fastrtps/gripper_status__type_support.cpp.o[0m
+[32.698s] [ 49%] [32mBuilding CXX object CMakeFiles/mecharm_interfaces__rosidl_typesupport_c.dir/rosidl_typesupport_c/mecharm_interfaces/srv/set_angles__type_support.cpp.o[0m
+[32.823s] [ 49%] Built target mecharm_interfaces__rosidl_typesupport_introspection_c
+[32.865s] [ 50%] [32mBuilding CXX object CMakeFiles/mecharm_interfaces__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/mecharm_interfaces/msg/detail/mecharm_gripper_status__type_support.cpp.o[0m
+[32.881s] [ 51%] [32mBuilding CXX object CMakeFiles/mecharm_interfaces__rosidl_typesupport_c.dir/rosidl_typesupport_c/mecharm_interfaces/srv/get_coords__type_support.cpp.o[0m
+[32.982s] [ 52%] [32mBuilding CXX object CMakeFiles/mecharm_interfaces__rosidl_typesupport_c.dir/rosidl_typesupport_c/mecharm_interfaces/srv/set_coords__type_support.cpp.o[0m
+[33.062s] [ 53%] [32mBuilding CXX object CMakeFiles/mecharm_interfaces__rosidl_typesupport_c.dir/rosidl_typesupport_c/mecharm_interfaces/srv/gripper_status__type_support.cpp.o[0m
+[33.153s] [ 54%] [32mBuilding CXX object CMakeFiles/mecharm_interfaces__rosidl_typesupport_c.dir/rosidl_typesupport_c/mecharm_interfaces/srv/pump_status__type_support.cpp.o[0m
+[33.209s] [ 55%] [32mBuilding CXX object CMakeFiles/mecharm_interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/mecharm_interfaces/msg/detail/mecharm_set_coords__type_support_c.cpp.o[0m
+[33.263s] [ 56%] [32m[1mLinking CXX shared library libmecharm_interfaces__rosidl_typesupport_c.so[0m
+[33.313s] [ 56%] [32mBuilding CXX object CMakeFiles/mecharm_interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/mecharm_interfaces/msg/mecharm_gripper_status__type_support.cpp.o[0m
+[33.507s] [ 57%] [32m[1mLinking CXX shared library libmecharm_interfaces__rosidl_typesupport_fastrtps_cpp.so[0m
+[34.271s] [ 57%] [32mBuilding CXX object CMakeFiles/mecharm_interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/mecharm_interfaces/msg/detail/mecharm_set_angles__type_support_c.cpp.o[0m
+[34.459s] [ 57%] Built target mecharm_interfaces__rosidl_typesupport_c
+[34.679s] [ 57%] Built target mecharm_interfaces__rosidl_typesupport_fastrtps_cpp
+[34.770s] [ 58%] [32mBuilding CXX object CMakeFiles/mecharm_interfaces__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/mecharm_interfaces/srv/detail/set_angles__type_support.cpp.o[0m
+[35.001s] [ 59%] [32mBuilding CXX object CMakeFiles/mecharm_interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/mecharm_interfaces/srv/get_angles__type_support.cpp.o[0m
+[36.419s] [ 60%] [32mBuilding CXX object CMakeFiles/mecharm_interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/mecharm_interfaces/msg/detail/mecharm_pump_status__type_support_c.cpp.o[0m
+[36.777s] [ 60%] [32mBuilding CXX object CMakeFiles/mecharm_interfaces__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/mecharm_interfaces/srv/detail/get_angles__type_support.cpp.o[0m
+[36.968s] [ 61%] [32mBuilding CXX object CMakeFiles/mecharm_interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/mecharm_interfaces/srv/set_angles__type_support.cpp.o[0m
+[37.758s] [ 62%] [32mBuilding CXX object CMakeFiles/mecharm_interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/mecharm_interfaces/msg/mecharm_pump_status__type_support.cpp.o[0m
+[38.773s] [ 63%] [32mBuilding CXX object CMakeFiles/mecharm_interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/mecharm_interfaces/srv/get_coords__type_support.cpp.o[0m
+[39.103s] [ 64%] [32mBuilding CXX object CMakeFiles/mecharm_interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/mecharm_interfaces/srv/detail/get_angles__type_support_c.cpp.o[0m
+[39.149s] [ 65%] [32mBuilding CXX object CMakeFiles/mecharm_interfaces__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/mecharm_interfaces/srv/detail/gripper_status__type_support.cpp.o[0m
+[39.527s] [ 66%] [32mBuilding CXX object CMakeFiles/mecharm_interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/mecharm_interfaces/srv/set_coords__type_support.cpp.o[0m
+[40.229s] [ 67%] [32mBuilding CXX object CMakeFiles/mecharm_interfaces__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/mecharm_interfaces/srv/detail/set_coords__type_support.cpp.o[0m
+[40.289s] [ 67%] [32mBuilding CXX object CMakeFiles/mecharm_interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/mecharm_interfaces/srv/gripper_status__type_support.cpp.o[0m
+[40.443s] [ 67%] [32mBuilding CXX object CMakeFiles/mecharm_interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/mecharm_interfaces/srv/detail/get_coords__type_support_c.cpp.o[0m
+[41.285s] [ 68%] [32mBuilding CXX object CMakeFiles/mecharm_interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/mecharm_interfaces/srv/detail/set_angles__type_support_c.cpp.o[0m
+[41.855s] [ 69%] [32mBuilding CXX object CMakeFiles/mecharm_interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/mecharm_interfaces/srv/pump_status__type_support.cpp.o[0m
+[42.402s] [ 70%] [32mBuilding CXX object CMakeFiles/mecharm_interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/mecharm_interfaces/srv/detail/set_coords__type_support_c.cpp.o[0m
+[42.846s] [ 71%] [32mBuilding CXX object CMakeFiles/mecharm_interfaces__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/mecharm_interfaces/srv/detail/pump_status__type_support.cpp.o[0m
+[43.879s] [ 72%] [32m[1mLinking CXX shared library libmecharm_interfaces__rosidl_typesupport_cpp.so[0m
+[44.073s] [ 73%] [32mBuilding CXX object CMakeFiles/mecharm_interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/mecharm_interfaces/srv/detail/pump_status__type_support_c.cpp.o[0m
+[44.703s] [ 73%] Built target mecharm_interfaces__rosidl_typesupport_cpp
+[44.773s] [ 74%] [32mBuilding CXX object CMakeFiles/mecharm_interfaces__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/mecharm_interfaces/srv/detail/get_coords__type_support.cpp.o[0m
+[45.779s] [ 75%] [32mBuilding CXX object CMakeFiles/mecharm_interfaces__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/mecharm_interfaces/msg/detail/mecharm_pump_status__type_support.cpp.o[0m
+[46.709s] [ 76%] [32mBuilding CXX object CMakeFiles/mecharm_interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/mecharm_interfaces/srv/detail/gripper_status__type_support_c.cpp.o[0m
+[46.871s] [ 77%] [32mBuilding CXX object CMakeFiles/mecharm_interfaces__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/mecharm_interfaces/msg/detail/mecharm_set_coords__type_support.cpp.o[0m
+[47.554s] [ 78%] [32mBuilding CXX object CMakeFiles/mecharm_interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/mecharm_interfaces/msg/detail/mecharm_gripper_status__type_support_c.cpp.o[0m
+[47.609s] [ 79%] [32mBuilding CXX object CMakeFiles/mecharm_interfaces__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/mecharm_interfaces/msg/detail/mecharm_set_angles__type_support.cpp.o[0m
+[48.701s] [ 80%] [32mBuilding CXX object CMakeFiles/mecharm_interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/mecharm_interfaces/msg/detail/mecharm_coords__type_support_c.cpp.o[0m
+[49.475s] [ 81%] [32mBuilding CXX object CMakeFiles/mecharm_interfaces__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/mecharm_interfaces/msg/detail/mecharm_coords__type_support.cpp.o[0m
+[49.669s] [ 82%] [32m[1mLinking CXX shared library libmecharm_interfaces__rosidl_typesupport_fastrtps_c.so[0m
+[50.348s] [ 82%] Built target mecharm_interfaces__rosidl_typesupport_fastrtps_c
+[50.569s] [ 83%] [32m[1mLinking CXX shared library libmecharm_interfaces__rosidl_typesupport_introspection_cpp.so[0m
+[51.087s] [ 83%] Built target mecharm_interfaces__rosidl_typesupport_introspection_cpp
+[51.145s] [ 83%] Built target mecharm_interfaces
+[51.207s] [ 84%] [34m[1mGenerating Python code for ROS interfaces[0m
+[53.844s] [ 84%] Built target mecharm_interfaces__py
+[53.871s] [ 85%] [32mBuilding C object CMakeFiles/mecharm_interfaces__rosidl_generator_py.dir/rosidl_generator_py/mecharm_interfaces/msg/_mecharm_angles_s.c.o[0m
+[53.981s] [ 86%] [32mBuilding C object CMakeFiles/mecharm_interfaces__rosidl_generator_py.dir/rosidl_generator_py/mecharm_interfaces/srv/_pump_status_s.c.o[0m
+[54.107s] [ 87%] [32mBuilding C object CMakeFiles/mecharm_interfaces__rosidl_generator_py.dir/rosidl_generator_py/mecharm_interfaces/srv/_gripper_status_s.c.o[0m
+[54.224s] [ 87%] [32mBuilding C object CMakeFiles/mecharm_interfaces__rosidl_generator_py.dir/rosidl_generator_py/mecharm_interfaces/srv/_set_coords_s.c.o[0m
+[54.344s] [ 88%] [32mBuilding C object CMakeFiles/mecharm_interfaces__rosidl_generator_py.dir/rosidl_generator_py/mecharm_interfaces/srv/_get_coords_s.c.o[0m
+[54.465s] [ 89%] [32mBuilding C object CMakeFiles/mecharm_interfaces__rosidl_generator_py.dir/rosidl_generator_py/mecharm_interfaces/srv/_set_angles_s.c.o[0m
+[54.577s] [ 90%] [32mBuilding C object CMakeFiles/mecharm_interfaces__rosidl_generator_py.dir/rosidl_generator_py/mecharm_interfaces/srv/_get_angles_s.c.o[0m
+[54.678s] [ 91%] [32mBuilding C object CMakeFiles/mecharm_interfaces__rosidl_generator_py.dir/rosidl_generator_py/mecharm_interfaces/msg/_mecharm_pump_status_s.c.o[0m
+[54.791s] [ 92%] [32mBuilding C object CMakeFiles/mecharm_interfaces__rosidl_generator_py.dir/rosidl_generator_py/mecharm_interfaces/msg/_mecharm_gripper_status_s.c.o[0m
+[54.983s] [ 93%] [32mBuilding C object CMakeFiles/mecharm_interfaces__rosidl_generator_py.dir/rosidl_generator_py/mecharm_interfaces/msg/_mecharm_set_coords_s.c.o[0m
+[55.184s] [ 93%] [32mBuilding C object CMakeFiles/mecharm_interfaces__rosidl_generator_py.dir/rosidl_generator_py/mecharm_interfaces/msg/_mecharm_set_angles_s.c.o[0m
+[55.346s] [ 94%] [32mBuilding C object CMakeFiles/mecharm_interfaces__rosidl_generator_py.dir/rosidl_generator_py/mecharm_interfaces/msg/_mecharm_coords_s.c.o[0m
+[55.542s] [ 95%] [32m[1mLinking C shared library rosidl_generator_py/mecharm_interfaces/libmecharm_interfaces__rosidl_generator_py.so[0m
+[55.927s] [ 95%] Built target mecharm_interfaces__rosidl_generator_py
+[55.966s] [ 96%] [32mBuilding C object CMakeFiles/mecharm_interfaces__rosidl_typesupport_fastrtps_c__pyext.dir/rosidl_generator_py/mecharm_interfaces/_mecharm_interfaces_s.ep.rosidl_typesupport_fastrtps_c.c.o[0m
+[56.229s] [ 97%] [32m[1mLinking C shared library rosidl_generator_py/mecharm_interfaces/mecharm_interfaces_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so[0m
+[56.540s] [ 97%] Built target mecharm_interfaces__rosidl_typesupport_fastrtps_c__pyext
+[56.586s] [ 97%] [32mBuilding C object CMakeFiles/mecharm_interfaces__rosidl_typesupport_c__pyext.dir/rosidl_generator_py/mecharm_interfaces/_mecharm_interfaces_s.ep.rosidl_typesupport_c.c.o[0m
+[56.848s] [ 98%] [32m[1mLinking C shared library rosidl_generator_py/mecharm_interfaces/mecharm_interfaces_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so[0m
+[57.249s] [ 98%] Built target mecharm_interfaces__rosidl_typesupport_c__pyext
+[57.286s] [ 99%] [32mBuilding C object CMakeFiles/mecharm_interfaces__rosidl_typesupport_introspection_c__pyext.dir/rosidl_generator_py/mecharm_interfaces/_mecharm_interfaces_s.ep.rosidl_typesupport_introspection_c.c.o[0m
+[57.519s] [100%] [32m[1mLinking C shared library rosidl_generator_py/mecharm_interfaces/mecharm_interfaces_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so[0m
+[57.800s] [100%] Built target mecharm_interfaces__rosidl_typesupport_introspection_c__pyext
+[57.834s] Invoked command in '/home/lanea/ros2_ws/build/mecharm_interfaces' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/lanea/ros2_ws/build/mecharm_interfaces -- -j12 -l12
+[57.841s] Invoking command in '/home/lanea/ros2_ws/build/mecharm_interfaces': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/lanea/ros2_ws/build/mecharm_interfaces
+[57.851s] -- Install configuration: ""
+[57.854s] -- Execute custom install script
+[57.861s] -- Symlinking: /home/lanea/ros2_ws/install/mecharm_interfaces/share/ament_index/resource_index/rosidl_interfaces/mecharm_interfaces
+[57.877s] -- Symlinking: /home/lanea/ros2_ws/install/mecharm_interfaces/include/mecharm_interfaces/mecharm_interfaces/msg/detail/mecharm_angles__functions.h
+[57.901s] -- Symlinking: /home/lanea/ros2_ws/install/mecharm_interfaces/include/mecharm_interfaces/mecharm_interfaces/msg/detail/mecharm_angles__struct.h
+[57.918s] -- Symlinking: /home/lanea/ros2_ws/install/mecharm_interfaces/include/mecharm_interfaces/mecharm_interfaces/msg/detail/mecharm_angles__type_support.h
+[57.942s] -- Symlinking: /home/lanea/ros2_ws/install/mecharm_interfaces/include/mecharm_interfaces/mecharm_interfaces/msg/detail/mecharm_coords__functions.h
+[57.956s] -- Symlinking: /home/lanea/ros2_ws/install/mecharm_interfaces/include/mecharm_interfaces/mecharm_interfaces/msg/detail/mecharm_coords__struct.h
+[57.968s] -- Symlinking: /home/lanea/ros2_ws/install/mecharm_interfaces/include/mecharm_interfaces/mecharm_interfaces/msg/detail/mecharm_coords__type_support.h
+[57.980s] -- Symlinking: /home/lanea/ros2_ws/install/mecharm_interfaces/include/mecharm_interfaces/mecharm_interfaces/msg/detail/mecharm_gripper_status__functions.h
+[57.995s] -- Symlinking: /home/lanea/ros2_ws/install/mecharm_interfaces/include/mecharm_interfaces/mecharm_interfaces/msg/detail/mecharm_gripper_status__struct.h
+[58.013s] -- Symlinking: /home/lanea/ros2_ws/install/mecharm_interfaces/include/mecharm_interfaces/mecharm_interfaces/msg/detail/mecharm_gripper_status__type_support.h
+[58.028s] -- Symlinking: /home/lanea/ros2_ws/install/mecharm_interfaces/include/mecharm_interfaces/mecharm_interfaces/msg/detail/mecharm_pump_status__functions.h
+[58.042s] -- Symlinking: /home/lanea/ros2_ws/install/mecharm_interfaces/include/mecharm_interfaces/mecharm_interfaces/msg/detail/mecharm_pump_status__struct.h
+[58.061s] -- Symlinking: /home/lanea/ros2_ws/install/mecharm_interfaces/include/mecharm_interfaces/mecharm_interfaces/msg/detail/mecharm_pump_status__type_support.h
+[58.073s] -- Symlinking: /home/lanea/ros2_ws/install/mecharm_interfaces/include/mecharm_interfaces/mecharm_interfaces/msg/detail/mecharm_set_angles__functions.h
+[58.096s] -- Symlinking: /home/lanea/ros2_ws/install/mecharm_interfaces/include/mecharm_interfaces/mecharm_interfaces/msg/detail/mecharm_set_angles__struct.h
+[58.113s] -- Symlinking: /home/lanea/ros2_ws/install/mecharm_interfaces/include/mecharm_interfaces/mecharm_interfaces/msg/detail/mecharm_set_angles__type_support.h
+[58.127s] -- Symlinking: /home/lanea/ros2_ws/install/mecharm_interfaces/include/mecharm_interfaces/mecharm_interfaces/msg/detail/mecharm_set_coords__functions.h
+[58.146s] -- Symlinking: /home/lanea/ros2_ws/install/mecharm_interfaces/include/mecharm_interfaces/mecharm_interfaces/msg/detail/mecharm_set_coords__struct.h
+[58.161s] -- Symlinking: /home/lanea/ros2_ws/install/mecharm_interfaces/include/mecharm_interfaces/mecharm_interfaces/msg/detail/mecharm_set_coords__type_support.h
+[58.176s] -- Symlinking: /home/lanea/ros2_ws/install/mecharm_interfaces/include/mecharm_interfaces/mecharm_interfaces/msg/mecharm_angles.h
+[58.195s] -- Symlinking: /home/lanea/ros2_ws/install/mecharm_interfaces/include/mecharm_interfaces/mecharm_interfaces/msg/mecharm_coords.h
+[58.213s] -- Symlinking: /home/lanea/ros2_ws/install/mecharm_interfaces/include/mecharm_interfaces/mecharm_interfaces/msg/mecharm_gripper_status.h
+[58.225s] -- Symlinking: /home/lanea/ros2_ws/install/mecharm_interfaces/include/mecharm_interfaces/mecharm_interfaces/msg/mecharm_pump_status.h
+[58.238s] -- Symlinking: /home/lanea/ros2_ws/install/mecharm_interfaces/include/mecharm_interfaces/mecharm_interfaces/msg/mecharm_set_angles.h
+[58.253s] -- Symlinking: /home/lanea/ros2_ws/install/mecharm_interfaces/include/mecharm_interfaces/mecharm_interfaces/msg/mecharm_set_coords.h
+[58.267s] -- Symlinking: /home/lanea/ros2_ws/install/mecharm_interfaces/include/mecharm_interfaces/mecharm_interfaces/msg/rosidl_generator_c__visibility_control.h
+[58.279s] -- Symlinking: /home/lanea/ros2_ws/install/mecharm_interfaces/include/mecharm_interfaces/mecharm_interfaces/srv/detail/get_angles__functions.h
+[58.291s] -- Symlinking: /home/lanea/ros2_ws/install/mecharm_interfaces/include/mecharm_interfaces/mecharm_interfaces/srv/detail/get_angles__struct.h
+[58.304s] -- Symlinking: /home/lanea/ros2_ws/install/mecharm_interfaces/include/mecharm_interfaces/mecharm_interfaces/srv/detail/get_angles__type_support.h
+[58.316s] -- Symlinking: /home/lanea/ros2_ws/install/mecharm_interfaces/include/mecharm_interfaces/mecharm_interfaces/srv/detail/get_coords__functions.h
+[58.329s] -- Symlinking: /home/lanea/ros2_ws/install/mecharm_interfaces/include/mecharm_interfaces/mecharm_interfaces/srv/detail/get_coords__struct.h
+[58.343s] -- Symlinking: /home/lanea/ros2_ws/install/mecharm_interfaces/include/mecharm_interfaces/mecharm_interfaces/srv/detail/get_coords__type_support.h
+[58.359s] -- Symlinking: /home/lanea/ros2_ws/install/mecharm_interfaces/include/mecharm_interfaces/mecharm_interfaces/srv/detail/gripper_status__functions.h
+[58.383s] -- Symlinking: /home/lanea/ros2_ws/install/mecharm_interfaces/include/mecharm_interfaces/mecharm_interfaces/srv/detail/gripper_status__struct.h
+[58.396s] -- Symlinking: /home/lanea/ros2_ws/install/mecharm_interfaces/include/mecharm_interfaces/mecharm_interfaces/srv/detail/gripper_status__type_support.h
+[58.413s] -- Symlinking: /home/lanea/ros2_ws/install/mecharm_interfaces/include/mecharm_interfaces/mecharm_interfaces/srv/detail/pump_status__functions.h
+[58.430s] -- Symlinking: /home/lanea/ros2_ws/install/mecharm_interfaces/include/mecharm_interfaces/mecharm_interfaces/srv/detail/pump_status__struct.h
+[58.444s] -- Symlinking: /home/lanea/ros2_ws/install/mecharm_interfaces/include/mecharm_interfaces/mecharm_interfaces/srv/detail/pump_status__type_support.h
+[58.456s] -- Symlinking: /home/lanea/ros2_ws/install/mecharm_interfaces/include/mecharm_interfaces/mecharm_interfaces/srv/detail/set_angles__functions.h
+[58.469s] -- Symlinking: /home/lanea/ros2_ws/install/mecharm_interfaces/include/mecharm_interfaces/mecharm_interfaces/srv/detail/set_angles__struct.h
+[58.488s] -- Symlinking: /home/lanea/ros2_ws/install/mecharm_interfaces/include/mecharm_interfaces/mecharm_interfaces/srv/detail/set_angles__type_support.h
+[58.505s] -- Symlinking: /home/lanea/ros2_ws/install/mecharm_interfaces/include/mecharm_interfaces/mecharm_interfaces/srv/detail/set_coords__functions.h
+[58.520s] -- Symlinking: /home/lanea/ros2_ws/install/mecharm_interfaces/include/mecharm_interfaces/mecharm_interfaces/srv/detail/set_coords__struct.h
+[58.540s] -- Symlinking: /home/lanea/ros2_ws/install/mecharm_interfaces/include/mecharm_interfaces/mecharm_interfaces/srv/detail/set_coords__type_support.h
+[58.553s] -- Symlinking: /home/lanea/ros2_ws/install/mecharm_interfaces/include/mecharm_interfaces/mecharm_interfaces/srv/get_angles.h
+[58.566s] -- Symlinking: /home/lanea/ros2_ws/install/mecharm_interfaces/include/mecharm_interfaces/mecharm_interfaces/srv/get_coords.h
+[58.578s] -- Symlinking: /home/lanea/ros2_ws/install/mecharm_interfaces/include/mecharm_interfaces/mecharm_interfaces/srv/gripper_status.h
+[58.599s] -- Symlinking: /home/lanea/ros2_ws/install/mecharm_interfaces/include/mecharm_interfaces/mecharm_interfaces/srv/pump_status.h
+[58.611s] -- Symlinking: /home/lanea/ros2_ws/install/mecharm_interfaces/include/mecharm_interfaces/mecharm_interfaces/srv/set_angles.h
+[58.624s] -- Symlinking: /home/lanea/ros2_ws/install/mecharm_interfaces/include/mecharm_interfaces/mecharm_interfaces/srv/set_coords.h
+[58.639s] -- Symlinking: /home/lanea/ros2_ws/install/mecharm_interfaces/share/mecharm_interfaces/environment/library_path.sh
+[58.653s] -- Symlinking: /home/lanea/ros2_ws/install/mecharm_interfaces/share/mecharm_interfaces/environment/library_path.dsv
+[58.672s] -- Symlinking: /home/lanea/ros2_ws/install/mecharm_interfaces/include/mecharm_interfaces/mecharm_interfaces/msg/detail/mecharm_angles__rosidl_typesupport_fastrtps_c.h
+[58.691s] -- Symlinking: /home/lanea/ros2_ws/install/mecharm_interfaces/include/mecharm_interfaces/mecharm_interfaces/msg/detail/mecharm_coords__rosidl_typesupport_fastrtps_c.h
+[58.711s] -- Symlinking: /home/lanea/ros2_ws/install/mecharm_interfaces/include/mecharm_interfaces/mecharm_interfaces/msg/detail/mecharm_gripper_status__rosidl_typesupport_fastrtps_c.h
+[58.724s] -- Symlinking: /home/lanea/ros2_ws/install/mecharm_interfaces/include/mecharm_interfaces/mecharm_interfaces/msg/detail/mecharm_pump_status__rosidl_typesupport_fastrtps_c.h
+[58.745s] -- Symlinking: /home/lanea/ros2_ws/install/mecharm_interfaces/include/mecharm_interfaces/mecharm_interfaces/msg/detail/mecharm_set_angles__rosidl_typesupport_fastrtps_c.h
+[58.760s] -- Symlinking: /home/lanea/ros2_ws/install/mecharm_interfaces/include/mecharm_interfaces/mecharm_interfaces/msg/detail/mecharm_set_coords__rosidl_typesupport_fastrtps_c.h
+[58.778s] -- Symlinking: /home/lanea/ros2_ws/install/mecharm_interfaces/include/mecharm_interfaces/mecharm_interfaces/msg/rosidl_typesupport_fastrtps_c__visibility_control.h
+[58.794s] -- Symlinking: /home/lanea/ros2_ws/install/mecharm_interfaces/include/mecharm_interfaces/mecharm_interfaces/srv/detail/get_angles__rosidl_typesupport_fastrtps_c.h
+[58.806s] -- Symlinking: /home/lanea/ros2_ws/install/mecharm_interfaces/include/mecharm_interfaces/mecharm_interfaces/srv/detail/get_coords__rosidl_typesupport_fastrtps_c.h
+[58.821s] -- Symlinking: /home/lanea/ros2_ws/install/mecharm_interfaces/include/mecharm_interfaces/mecharm_interfaces/srv/detail/gripper_status__rosidl_typesupport_fastrtps_c.h
+[58.837s] -- Symlinking: /home/lanea/ros2_ws/install/mecharm_interfaces/include/mecharm_interfaces/mecharm_interfaces/srv/detail/pump_status__rosidl_typesupport_fastrtps_c.h
+[58.857s] -- Symlinking: /home/lanea/ros2_ws/install/mecharm_interfaces/include/mecharm_interfaces/mecharm_interfaces/srv/detail/set_angles__rosidl_typesupport_fastrtps_c.h
+[58.876s] -- Symlinking: /home/lanea/ros2_ws/install/mecharm_interfaces/include/mecharm_interfaces/mecharm_interfaces/srv/detail/set_coords__rosidl_typesupport_fastrtps_c.h
+[58.895s] -- Symlinking: /home/lanea/ros2_ws/install/mecharm_interfaces/include/mecharm_interfaces/mecharm_interfaces/msg/detail/mecharm_angles__rosidl_typesupport_introspection_c.h
+[58.911s] -- Symlinking: /home/lanea/ros2_ws/install/mecharm_interfaces/include/mecharm_interfaces/mecharm_interfaces/msg/detail/mecharm_coords__rosidl_typesupport_introspection_c.h
+[58.930s] -- Symlinking: /home/lanea/ros2_ws/install/mecharm_interfaces/include/mecharm_interfaces/mecharm_interfaces/msg/detail/mecharm_gripper_status__rosidl_typesupport_introspection_c.h
+[58.951s] -- Symlinking: /home/lanea/ros2_ws/install/mecharm_interfaces/include/mecharm_interfaces/mecharm_interfaces/msg/detail/mecharm_pump_status__rosidl_typesupport_introspection_c.h
+[58.961s] -- Symlinking: /home/lanea/ros2_ws/install/mecharm_interfaces/include/mecharm_interfaces/mecharm_interfaces/msg/detail/mecharm_set_angles__rosidl_typesupport_introspection_c.h
+[58.971s] -- Symlinking: /home/lanea/ros2_ws/install/mecharm_interfaces/include/mecharm_interfaces/mecharm_interfaces/msg/detail/mecharm_set_coords__rosidl_typesupport_introspection_c.h
+[58.982s] -- Symlinking: /home/lanea/ros2_ws/install/mecharm_interfaces/include/mecharm_interfaces/mecharm_interfaces/msg/rosidl_typesupport_introspection_c__visibility_control.h
+[58.993s] -- Symlinking: /home/lanea/ros2_ws/install/mecharm_interfaces/include/mecharm_interfaces/mecharm_interfaces/srv/detail/get_angles__rosidl_typesupport_introspection_c.h
+[59.001s] -- Symlinking: /home/lanea/ros2_ws/install/mecharm_interfaces/include/mecharm_interfaces/mecharm_interfaces/srv/detail/get_coords__rosidl_typesupport_introspection_c.h
+[59.008s] -- Symlinking: /home/lanea/ros2_ws/install/mecharm_interfaces/include/mecharm_interfaces/mecharm_interfaces/srv/detail/gripper_status__rosidl_typesupport_introspection_c.h
+[59.017s] -- Symlinking: /home/lanea/ros2_ws/install/mecharm_interfaces/include/mecharm_interfaces/mecharm_interfaces/srv/detail/pump_status__rosidl_typesupport_introspection_c.h
+[59.024s] -- Symlinking: /home/lanea/ros2_ws/install/mecharm_interfaces/include/mecharm_interfaces/mecharm_interfaces/srv/detail/set_angles__rosidl_typesupport_introspection_c.h
+[59.032s] -- Symlinking: /home/lanea/ros2_ws/install/mecharm_interfaces/include/mecharm_interfaces/mecharm_interfaces/srv/detail/set_coords__rosidl_typesupport_introspection_c.h
+[59.041s] -- Symlinking: /home/lanea/ros2_ws/install/mecharm_interfaces/include/mecharm_interfaces/mecharm_interfaces/msg/detail/mecharm_angles__builder.hpp
+[59.050s] -- Symlinking: /home/lanea/ros2_ws/install/mecharm_interfaces/include/mecharm_interfaces/mecharm_interfaces/msg/detail/mecharm_angles__struct.hpp
+[59.058s] -- Symlinking: /home/lanea/ros2_ws/install/mecharm_interfaces/include/mecharm_interfaces/mecharm_interfaces/msg/detail/mecharm_angles__traits.hpp
+[59.066s] -- Symlinking: /home/lanea/ros2_ws/install/mecharm_interfaces/include/mecharm_interfaces/mecharm_interfaces/msg/detail/mecharm_angles__type_support.hpp
+[59.074s] -- Symlinking: /home/lanea/ros2_ws/install/mecharm_interfaces/include/mecharm_interfaces/mecharm_interfaces/msg/detail/mecharm_coords__builder.hpp
+[59.082s] -- Symlinking: /home/lanea/ros2_ws/install/mecharm_interfaces/include/mecharm_interfaces/mecharm_interfaces/msg/detail/mecharm_coords__struct.hpp
+[59.089s] -- Symlinking: /home/lanea/ros2_ws/install/mecharm_interfaces/include/mecharm_interfaces/mecharm_interfaces/msg/detail/mecharm_coords__traits.hpp
+[59.095s] -- Symlinking: /home/lanea/ros2_ws/install/mecharm_interfaces/include/mecharm_interfaces/mecharm_interfaces/msg/detail/mecharm_coords__type_support.hpp
+[59.103s] -- Symlinking: /home/lanea/ros2_ws/install/mecharm_interfaces/include/mecharm_interfaces/mecharm_interfaces/msg/detail/mecharm_gripper_status__builder.hpp
+[59.111s] -- Symlinking: /home/lanea/ros2_ws/install/mecharm_interfaces/include/mecharm_interfaces/mecharm_interfaces/msg/detail/mecharm_gripper_status__struct.hpp
+[59.118s] -- Symlinking: /home/lanea/ros2_ws/install/mecharm_interfaces/include/mecharm_interfaces/mecharm_interfaces/msg/detail/mecharm_gripper_status__traits.hpp
+[59.126s] -- Symlinking: /home/lanea/ros2_ws/install/mecharm_interfaces/include/mecharm_interfaces/mecharm_interfaces/msg/detail/mecharm_gripper_status__type_support.hpp
+[59.134s] -- Symlinking: /home/lanea/ros2_ws/install/mecharm_interfaces/include/mecharm_interfaces/mecharm_interfaces/msg/detail/mecharm_pump_status__builder.hpp
+[59.144s] -- Symlinking: /home/lanea/ros2_ws/install/mecharm_interfaces/include/mecharm_interfaces/mecharm_interfaces/msg/detail/mecharm_pump_status__struct.hpp
+[59.153s] -- Symlinking: /home/lanea/ros2_ws/install/mecharm_interfaces/include/mecharm_interfaces/mecharm_interfaces/msg/detail/mecharm_pump_status__traits.hpp
+[59.160s] -- Symlinking: /home/lanea/ros2_ws/install/mecharm_interfaces/include/mecharm_interfaces/mecharm_interfaces/msg/detail/mecharm_pump_status__type_support.hpp
+[59.167s] -- Symlinking: /home/lanea/ros2_ws/install/mecharm_interfaces/include/mecharm_interfaces/mecharm_interfaces/msg/detail/mecharm_set_angles__builder.hpp
+[59.174s] -- Symlinking: /home/lanea/ros2_ws/install/mecharm_interfaces/include/mecharm_interfaces/mecharm_interfaces/msg/detail/mecharm_set_angles__struct.hpp
+[59.181s] -- Symlinking: /home/lanea/ros2_ws/install/mecharm_interfaces/include/mecharm_interfaces/mecharm_interfaces/msg/detail/mecharm_set_angles__traits.hpp
+[59.189s] -- Symlinking: /home/lanea/ros2_ws/install/mecharm_interfaces/include/mecharm_interfaces/mecharm_interfaces/msg/detail/mecharm_set_angles__type_support.hpp
+[59.197s] -- Symlinking: /home/lanea/ros2_ws/install/mecharm_interfaces/include/mecharm_interfaces/mecharm_interfaces/msg/detail/mecharm_set_coords__builder.hpp
+[59.205s] -- Symlinking: /home/lanea/ros2_ws/install/mecharm_interfaces/include/mecharm_interfaces/mecharm_interfaces/msg/detail/mecharm_set_coords__struct.hpp
+[59.214s] -- Symlinking: /home/lanea/ros2_ws/install/mecharm_interfaces/include/mecharm_interfaces/mecharm_interfaces/msg/detail/mecharm_set_coords__traits.hpp
+[59.222s] -- Symlinking: /home/lanea/ros2_ws/install/mecharm_interfaces/include/mecharm_interfaces/mecharm_interfaces/msg/detail/mecharm_set_coords__type_support.hpp
+[59.230s] -- Symlinking: /home/lanea/ros2_ws/install/mecharm_interfaces/include/mecharm_interfaces/mecharm_interfaces/msg/mecharm_angles.hpp
+[59.238s] -- Symlinking: /home/lanea/ros2_ws/install/mecharm_interfaces/include/mecharm_interfaces/mecharm_interfaces/msg/mecharm_coords.hpp
+[59.247s] -- Symlinking: /home/lanea/ros2_ws/install/mecharm_interfaces/include/mecharm_interfaces/mecharm_interfaces/msg/mecharm_gripper_status.hpp
+[59.254s] -- Symlinking: /home/lanea/ros2_ws/install/mecharm_interfaces/include/mecharm_interfaces/mecharm_interfaces/msg/mecharm_pump_status.hpp
+[59.262s] -- Symlinking: /home/lanea/ros2_ws/install/mecharm_interfaces/include/mecharm_interfaces/mecharm_interfaces/msg/mecharm_set_angles.hpp
+[59.271s] -- Symlinking: /home/lanea/ros2_ws/install/mecharm_interfaces/include/mecharm_interfaces/mecharm_interfaces/msg/mecharm_set_coords.hpp
+[59.279s] -- Symlinking: /home/lanea/ros2_ws/install/mecharm_interfaces/include/mecharm_interfaces/mecharm_interfaces/msg/rosidl_generator_cpp__visibility_control.hpp
+[59.289s] -- Symlinking: /home/lanea/ros2_ws/install/mecharm_interfaces/include/mecharm_interfaces/mecharm_interfaces/srv/detail/get_angles__builder.hpp
+[59.297s] -- Symlinking: /home/lanea/ros2_ws/install/mecharm_interfaces/include/mecharm_interfaces/mecharm_interfaces/srv/detail/get_angles__struct.hpp
+[59.304s] -- Symlinking: /home/lanea/ros2_ws/install/mecharm_interfaces/include/mecharm_interfaces/mecharm_interfaces/srv/detail/get_angles__traits.hpp
+[59.313s] -- Symlinking: /home/lanea/ros2_ws/install/mecharm_interfaces/include/mecharm_interfaces/mecharm_interfaces/srv/detail/get_angles__type_support.hpp
+[59.319s] -- Symlinking: /home/lanea/ros2_ws/install/mecharm_interfaces/include/mecharm_interfaces/mecharm_interfaces/srv/detail/get_coords__builder.hpp
+[59.331s] -- Symlinking: /home/lanea/ros2_ws/install/mecharm_interfaces/include/mecharm_interfaces/mecharm_interfaces/srv/detail/get_coords__struct.hpp
+[59.339s] -- Symlinking: /home/lanea/ros2_ws/install/mecharm_interfaces/include/mecharm_interfaces/mecharm_interfaces/srv/detail/get_coords__traits.hpp
+[59.348s] -- Symlinking: /home/lanea/ros2_ws/install/mecharm_interfaces/include/mecharm_interfaces/mecharm_interfaces/srv/detail/get_coords__type_support.hpp
+[59.358s] -- Symlinking: /home/lanea/ros2_ws/install/mecharm_interfaces/include/mecharm_interfaces/mecharm_interfaces/srv/detail/gripper_status__builder.hpp
+[59.366s] -- Symlinking: /home/lanea/ros2_ws/install/mecharm_interfaces/include/mecharm_interfaces/mecharm_interfaces/srv/detail/gripper_status__struct.hpp
+[59.376s] -- Symlinking: /home/lanea/ros2_ws/install/mecharm_interfaces/include/mecharm_interfaces/mecharm_interfaces/srv/detail/gripper_status__traits.hpp
+[59.387s] -- Symlinking: /home/lanea/ros2_ws/install/mecharm_interfaces/include/mecharm_interfaces/mecharm_interfaces/srv/detail/gripper_status__type_support.hpp
+[59.395s] -- Symlinking: /home/lanea/ros2_ws/install/mecharm_interfaces/include/mecharm_interfaces/mecharm_interfaces/srv/detail/pump_status__builder.hpp
+[59.402s] -- Symlinking: /home/lanea/ros2_ws/install/mecharm_interfaces/include/mecharm_interfaces/mecharm_interfaces/srv/detail/pump_status__struct.hpp
+[59.413s] -- Symlinking: /home/lanea/ros2_ws/install/mecharm_interfaces/include/mecharm_interfaces/mecharm_interfaces/srv/detail/pump_status__traits.hpp
+[59.421s] -- Symlinking: /home/lanea/ros2_ws/install/mecharm_interfaces/include/mecharm_interfaces/mecharm_interfaces/srv/detail/pump_status__type_support.hpp
+[59.432s] -- Symlinking: /home/lanea/ros2_ws/install/mecharm_interfaces/include/mecharm_interfaces/mecharm_interfaces/srv/detail/set_angles__builder.hpp
+[59.443s] -- Symlinking: /home/lanea/ros2_ws/install/mecharm_interfaces/include/mecharm_interfaces/mecharm_interfaces/srv/detail/set_angles__struct.hpp
+[59.453s] -- Symlinking: /home/lanea/ros2_ws/install/mecharm_interfaces/include/mecharm_interfaces/mecharm_interfaces/srv/detail/set_angles__traits.hpp
+[59.461s] -- Symlinking: /home/lanea/ros2_ws/install/mecharm_interfaces/include/mecharm_interfaces/mecharm_interfaces/srv/detail/set_angles__type_support.hpp
+[59.472s] -- Symlinking: /home/lanea/ros2_ws/install/mecharm_interfaces/include/mecharm_interfaces/mecharm_interfaces/srv/detail/set_coords__builder.hpp
+[59.480s] -- Symlinking: /home/lanea/ros2_ws/install/mecharm_interfaces/include/mecharm_interfaces/mecharm_interfaces/srv/detail/set_coords__struct.hpp
+[59.487s] -- Symlinking: /home/lanea/ros2_ws/install/mecharm_interfaces/include/mecharm_interfaces/mecharm_interfaces/srv/detail/set_coords__traits.hpp
+[59.495s] -- Symlinking: /home/lanea/ros2_ws/install/mecharm_interfaces/include/mecharm_interfaces/mecharm_interfaces/srv/detail/set_coords__type_support.hpp
+[59.501s] -- Symlinking: /home/lanea/ros2_ws/install/mecharm_interfaces/include/mecharm_interfaces/mecharm_interfaces/srv/get_angles.hpp
+[59.508s] -- Symlinking: /home/lanea/ros2_ws/install/mecharm_interfaces/include/mecharm_interfaces/mecharm_interfaces/srv/get_coords.hpp
+[59.517s] -- Symlinking: /home/lanea/ros2_ws/install/mecharm_interfaces/include/mecharm_interfaces/mecharm_interfaces/srv/gripper_status.hpp
+[59.528s] -- Symlinking: /home/lanea/ros2_ws/install/mecharm_interfaces/include/mecharm_interfaces/mecharm_interfaces/srv/pump_status.hpp
+[59.535s] -- Symlinking: /home/lanea/ros2_ws/install/mecharm_interfaces/include/mecharm_interfaces/mecharm_interfaces/srv/set_angles.hpp
+[59.543s] -- Symlinking: /home/lanea/ros2_ws/install/mecharm_interfaces/include/mecharm_interfaces/mecharm_interfaces/srv/set_coords.hpp
+[59.551s] -- Symlinking: /home/lanea/ros2_ws/install/mecharm_interfaces/include/mecharm_interfaces/mecharm_interfaces/msg/detail/mecharm_angles__rosidl_typesupport_fastrtps_cpp.hpp
+[59.559s] -- Symlinking: /home/lanea/ros2_ws/install/mecharm_interfaces/include/mecharm_interfaces/mecharm_interfaces/msg/detail/mecharm_coords__rosidl_typesupport_fastrtps_cpp.hpp
+[59.566s] -- Symlinking: /home/lanea/ros2_ws/install/mecharm_interfaces/include/mecharm_interfaces/mecharm_interfaces/msg/detail/mecharm_gripper_status__rosidl_typesupport_fastrtps_cpp.hpp
+[59.575s] -- Symlinking: /home/lanea/ros2_ws/install/mecharm_interfaces/include/mecharm_interfaces/mecharm_interfaces/msg/detail/mecharm_pump_status__rosidl_typesupport_fastrtps_cpp.hpp
+[59.584s] -- Symlinking: /home/lanea/ros2_ws/install/mecharm_interfaces/include/mecharm_interfaces/mecharm_interfaces/msg/detail/mecharm_set_angles__rosidl_typesupport_fastrtps_cpp.hpp
+[59.592s] -- Symlinking: /home/lanea/ros2_ws/install/mecharm_interfaces/include/mecharm_interfaces/mecharm_interfaces/msg/detail/mecharm_set_coords__rosidl_typesupport_fastrtps_cpp.hpp
+[59.600s] -- Symlinking: /home/lanea/ros2_ws/install/mecharm_interfaces/include/mecharm_interfaces/mecharm_interfaces/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h
+[59.607s] -- Symlinking: /home/lanea/ros2_ws/install/mecharm_interfaces/include/mecharm_interfaces/mecharm_interfaces/srv/detail/get_angles__rosidl_typesupport_fastrtps_cpp.hpp
+[59.615s] -- Symlinking: /home/lanea/ros2_ws/install/mecharm_interfaces/include/mecharm_interfaces/mecharm_interfaces/srv/detail/get_coords__rosidl_typesupport_fastrtps_cpp.hpp
+[59.623s] -- Symlinking: /home/lanea/ros2_ws/install/mecharm_interfaces/include/mecharm_interfaces/mecharm_interfaces/srv/detail/gripper_status__rosidl_typesupport_fastrtps_cpp.hpp
+[59.633s] -- Symlinking: /home/lanea/ros2_ws/install/mecharm_interfaces/include/mecharm_interfaces/mecharm_interfaces/srv/detail/pump_status__rosidl_typesupport_fastrtps_cpp.hpp
+[59.642s] -- Symlinking: /home/lanea/ros2_ws/install/mecharm_interfaces/include/mecharm_interfaces/mecharm_interfaces/srv/detail/set_angles__rosidl_typesupport_fastrtps_cpp.hpp
+[59.650s] -- Symlinking: /home/lanea/ros2_ws/install/mecharm_interfaces/include/mecharm_interfaces/mecharm_interfaces/srv/detail/set_coords__rosidl_typesupport_fastrtps_cpp.hpp
+[59.657s] -- Symlinking: /home/lanea/ros2_ws/install/mecharm_interfaces/include/mecharm_interfaces/mecharm_interfaces/msg/detail/mecharm_angles__rosidl_typesupport_introspection_cpp.hpp
+[59.667s] -- Symlinking: /home/lanea/ros2_ws/install/mecharm_interfaces/include/mecharm_interfaces/mecharm_interfaces/msg/detail/mecharm_coords__rosidl_typesupport_introspection_cpp.hpp
+[59.674s] -- Symlinking: /home/lanea/ros2_ws/install/mecharm_interfaces/include/mecharm_interfaces/mecharm_interfaces/msg/detail/mecharm_gripper_status__rosidl_typesupport_introspection_cpp.hpp
+[59.682s] -- Symlinking: /home/lanea/ros2_ws/install/mecharm_interfaces/include/mecharm_interfaces/mecharm_interfaces/msg/detail/mecharm_pump_status__rosidl_typesupport_introspection_cpp.hpp
+[59.692s] -- Symlinking: /home/lanea/ros2_ws/install/mecharm_interfaces/include/mecharm_interfaces/mecharm_interfaces/msg/detail/mecharm_set_angles__rosidl_typesupport_introspection_cpp.hpp
+[59.702s] -- Symlinking: /home/lanea/ros2_ws/install/mecharm_interfaces/include/mecharm_interfaces/mecharm_interfaces/msg/detail/mecharm_set_coords__rosidl_typesupport_introspection_cpp.hpp
+[59.712s] -- Symlinking: /home/lanea/ros2_ws/install/mecharm_interfaces/include/mecharm_interfaces/mecharm_interfaces/srv/detail/get_angles__rosidl_typesupport_introspection_cpp.hpp
+[59.720s] -- Symlinking: /home/lanea/ros2_ws/install/mecharm_interfaces/include/mecharm_interfaces/mecharm_interfaces/srv/detail/get_coords__rosidl_typesupport_introspection_cpp.hpp
+[59.728s] -- Symlinking: /home/lanea/ros2_ws/install/mecharm_interfaces/include/mecharm_interfaces/mecharm_interfaces/srv/detail/gripper_status__rosidl_typesupport_introspection_cpp.hpp
+[59.737s] -- Symlinking: /home/lanea/ros2_ws/install/mecharm_interfaces/include/mecharm_interfaces/mecharm_interfaces/srv/detail/pump_status__rosidl_typesupport_introspection_cpp.hpp
+[59.749s] -- Symlinking: /home/lanea/ros2_ws/install/mecharm_interfaces/include/mecharm_interfaces/mecharm_interfaces/srv/detail/set_angles__rosidl_typesupport_introspection_cpp.hpp
+[59.757s] -- Symlinking: /home/lanea/ros2_ws/install/mecharm_interfaces/include/mecharm_interfaces/mecharm_interfaces/srv/detail/set_coords__rosidl_typesupport_introspection_cpp.hpp
+[59.766s] -- Symlinking: /home/lanea/ros2_ws/install/mecharm_interfaces/share/mecharm_interfaces/environment/pythonpath.sh
+[59.774s] -- Symlinking: /home/lanea/ros2_ws/install/mecharm_interfaces/share/mecharm_interfaces/environment/pythonpath.dsv
+[59.784s] -- Symlinking: /home/lanea/ros2_ws/install/mecharm_interfaces/local/lib/python3.10/dist-packages/mecharm_interfaces-0.0.0-py3.10.egg-info/PKG-INFO
+[59.792s] -- Symlinking: /home/lanea/ros2_ws/install/mecharm_interfaces/local/lib/python3.10/dist-packages/mecharm_interfaces-0.0.0-py3.10.egg-info/SOURCES.txt
+[59.800s] -- Symlinking: /home/lanea/ros2_ws/install/mecharm_interfaces/local/lib/python3.10/dist-packages/mecharm_interfaces-0.0.0-py3.10.egg-info/dependency_links.txt
+[59.812s] -- Symlinking: /home/lanea/ros2_ws/install/mecharm_interfaces/local/lib/python3.10/dist-packages/mecharm_interfaces-0.0.0-py3.10.egg-info/top_level.txt
+[59.821s] -- Symlinking: /home/lanea/ros2_ws/install/mecharm_interfaces/local/lib/python3.10/dist-packages/mecharm_interfaces/__init__.py
+[59.830s] -- Symlinking: /home/lanea/ros2_ws/install/mecharm_interfaces/local/lib/python3.10/dist-packages/mecharm_interfaces/_mecharm_interfaces_s.ep.rosidl_typesupport_c.c
+[59.839s] -- Symlinking: /home/lanea/ros2_ws/install/mecharm_interfaces/local/lib/python3.10/dist-packages/mecharm_interfaces/_mecharm_interfaces_s.ep.rosidl_typesupport_fastrtps_c.c
+[59.848s] -- Symlinking: /home/lanea/ros2_ws/install/mecharm_interfaces/local/lib/python3.10/dist-packages/mecharm_interfaces/_mecharm_interfaces_s.ep.rosidl_typesupport_introspection_c.c
+[59.856s] -- Symlinking: /home/lanea/ros2_ws/install/mecharm_interfaces/local/lib/python3.10/dist-packages/mecharm_interfaces/libmecharm_interfaces__rosidl_generator_py.so
+[59.865s] -- Symlinking: /home/lanea/ros2_ws/install/mecharm_interfaces/local/lib/python3.10/dist-packages/mecharm_interfaces/mecharm_interfaces_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so
+[59.878s] -- Symlinking: /home/lanea/ros2_ws/install/mecharm_interfaces/local/lib/python3.10/dist-packages/mecharm_interfaces/mecharm_interfaces_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so
+[59.887s] -- Symlinking: /home/lanea/ros2_ws/install/mecharm_interfaces/local/lib/python3.10/dist-packages/mecharm_interfaces/mecharm_interfaces_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so
+[59.896s] -- Symlinking: /home/lanea/ros2_ws/install/mecharm_interfaces/local/lib/python3.10/dist-packages/mecharm_interfaces/msg/__init__.py
+[59.906s] -- Symlinking: /home/lanea/ros2_ws/install/mecharm_interfaces/local/lib/python3.10/dist-packages/mecharm_interfaces/msg/_mecharm_angles.py
+[59.920s] -- Symlinking: /home/lanea/ros2_ws/install/mecharm_interfaces/local/lib/python3.10/dist-packages/mecharm_interfaces/msg/_mecharm_angles_s.c
+[59.943s] -- Symlinking: /home/lanea/ros2_ws/install/mecharm_interfaces/local/lib/python3.10/dist-packages/mecharm_interfaces/msg/_mecharm_coords.py
+[59.959s] -- Symlinking: /home/lanea/ros2_ws/install/mecharm_interfaces/local/lib/python3.10/dist-packages/mecharm_interfaces/msg/_mecharm_coords_s.c
+[59.978s] -- Symlinking: /home/lanea/ros2_ws/install/mecharm_interfaces/local/lib/python3.10/dist-packages/mecharm_interfaces/msg/_mecharm_gripper_status.py
+[60.000s] -- Symlinking: /home/lanea/ros2_ws/install/mecharm_interfaces/local/lib/python3.10/dist-packages/mecharm_interfaces/msg/_mecharm_gripper_status_s.c
+[60.021s] -- Symlinking: /home/lanea/ros2_ws/install/mecharm_interfaces/local/lib/python3.10/dist-packages/mecharm_interfaces/msg/_mecharm_pump_status.py
+[60.037s] -- Symlinking: /home/lanea/ros2_ws/install/mecharm_interfaces/local/lib/python3.10/dist-packages/mecharm_interfaces/msg/_mecharm_pump_status_s.c
+[60.061s] -- Symlinking: /home/lanea/ros2_ws/install/mecharm_interfaces/local/lib/python3.10/dist-packages/mecharm_interfaces/msg/_mecharm_set_angles.py
+[60.079s] -- Symlinking: /home/lanea/ros2_ws/install/mecharm_interfaces/local/lib/python3.10/dist-packages/mecharm_interfaces/msg/_mecharm_set_angles_s.c
+[60.104s] -- Symlinking: /home/lanea/ros2_ws/install/mecharm_interfaces/local/lib/python3.10/dist-packages/mecharm_interfaces/msg/_mecharm_set_coords.py
+[60.116s] -- Symlinking: /home/lanea/ros2_ws/install/mecharm_interfaces/local/lib/python3.10/dist-packages/mecharm_interfaces/msg/_mecharm_set_coords_s.c
+[60.133s] -- Symlinking: /home/lanea/ros2_ws/install/mecharm_interfaces/local/lib/python3.10/dist-packages/mecharm_interfaces/srv/__init__.py
+[60.151s] -- Symlinking: /home/lanea/ros2_ws/install/mecharm_interfaces/local/lib/python3.10/dist-packages/mecharm_interfaces/srv/_get_angles.py
+[60.163s] -- Symlinking: /home/lanea/ros2_ws/install/mecharm_interfaces/local/lib/python3.10/dist-packages/mecharm_interfaces/srv/_get_angles_s.c
+[60.179s] -- Symlinking: /home/lanea/ros2_ws/install/mecharm_interfaces/local/lib/python3.10/dist-packages/mecharm_interfaces/srv/_get_coords.py
+[60.198s] -- Symlinking: /home/lanea/ros2_ws/install/mecharm_interfaces/local/lib/python3.10/dist-packages/mecharm_interfaces/srv/_get_coords_s.c
+[60.218s] -- Symlinking: /home/lanea/ros2_ws/install/mecharm_interfaces/local/lib/python3.10/dist-packages/mecharm_interfaces/srv/_gripper_status.py
+[60.231s] -- Symlinking: /home/lanea/ros2_ws/install/mecharm_interfaces/local/lib/python3.10/dist-packages/mecharm_interfaces/srv/_gripper_status_s.c
+[60.256s] -- Symlinking: /home/lanea/ros2_ws/install/mecharm_interfaces/local/lib/python3.10/dist-packages/mecharm_interfaces/srv/_pump_status.py
+[60.275s] -- Symlinking: /home/lanea/ros2_ws/install/mecharm_interfaces/local/lib/python3.10/dist-packages/mecharm_interfaces/srv/_pump_status_s.c
+[60.288s] -- Symlinking: /home/lanea/ros2_ws/install/mecharm_interfaces/local/lib/python3.10/dist-packages/mecharm_interfaces/srv/_set_angles.py
+[60.307s] -- Symlinking: /home/lanea/ros2_ws/install/mecharm_interfaces/local/lib/python3.10/dist-packages/mecharm_interfaces/srv/_set_angles_s.c
+[60.324s] -- Symlinking: /home/lanea/ros2_ws/install/mecharm_interfaces/local/lib/python3.10/dist-packages/mecharm_interfaces/srv/_set_coords.py
+[60.340s] -- Symlinking: /home/lanea/ros2_ws/install/mecharm_interfaces/local/lib/python3.10/dist-packages/mecharm_interfaces/srv/_set_coords_s.c
+[60.353s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mecharm_interfaces/local/lib/python3.10/dist-packages/mecharm_interfaces/mecharm_interfaces_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so
+[60.353s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mecharm_interfaces/local/lib/python3.10/dist-packages/mecharm_interfaces/mecharm_interfaces_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so
+[60.354s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mecharm_interfaces/local/lib/python3.10/dist-packages/mecharm_interfaces/mecharm_interfaces_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so
+[60.355s] -- Symlinking: /home/lanea/ros2_ws/install/mecharm_interfaces/share/mecharm_interfaces/msg/MecharmAngles.idl
+[60.370s] -- Symlinking: /home/lanea/ros2_ws/install/mecharm_interfaces/share/mecharm_interfaces/msg/MecharmCoords.idl
+[60.383s] -- Symlinking: /home/lanea/ros2_ws/install/mecharm_interfaces/share/mecharm_interfaces/msg/MecharmSetAngles.idl
+[60.397s] -- Symlinking: /home/lanea/ros2_ws/install/mecharm_interfaces/share/mecharm_interfaces/msg/MecharmSetCoords.idl
+[60.412s] -- Symlinking: /home/lanea/ros2_ws/install/mecharm_interfaces/share/mecharm_interfaces/msg/MecharmGripperStatus.idl
+[60.427s] -- Symlinking: /home/lanea/ros2_ws/install/mecharm_interfaces/share/mecharm_interfaces/msg/MecharmPumpStatus.idl
+[60.446s] -- Symlinking: /home/lanea/ros2_ws/install/mecharm_interfaces/share/mecharm_interfaces/srv/GetAngles.idl
+[60.461s] -- Symlinking: /home/lanea/ros2_ws/install/mecharm_interfaces/share/mecharm_interfaces/srv/SetAngles.idl
+[60.476s] -- Symlinking: /home/lanea/ros2_ws/install/mecharm_interfaces/share/mecharm_interfaces/srv/GetCoords.idl
+[60.489s] -- Symlinking: /home/lanea/ros2_ws/install/mecharm_interfaces/share/mecharm_interfaces/srv/SetCoords.idl
+[60.504s] -- Symlinking: /home/lanea/ros2_ws/install/mecharm_interfaces/share/mecharm_interfaces/srv/GripperStatus.idl
+[60.518s] -- Symlinking: /home/lanea/ros2_ws/install/mecharm_interfaces/share/mecharm_interfaces/srv/PumpStatus.idl
+[60.531s] -- Symlinking: /home/lanea/ros2_ws/install/mecharm_interfaces/share/mecharm_interfaces/msg/MecharmAngles.msg
+[60.547s] -- Symlinking: /home/lanea/ros2_ws/install/mecharm_interfaces/share/mecharm_interfaces/msg/MecharmCoords.msg
+[60.564s] -- Symlinking: /home/lanea/ros2_ws/install/mecharm_interfaces/share/mecharm_interfaces/msg/MecharmSetAngles.msg
+[60.579s] -- Symlinking: /home/lanea/ros2_ws/install/mecharm_interfaces/share/mecharm_interfaces/msg/MecharmSetCoords.msg
+[60.595s] -- Symlinking: /home/lanea/ros2_ws/install/mecharm_interfaces/share/mecharm_interfaces/msg/MecharmGripperStatus.msg
+[60.616s] -- Symlinking: /home/lanea/ros2_ws/install/mecharm_interfaces/share/mecharm_interfaces/msg/MecharmPumpStatus.msg
+[60.628s] -- Symlinking: /home/lanea/ros2_ws/install/mecharm_interfaces/share/mecharm_interfaces/srv/GetAngles.srv
+[60.645s] -- Symlinking: /home/lanea/ros2_ws/install/mecharm_interfaces/share/mecharm_interfaces/srv/GetAngles_Request.msg
+[60.663s] -- Symlinking: /home/lanea/ros2_ws/install/mecharm_interfaces/share/mecharm_interfaces/srv/GetAngles_Response.msg
+[60.677s] -- Symlinking: /home/lanea/ros2_ws/install/mecharm_interfaces/share/mecharm_interfaces/srv/SetAngles.srv
+[60.689s] -- Symlinking: /home/lanea/ros2_ws/install/mecharm_interfaces/share/mecharm_interfaces/srv/SetAngles_Request.msg
+[60.704s] -- Symlinking: /home/lanea/ros2_ws/install/mecharm_interfaces/share/mecharm_interfaces/srv/SetAngles_Response.msg
+[60.717s] -- Symlinking: /home/lanea/ros2_ws/install/mecharm_interfaces/share/mecharm_interfaces/srv/GetCoords.srv
+[60.731s] -- Symlinking: /home/lanea/ros2_ws/install/mecharm_interfaces/share/mecharm_interfaces/srv/GetCoords_Request.msg
+[60.743s] -- Symlinking: /home/lanea/ros2_ws/install/mecharm_interfaces/share/mecharm_interfaces/srv/GetCoords_Response.msg
+[60.765s] -- Symlinking: /home/lanea/ros2_ws/install/mecharm_interfaces/share/mecharm_interfaces/srv/SetCoords.srv
+[60.789s] -- Symlinking: /home/lanea/ros2_ws/install/mecharm_interfaces/share/mecharm_interfaces/srv/SetCoords_Request.msg
+[60.805s] -- Symlinking: /home/lanea/ros2_ws/install/mecharm_interfaces/share/mecharm_interfaces/srv/SetCoords_Response.msg
+[60.821s] -- Symlinking: /home/lanea/ros2_ws/install/mecharm_interfaces/share/mecharm_interfaces/srv/GripperStatus.srv
+[60.833s] -- Symlinking: /home/lanea/ros2_ws/install/mecharm_interfaces/share/mecharm_interfaces/srv/GripperStatus_Request.msg
+[60.851s] -- Symlinking: /home/lanea/ros2_ws/install/mecharm_interfaces/share/mecharm_interfaces/srv/GripperStatus_Response.msg
+[60.867s] -- Symlinking: /home/lanea/ros2_ws/install/mecharm_interfaces/share/mecharm_interfaces/srv/PumpStatus.srv
+[60.885s] -- Symlinking: /home/lanea/ros2_ws/install/mecharm_interfaces/share/mecharm_interfaces/srv/PumpStatus_Request.msg
+[60.902s] -- Symlinking: /home/lanea/ros2_ws/install/mecharm_interfaces/share/mecharm_interfaces/srv/PumpStatus_Response.msg
+[60.925s] -- Symlinking: /home/lanea/ros2_ws/install/mecharm_interfaces/share/ament_index/resource_index/package_run_dependencies/mecharm_interfaces
+[60.947s] -- Symlinking: /home/lanea/ros2_ws/install/mecharm_interfaces/share/ament_index/resource_index/parent_prefix_path/mecharm_interfaces
+[60.964s] -- Symlinking: /home/lanea/ros2_ws/install/mecharm_interfaces/share/mecharm_interfaces/environment/ament_prefix_path.sh
+[60.971s] -- Symlinking: /home/lanea/ros2_ws/install/mecharm_interfaces/share/mecharm_interfaces/environment/ament_prefix_path.dsv
+[60.980s] -- Symlinking: /home/lanea/ros2_ws/install/mecharm_interfaces/share/mecharm_interfaces/environment/path.sh
+[60.989s] -- Symlinking: /home/lanea/ros2_ws/install/mecharm_interfaces/share/mecharm_interfaces/environment/path.dsv
+[61.000s] -- Symlinking: /home/lanea/ros2_ws/install/mecharm_interfaces/share/mecharm_interfaces/local_setup.bash
+[61.010s] -- Symlinking: /home/lanea/ros2_ws/install/mecharm_interfaces/share/mecharm_interfaces/local_setup.sh
+[61.017s] -- Symlinking: /home/lanea/ros2_ws/install/mecharm_interfaces/share/mecharm_interfaces/local_setup.zsh
+[61.028s] -- Symlinking: /home/lanea/ros2_ws/install/mecharm_interfaces/share/mecharm_interfaces/local_setup.dsv
+[61.038s] -- Symlinking: /home/lanea/ros2_ws/install/mecharm_interfaces/share/mecharm_interfaces/package.dsv
+[61.044s] -- Symlinking: /home/lanea/ros2_ws/install/mecharm_interfaces/share/ament_index/resource_index/packages/mecharm_interfaces
+[61.052s] -- Symlinking: /home/lanea/ros2_ws/install/mecharm_interfaces/share/mecharm_interfaces/cmake/rosidl_cmake-extras.cmake
+[61.060s] -- Symlinking: /home/lanea/ros2_ws/install/mecharm_interfaces/share/mecharm_interfaces/cmake/ament_cmake_export_dependencies-extras.cmake
+[61.069s] -- Symlinking: /home/lanea/ros2_ws/install/mecharm_interfaces/share/mecharm_interfaces/cmake/ament_cmake_export_include_directories-extras.cmake
+[61.075s] -- Symlinking: /home/lanea/ros2_ws/install/mecharm_interfaces/share/mecharm_interfaces/cmake/ament_cmake_export_libraries-extras.cmake
+[61.083s] -- Symlinking: /home/lanea/ros2_ws/install/mecharm_interfaces/share/mecharm_interfaces/cmake/ament_cmake_export_targets-extras.cmake
+[61.094s] -- Symlinking: /home/lanea/ros2_ws/install/mecharm_interfaces/share/mecharm_interfaces/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake
+[61.103s] -- Symlinking: /home/lanea/ros2_ws/install/mecharm_interfaces/share/mecharm_interfaces/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake
+[61.112s] -- Symlinking: /home/lanea/ros2_ws/install/mecharm_interfaces/share/mecharm_interfaces/cmake/mecharm_interfacesConfig.cmake
+[61.119s] -- Symlinking: /home/lanea/ros2_ws/install/mecharm_interfaces/share/mecharm_interfaces/cmake/mecharm_interfacesConfig-version.cmake
+[61.127s] -- Symlinking: /home/lanea/ros2_ws/install/mecharm_interfaces/share/mecharm_interfaces/package.xml
+[61.136s] -- Installing: /home/lanea/ros2_ws/install/mecharm_interfaces/lib/libmecharm_interfaces__rosidl_generator_c.so
+[61.136s] -- Set runtime path of "/home/lanea/ros2_ws/install/mecharm_interfaces/lib/libmecharm_interfaces__rosidl_generator_c.so" to ""
+[61.136s] -- Installing: /home/lanea/ros2_ws/install/mecharm_interfaces/lib/libmecharm_interfaces__rosidl_typesupport_fastrtps_c.so
+[61.137s] -- Set runtime path of "/home/lanea/ros2_ws/install/mecharm_interfaces/lib/libmecharm_interfaces__rosidl_typesupport_fastrtps_c.so" to ""
+[61.137s] -- Installing: /home/lanea/ros2_ws/install/mecharm_interfaces/lib/libmecharm_interfaces__rosidl_typesupport_introspection_c.so
+[61.137s] -- Set runtime path of "/home/lanea/ros2_ws/install/mecharm_interfaces/lib/libmecharm_interfaces__rosidl_typesupport_introspection_c.so" to ""
+[61.138s] -- Installing: /home/lanea/ros2_ws/install/mecharm_interfaces/lib/libmecharm_interfaces__rosidl_typesupport_c.so
+[61.138s] -- Set runtime path of "/home/lanea/ros2_ws/install/mecharm_interfaces/lib/libmecharm_interfaces__rosidl_typesupport_c.so" to ""
+[61.138s] -- Installing: /home/lanea/ros2_ws/install/mecharm_interfaces/lib/libmecharm_interfaces__rosidl_typesupport_fastrtps_cpp.so
+[61.139s] -- Set runtime path of "/home/lanea/ros2_ws/install/mecharm_interfaces/lib/libmecharm_interfaces__rosidl_typesupport_fastrtps_cpp.so" to ""
+[61.139s] -- Installing: /home/lanea/ros2_ws/install/mecharm_interfaces/lib/libmecharm_interfaces__rosidl_typesupport_introspection_cpp.so
+[61.139s] -- Set runtime path of "/home/lanea/ros2_ws/install/mecharm_interfaces/lib/libmecharm_interfaces__rosidl_typesupport_introspection_cpp.so" to ""
+[61.140s] -- Installing: /home/lanea/ros2_ws/install/mecharm_interfaces/lib/libmecharm_interfaces__rosidl_typesupport_cpp.so
+[61.140s] -- Set runtime path of "/home/lanea/ros2_ws/install/mecharm_interfaces/lib/libmecharm_interfaces__rosidl_typesupport_cpp.so" to ""
+[61.187s] Listing '/home/lanea/ros2_ws/install/mecharm_interfaces/local/lib/python3.10/dist-packages/mecharm_interfaces'...
+[61.187s] Compiling '/home/lanea/ros2_ws/install/mecharm_interfaces/local/lib/python3.10/dist-packages/mecharm_interfaces/__init__.py'...
+[61.187s] Listing '/home/lanea/ros2_ws/install/mecharm_interfaces/local/lib/python3.10/dist-packages/mecharm_interfaces/msg'...
+[61.187s] Compiling '/home/lanea/ros2_ws/install/mecharm_interfaces/local/lib/python3.10/dist-packages/mecharm_interfaces/msg/__init__.py'...
+[61.187s] Compiling '/home/lanea/ros2_ws/install/mecharm_interfaces/local/lib/python3.10/dist-packages/mecharm_interfaces/msg/_mecharm_angles.py'...
+[61.187s] Compiling '/home/lanea/ros2_ws/install/mecharm_interfaces/local/lib/python3.10/dist-packages/mecharm_interfaces/msg/_mecharm_coords.py'...
+[61.187s] Compiling '/home/lanea/ros2_ws/install/mecharm_interfaces/local/lib/python3.10/dist-packages/mecharm_interfaces/msg/_mecharm_gripper_status.py'...
+[61.188s] Compiling '/home/lanea/ros2_ws/install/mecharm_interfaces/local/lib/python3.10/dist-packages/mecharm_interfaces/msg/_mecharm_pump_status.py'...
+[61.188s] Compiling '/home/lanea/ros2_ws/install/mecharm_interfaces/local/lib/python3.10/dist-packages/mecharm_interfaces/msg/_mecharm_set_angles.py'...
+[61.188s] Compiling '/home/lanea/ros2_ws/install/mecharm_interfaces/local/lib/python3.10/dist-packages/mecharm_interfaces/msg/_mecharm_set_coords.py'...
+[61.188s] Listing '/home/lanea/ros2_ws/install/mecharm_interfaces/local/lib/python3.10/dist-packages/mecharm_interfaces/srv'...
+[61.188s] Compiling '/home/lanea/ros2_ws/install/mecharm_interfaces/local/lib/python3.10/dist-packages/mecharm_interfaces/srv/__init__.py'...
+[61.188s] Compiling '/home/lanea/ros2_ws/install/mecharm_interfaces/local/lib/python3.10/dist-packages/mecharm_interfaces/srv/_get_angles.py'...
+[61.188s] Compiling '/home/lanea/ros2_ws/install/mecharm_interfaces/local/lib/python3.10/dist-packages/mecharm_interfaces/srv/_get_coords.py'...
+[61.188s] Compiling '/home/lanea/ros2_ws/install/mecharm_interfaces/local/lib/python3.10/dist-packages/mecharm_interfaces/srv/_gripper_status.py'...
+[61.188s] Compiling '/home/lanea/ros2_ws/install/mecharm_interfaces/local/lib/python3.10/dist-packages/mecharm_interfaces/srv/_pump_status.py'...
+[61.188s] Compiling '/home/lanea/ros2_ws/install/mecharm_interfaces/local/lib/python3.10/dist-packages/mecharm_interfaces/srv/_set_angles.py'...
+[61.188s] Compiling '/home/lanea/ros2_ws/install/mecharm_interfaces/local/lib/python3.10/dist-packages/mecharm_interfaces/srv/_set_coords.py'...
+[61.191s] -- Installing: /home/lanea/ros2_ws/install/mecharm_interfaces/lib/libmecharm_interfaces__rosidl_generator_py.so
+[61.191s] -- Set runtime path of "/home/lanea/ros2_ws/install/mecharm_interfaces/lib/libmecharm_interfaces__rosidl_generator_py.so" to ""
+[61.192s] -- Installing: /home/lanea/ros2_ws/install/mecharm_interfaces/share/mecharm_interfaces/cmake/export_mecharm_interfaces__rosidl_generator_cExport.cmake
+[61.192s] -- Installing: /home/lanea/ros2_ws/install/mecharm_interfaces/share/mecharm_interfaces/cmake/export_mecharm_interfaces__rosidl_generator_cExport-noconfig.cmake
+[61.192s] -- Installing: /home/lanea/ros2_ws/install/mecharm_interfaces/share/mecharm_interfaces/cmake/export_mecharm_interfaces__rosidl_typesupport_fastrtps_cExport.cmake
+[61.193s] -- Installing: /home/lanea/ros2_ws/install/mecharm_interfaces/share/mecharm_interfaces/cmake/export_mecharm_interfaces__rosidl_typesupport_fastrtps_cExport-noconfig.cmake
+[61.193s] -- Installing: /home/lanea/ros2_ws/install/mecharm_interfaces/share/mecharm_interfaces/cmake/mecharm_interfaces__rosidl_typesupport_introspection_cExport.cmake
+[61.193s] -- Installing: /home/lanea/ros2_ws/install/mecharm_interfaces/share/mecharm_interfaces/cmake/mecharm_interfaces__rosidl_typesupport_introspection_cExport-noconfig.cmake
+[61.193s] -- Installing: /home/lanea/ros2_ws/install/mecharm_interfaces/share/mecharm_interfaces/cmake/mecharm_interfaces__rosidl_typesupport_cExport.cmake
+[61.194s] -- Installing: /home/lanea/ros2_ws/install/mecharm_interfaces/share/mecharm_interfaces/cmake/mecharm_interfaces__rosidl_typesupport_cExport-noconfig.cmake
+[61.194s] -- Installing: /home/lanea/ros2_ws/install/mecharm_interfaces/share/mecharm_interfaces/cmake/export_mecharm_interfaces__rosidl_generator_cppExport.cmake
+[61.194s] -- Installing: /home/lanea/ros2_ws/install/mecharm_interfaces/share/mecharm_interfaces/cmake/export_mecharm_interfaces__rosidl_typesupport_fastrtps_cppExport.cmake
+[61.194s] -- Installing: /home/lanea/ros2_ws/install/mecharm_interfaces/share/mecharm_interfaces/cmake/export_mecharm_interfaces__rosidl_typesupport_fastrtps_cppExport-noconfig.cmake
+[61.195s] -- Installing: /home/lanea/ros2_ws/install/mecharm_interfaces/share/mecharm_interfaces/cmake/mecharm_interfaces__rosidl_typesupport_introspection_cppExport.cmake
+[61.195s] -- Installing: /home/lanea/ros2_ws/install/mecharm_interfaces/share/mecharm_interfaces/cmake/mecharm_interfaces__rosidl_typesupport_introspection_cppExport-noconfig.cmake
+[61.195s] -- Installing: /home/lanea/ros2_ws/install/mecharm_interfaces/share/mecharm_interfaces/cmake/mecharm_interfaces__rosidl_typesupport_cppExport.cmake
+[61.195s] -- Installing: /home/lanea/ros2_ws/install/mecharm_interfaces/share/mecharm_interfaces/cmake/mecharm_interfaces__rosidl_typesupport_cppExport-noconfig.cmake
+[61.195s] -- Installing: /home/lanea/ros2_ws/install/mecharm_interfaces/share/mecharm_interfaces/cmake/export_mecharm_interfaces__rosidl_generator_pyExport.cmake
+[61.195s] -- Installing: /home/lanea/ros2_ws/install/mecharm_interfaces/share/mecharm_interfaces/cmake/export_mecharm_interfaces__rosidl_generator_pyExport-noconfig.cmake
+[61.198s] Invoked command in '/home/lanea/ros2_ws/build/mecharm_interfaces' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/lanea/ros2_ws/build/mecharm_interfaces

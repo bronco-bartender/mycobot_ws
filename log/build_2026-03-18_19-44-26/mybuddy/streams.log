@@ -1,0 +1,33 @@
+[3.324s] Invoking command in '/home/lanea/ros2_ws/build/mybuddy': AMENT_PREFIX_PATH=/home/lanea/ros2_ws/install/mycobot_description:${AMENT_PREFIX_PATH} PYTHONPATH=/home/lanea/ros2_ws/build/mybuddy/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/lanea/ros2_ws/install/mybuddy/lib/python3.10/site-packages:/home/lanea/ros2_ws/build/mycobot_description:/home/lanea/ros2_ws/install/mycobot_description/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/lanea/ros2_ws/build/mybuddy/build --no-deps symlink_data
+[4.528s] running develop
+[5.045s] running egg_info
+[5.046s] creating mybuddy.egg-info
+[5.049s] writing mybuddy.egg-info/PKG-INFO
+[5.052s] writing dependency_links to mybuddy.egg-info/dependency_links.txt
+[5.053s] writing entry points to mybuddy.egg-info/entry_points.txt
+[5.056s] writing requirements to mybuddy.egg-info/requires.txt
+[5.056s] writing top-level names to mybuddy.egg-info/top_level.txt
+[5.058s] writing manifest file 'mybuddy.egg-info/SOURCES.txt'
+[5.067s] reading manifest file 'mybuddy.egg-info/SOURCES.txt'
+[5.068s] writing manifest file 'mybuddy.egg-info/SOURCES.txt'
+[5.070s] running build_ext
+[5.071s] Creating /home/lanea/ros2_ws/install/mybuddy/lib/python3.10/site-packages/mybuddy.egg-link (link to .)
+[5.072s] Installing follow_display script to /home/lanea/ros2_ws/install/mybuddy/lib/mybuddy
+[5.073s] Installing listen_real script to /home/lanea/ros2_ws/install/mybuddy/lib/mybuddy
+[5.077s] Installing listen_real_of_topic script to /home/lanea/ros2_ws/install/mybuddy/lib/mybuddy
+[5.078s] Installing slider_control script to /home/lanea/ros2_ws/install/mybuddy/lib/mybuddy
+[5.078s] 
+[5.079s] Installed /home/lanea/ros2_ws/build/mybuddy
+[5.079s] running symlink_data
+[5.080s] creating /home/lanea/ros2_ws/install/mybuddy/share/ament_index
+[5.083s] creating /home/lanea/ros2_ws/install/mybuddy/share/ament_index/resource_index
+[5.084s] creating /home/lanea/ros2_ws/install/mybuddy/share/ament_index/resource_index/packages
+[5.084s] symbolically linking /home/lanea/ros2_ws/build/mybuddy/resource/mybuddy -> /home/lanea/ros2_ws/install/mybuddy/share/ament_index/resource_index/packages
+[5.084s] symbolically linking /home/lanea/ros2_ws/build/mybuddy/package.xml -> /home/lanea/ros2_ws/install/mybuddy/share/mybuddy
+[5.085s] creating /home/lanea/ros2_ws/install/mybuddy/share/mybuddy/launch
+[5.085s] symbolically linking /home/lanea/ros2_ws/build/mybuddy/launch/test.launch.py -> /home/lanea/ros2_ws/install/mybuddy/share/mybuddy/launch
+[5.085s] symbolically linking /home/lanea/ros2_ws/build/mybuddy/launch/mybuddy_follow.launch.py -> /home/lanea/ros2_ws/install/mybuddy/share/mybuddy/launch
+[5.085s] symbolically linking /home/lanea/ros2_ws/build/mybuddy/launch/slider_control.launch.py -> /home/lanea/ros2_ws/install/mybuddy/share/mybuddy/launch
+[5.086s] creating /home/lanea/ros2_ws/install/mybuddy/share/mybuddy/config
+[5.086s] symbolically linking /home/lanea/ros2_ws/build/mybuddy/config/dual_arm.rviz -> /home/lanea/ros2_ws/install/mybuddy/share/mybuddy/config
+[5.163s] Invoked command in '/home/lanea/ros2_ws/build/mybuddy' returned '0': AMENT_PREFIX_PATH=/home/lanea/ros2_ws/install/mycobot_description:${AMENT_PREFIX_PATH} PYTHONPATH=/home/lanea/ros2_ws/build/mybuddy/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/lanea/ros2_ws/install/mybuddy/lib/python3.10/site-packages:/home/lanea/ros2_ws/build/mycobot_description:/home/lanea/ros2_ws/install/mycobot_description/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/lanea/ros2_ws/build/mybuddy/build --no-deps symlink_data

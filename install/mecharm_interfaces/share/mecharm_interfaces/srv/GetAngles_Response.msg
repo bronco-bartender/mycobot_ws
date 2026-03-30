@@ -1,0 +1,1 @@
+/home/lanea/ros2_ws/build/mecharm_interfaces/rosidl_cmake/srv/GetAngles_Response.msg

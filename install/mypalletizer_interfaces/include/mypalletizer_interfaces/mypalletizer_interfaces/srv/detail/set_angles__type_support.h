@@ -1,0 +1,1 @@
+/home/lanea/ros2_ws/build/mypalletizer_interfaces/rosidl_generator_c/mypalletizer_interfaces/srv/detail/set_angles__type_support.h

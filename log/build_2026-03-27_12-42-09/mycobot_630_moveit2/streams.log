@@ -1,0 +1,48 @@
+[2.178s] Invoking command in '/home/lanea/ros2_ws/build/mycobot_630_moveit2': AMENT_PREFIX_PATH=/home/lanea/ros2_ws/install/mycobot_description:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/opt/ros/humble PYTHONPATH=/home/lanea/ros2_ws/install/mycobot_description/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/cmake /home/lanea/ros2_ws/src/mycobot_ros2/mycobot_pro/mycobot_630_moveit2 -DCMAKE_INSTALL_PREFIX=/home/lanea/ros2_ws/install/mycobot_630_moveit2
+[4.036s] -- Found ament_cmake: 1.3.13 (/opt/ros/humble/share/ament_cmake/cmake)
+[4.037s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[4.038s] -- Configuring done
+[4.038s] -- Generating done
+[4.038s] -- Build files have been written to: /home/lanea/ros2_ws/build/mycobot_630_moveit2
+[4.064s] Invoked command in '/home/lanea/ros2_ws/build/mycobot_630_moveit2' returned '0': AMENT_PREFIX_PATH=/home/lanea/ros2_ws/install/mycobot_description:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/opt/ros/humble PYTHONPATH=/home/lanea/ros2_ws/install/mycobot_description/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/cmake /home/lanea/ros2_ws/src/mycobot_ros2/mycobot_pro/mycobot_630_moveit2 -DCMAKE_INSTALL_PREFIX=/home/lanea/ros2_ws/install/mycobot_630_moveit2
+[4.066s] Invoking command in '/home/lanea/ros2_ws/build/mycobot_630_moveit2': AMENT_PREFIX_PATH=/home/lanea/ros2_ws/install/mycobot_description:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/opt/ros/humble PYTHONPATH=/home/lanea/ros2_ws/install/mycobot_description/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/cmake --build /home/lanea/ros2_ws/build/mycobot_630_moveit2 -- -j12 -l12
+[4.162s] Invoked command in '/home/lanea/ros2_ws/build/mycobot_630_moveit2' returned '0': AMENT_PREFIX_PATH=/home/lanea/ros2_ws/install/mycobot_description:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/opt/ros/humble PYTHONPATH=/home/lanea/ros2_ws/install/mycobot_description/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/cmake --build /home/lanea/ros2_ws/build/mycobot_630_moveit2 -- -j12 -l12
+[4.179s] Invoking command in '/home/lanea/ros2_ws/build/mycobot_630_moveit2': AMENT_PREFIX_PATH=/home/lanea/ros2_ws/install/mycobot_description:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/opt/ros/humble PYTHONPATH=/home/lanea/ros2_ws/install/mycobot_description/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/cmake --install /home/lanea/ros2_ws/build/mycobot_630_moveit2
+[4.192s] -- Install configuration: ""
+[4.192s] -- Execute custom install script
+[4.192s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mycobot_630_moveit2/share/ament_index/resource_index/package_run_dependencies/mycobot_630_moveit2
+[4.194s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mycobot_630_moveit2/share/ament_index/resource_index/parent_prefix_path/mycobot_630_moveit2
+[4.194s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mycobot_630_moveit2/share/mycobot_630_moveit2/environment/ament_prefix_path.sh
+[4.194s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mycobot_630_moveit2/share/mycobot_630_moveit2/environment/ament_prefix_path.dsv
+[4.194s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mycobot_630_moveit2/share/mycobot_630_moveit2/environment/path.sh
+[4.194s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mycobot_630_moveit2/share/mycobot_630_moveit2/environment/path.dsv
+[4.194s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mycobot_630_moveit2/share/mycobot_630_moveit2/local_setup.bash
+[4.197s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mycobot_630_moveit2/share/mycobot_630_moveit2/local_setup.sh
+[4.197s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mycobot_630_moveit2/share/mycobot_630_moveit2/local_setup.zsh
+[4.197s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mycobot_630_moveit2/share/mycobot_630_moveit2/local_setup.dsv
+[4.197s] -- Symlinking: /home/lanea/ros2_ws/install/mycobot_630_moveit2/share/mycobot_630_moveit2/package.dsv
+[4.225s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mycobot_630_moveit2/share/ament_index/resource_index/packages/mycobot_630_moveit2
+[4.226s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mycobot_630_moveit2/share/mycobot_630_moveit2/cmake/mycobot_630_moveit2Config.cmake
+[4.226s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mycobot_630_moveit2/share/mycobot_630_moveit2/cmake/mycobot_630_moveit2Config-version.cmake
+[4.226s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mycobot_630_moveit2/share/mycobot_630_moveit2/package.xml
+[4.228s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mycobot_630_moveit2/share/mycobot_630_moveit2/launch/demo.launch.py
+[4.228s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mycobot_630_moveit2/share/mycobot_630_moveit2/launch/move_group.launch.py
+[4.228s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mycobot_630_moveit2/share/mycobot_630_moveit2/launch/moveit_rviz.launch.py
+[4.229s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mycobot_630_moveit2/share/mycobot_630_moveit2/launch/rsp.launch.py
+[4.229s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mycobot_630_moveit2/share/mycobot_630_moveit2/launch/setup_assistant.launch.py
+[4.229s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mycobot_630_moveit2/share/mycobot_630_moveit2/launch/spawn_controllers.launch.py
+[4.229s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mycobot_630_moveit2/share/mycobot_630_moveit2/launch/static_virtual_joint_tfs.launch.py
+[4.230s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mycobot_630_moveit2/share/mycobot_630_moveit2/launch/warehouse_db.launch.py
+[4.231s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mycobot_630_moveit2/share/mycobot_630_moveit2/config/firefighter.ros2_control.xacro
+[4.232s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mycobot_630_moveit2/share/mycobot_630_moveit2/config/firefighter.srdf
+[4.232s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mycobot_630_moveit2/share/mycobot_630_moveit2/config/firefighter.urdf.xacro
+[4.232s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mycobot_630_moveit2/share/mycobot_630_moveit2/config/initial_positions.yaml
+[4.232s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mycobot_630_moveit2/share/mycobot_630_moveit2/config/joint_limits.yaml
+[4.232s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mycobot_630_moveit2/share/mycobot_630_moveit2/config/kinematics.yaml
+[4.233s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mycobot_630_moveit2/share/mycobot_630_moveit2/config/moveit.rviz
+[4.233s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mycobot_630_moveit2/share/mycobot_630_moveit2/config/moveit_controllers.yaml
+[4.233s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mycobot_630_moveit2/share/mycobot_630_moveit2/config/pilz_cartesian_limits.yaml
+[4.233s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mycobot_630_moveit2/share/mycobot_630_moveit2/config/ros2_controllers.yaml
+[4.233s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mycobot_630_moveit2/share/mycobot_630_moveit2/config/sensors_3d.yaml
+[4.233s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mycobot_630_moveit2/share/mycobot_630_moveit2/.setup_assistant
+[4.244s] Invoked command in '/home/lanea/ros2_ws/build/mycobot_630_moveit2' returned '0': AMENT_PREFIX_PATH=/home/lanea/ros2_ws/install/mycobot_description:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/opt/ros/humble PYTHONPATH=/home/lanea/ros2_ws/install/mycobot_description/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/cmake --install /home/lanea/ros2_ws/build/mycobot_630_moveit2

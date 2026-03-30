@@ -1,0 +1,1 @@
+/home/lanea/ros2_ws/build/mycobot_280_arduino/launch/simple_gui.launch.py

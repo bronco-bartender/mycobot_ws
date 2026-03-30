@@ -1,0 +1,1 @@
+/home/lanea/ros2_ws/src/mycobot_ros2/mycobot_pro/pro450_moveit2/launch/warehouse_db.launch.py

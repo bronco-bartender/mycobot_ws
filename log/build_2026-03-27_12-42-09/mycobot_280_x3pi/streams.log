@@ -1,0 +1,72 @@
+[5.834s] Invoking command in '/home/lanea/ros2_ws/build/mycobot_280_x3pi': AMENT_PREFIX_PATH=/home/lanea/ros2_ws/install/mycobot_description:${AMENT_PREFIX_PATH} PYTHONPATH=/home/lanea/ros2_ws/build/mycobot_280_x3pi/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/lanea/ros2_ws/install/mycobot_280_x3pi/lib/python3.10/site-packages:/home/lanea/ros2_ws/install/mycobot_description/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --uninstall --editable --build-directory /home/lanea/ros2_ws/build/mycobot_280_x3pi/build
+[6.981s] running develop
+[7.010s] Removing /home/lanea/ros2_ws/install/mycobot_280_x3pi/lib/python3.10/site-packages/mycobot-280-x3pi.egg-link (link to .)
+[7.135s] Invoked command in '/home/lanea/ros2_ws/build/mycobot_280_x3pi' returned '0': AMENT_PREFIX_PATH=/home/lanea/ros2_ws/install/mycobot_description:${AMENT_PREFIX_PATH} PYTHONPATH=/home/lanea/ros2_ws/build/mycobot_280_x3pi/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/lanea/ros2_ws/install/mycobot_280_x3pi/lib/python3.10/site-packages:/home/lanea/ros2_ws/install/mycobot_description/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --uninstall --editable --build-directory /home/lanea/ros2_ws/build/mycobot_280_x3pi/build
+[7.136s] Invoking command in '/home/lanea/ros2_ws/src/mycobot_ros2/mycobot_280/mycobot_280_x3pi': AMENT_PREFIX_PATH=/home/lanea/ros2_ws/install/mycobot_description:${AMENT_PREFIX_PATH} PYTHONPATH=/home/lanea/ros2_ws/build/mycobot_280_x3pi/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/lanea/ros2_ws/install/mycobot_280_x3pi/lib/python3.10/site-packages:/home/lanea/ros2_ws/install/mycobot_description/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../../../build/mycobot_280_x3pi build --build-base /home/lanea/ros2_ws/build/mycobot_280_x3pi/build install --record /home/lanea/ros2_ws/build/mycobot_280_x3pi/install.log --single-version-externally-managed install_data --force
+[7.954s] running egg_info
+[7.963s] writing ../../../../build/mycobot_280_x3pi/mycobot_280_x3pi.egg-info/PKG-INFO
+[7.963s] writing dependency_links to ../../../../build/mycobot_280_x3pi/mycobot_280_x3pi.egg-info/dependency_links.txt
+[7.963s] writing entry points to ../../../../build/mycobot_280_x3pi/mycobot_280_x3pi.egg-info/entry_points.txt
+[7.964s] writing requirements to ../../../../build/mycobot_280_x3pi/mycobot_280_x3pi.egg-info/requires.txt
+[7.964s] writing top-level names to ../../../../build/mycobot_280_x3pi/mycobot_280_x3pi.egg-info/top_level.txt
+[7.976s] reading manifest file '../../../../build/mycobot_280_x3pi/mycobot_280_x3pi.egg-info/SOURCES.txt'
+[7.984s] adding license file 'LICENSE'
+[7.991s] writing manifest file '../../../../build/mycobot_280_x3pi/mycobot_280_x3pi.egg-info/SOURCES.txt'
+[7.992s] running build
+[7.992s] running build_py
+[7.992s] creating /home/lanea/ros2_ws/build/mycobot_280_x3pi/build
+[7.993s] creating /home/lanea/ros2_ws/build/mycobot_280_x3pi/build/lib
+[7.997s] creating /home/lanea/ros2_ws/build/mycobot_280_x3pi/build/lib/mycobot_280_x3pi
+[7.997s] copying mycobot_280_x3pi/__init__.py -> /home/lanea/ros2_ws/build/mycobot_280_x3pi/build/lib/mycobot_280_x3pi
+[7.997s] copying mycobot_280_x3pi/opencv_camera.py -> /home/lanea/ros2_ws/build/mycobot_280_x3pi/build/lib/mycobot_280_x3pi
+[7.998s] copying mycobot_280_x3pi/slider_control.py -> /home/lanea/ros2_ws/build/mycobot_280_x3pi/build/lib/mycobot_280_x3pi
+[7.998s] copying mycobot_280_x3pi/simple_gui.py -> /home/lanea/ros2_ws/build/mycobot_280_x3pi/build/lib/mycobot_280_x3pi
+[7.998s] copying mycobot_280_x3pi/teleop_keyboard.py -> /home/lanea/ros2_ws/build/mycobot_280_x3pi/build/lib/mycobot_280_x3pi
+[7.999s] copying mycobot_280_x3pi/follow_display.py -> /home/lanea/ros2_ws/build/mycobot_280_x3pi/build/lib/mycobot_280_x3pi
+[7.999s] copying mycobot_280_x3pi/listen_real_of_topic.py -> /home/lanea/ros2_ws/build/mycobot_280_x3pi/build/lib/mycobot_280_x3pi
+[8.000s] copying mycobot_280_x3pi/listen_real.py -> /home/lanea/ros2_ws/build/mycobot_280_x3pi/build/lib/mycobot_280_x3pi
+[8.000s] copying mycobot_280_x3pi/camera_display.py -> /home/lanea/ros2_ws/build/mycobot_280_x3pi/build/lib/mycobot_280_x3pi
+[8.000s] running install
+[8.001s] running install_lib
+[8.001s] creating /home/lanea/ros2_ws/install/mycobot_280_x3pi/lib/python3.10/site-packages/mycobot_280_x3pi
+[8.001s] copying /home/lanea/ros2_ws/build/mycobot_280_x3pi/build/lib/mycobot_280_x3pi/__init__.py -> /home/lanea/ros2_ws/install/mycobot_280_x3pi/lib/python3.10/site-packages/mycobot_280_x3pi
+[8.010s] copying /home/lanea/ros2_ws/build/mycobot_280_x3pi/build/lib/mycobot_280_x3pi/opencv_camera.py -> /home/lanea/ros2_ws/install/mycobot_280_x3pi/lib/python3.10/site-packages/mycobot_280_x3pi
+[8.010s] copying /home/lanea/ros2_ws/build/mycobot_280_x3pi/build/lib/mycobot_280_x3pi/slider_control.py -> /home/lanea/ros2_ws/install/mycobot_280_x3pi/lib/python3.10/site-packages/mycobot_280_x3pi
+[8.011s] copying /home/lanea/ros2_ws/build/mycobot_280_x3pi/build/lib/mycobot_280_x3pi/simple_gui.py -> /home/lanea/ros2_ws/install/mycobot_280_x3pi/lib/python3.10/site-packages/mycobot_280_x3pi
+[8.011s] copying /home/lanea/ros2_ws/build/mycobot_280_x3pi/build/lib/mycobot_280_x3pi/teleop_keyboard.py -> /home/lanea/ros2_ws/install/mycobot_280_x3pi/lib/python3.10/site-packages/mycobot_280_x3pi
+[8.012s] copying /home/lanea/ros2_ws/build/mycobot_280_x3pi/build/lib/mycobot_280_x3pi/follow_display.py -> /home/lanea/ros2_ws/install/mycobot_280_x3pi/lib/python3.10/site-packages/mycobot_280_x3pi
+[8.012s] copying /home/lanea/ros2_ws/build/mycobot_280_x3pi/build/lib/mycobot_280_x3pi/listen_real_of_topic.py -> /home/lanea/ros2_ws/install/mycobot_280_x3pi/lib/python3.10/site-packages/mycobot_280_x3pi
+[8.012s] copying /home/lanea/ros2_ws/build/mycobot_280_x3pi/build/lib/mycobot_280_x3pi/listen_real.py -> /home/lanea/ros2_ws/install/mycobot_280_x3pi/lib/python3.10/site-packages/mycobot_280_x3pi
+[8.013s] copying /home/lanea/ros2_ws/build/mycobot_280_x3pi/build/lib/mycobot_280_x3pi/camera_display.py -> /home/lanea/ros2_ws/install/mycobot_280_x3pi/lib/python3.10/site-packages/mycobot_280_x3pi
+[8.013s] byte-compiling /home/lanea/ros2_ws/install/mycobot_280_x3pi/lib/python3.10/site-packages/mycobot_280_x3pi/__init__.py to __init__.cpython-310.pyc
+[8.013s] byte-compiling /home/lanea/ros2_ws/install/mycobot_280_x3pi/lib/python3.10/site-packages/mycobot_280_x3pi/opencv_camera.py to opencv_camera.cpython-310.pyc
+[8.014s] byte-compiling /home/lanea/ros2_ws/install/mycobot_280_x3pi/lib/python3.10/site-packages/mycobot_280_x3pi/slider_control.py to slider_control.cpython-310.pyc
+[8.014s] byte-compiling /home/lanea/ros2_ws/install/mycobot_280_x3pi/lib/python3.10/site-packages/mycobot_280_x3pi/simple_gui.py to simple_gui.cpython-310.pyc
+[8.026s] byte-compiling /home/lanea/ros2_ws/install/mycobot_280_x3pi/lib/python3.10/site-packages/mycobot_280_x3pi/teleop_keyboard.py to teleop_keyboard.cpython-310.pyc
+[8.026s] byte-compiling /home/lanea/ros2_ws/install/mycobot_280_x3pi/lib/python3.10/site-packages/mycobot_280_x3pi/follow_display.py to follow_display.cpython-310.pyc
+[8.029s] byte-compiling /home/lanea/ros2_ws/install/mycobot_280_x3pi/lib/python3.10/site-packages/mycobot_280_x3pi/listen_real_of_topic.py to listen_real_of_topic.cpython-310.pyc
+[8.031s] byte-compiling /home/lanea/ros2_ws/install/mycobot_280_x3pi/lib/python3.10/site-packages/mycobot_280_x3pi/listen_real.py to listen_real.cpython-310.pyc
+[8.042s] byte-compiling /home/lanea/ros2_ws/install/mycobot_280_x3pi/lib/python3.10/site-packages/mycobot_280_x3pi/camera_display.py to camera_display.cpython-310.pyc
+[8.046s] running install_data
+[8.046s] copying resource/mycobot_280_x3pi -> /home/lanea/ros2_ws/install/mycobot_280_x3pi/share/ament_index/resource_index/packages
+[8.047s] copying package.xml -> /home/lanea/ros2_ws/install/mycobot_280_x3pi/share/mycobot_280_x3pi
+[8.047s] copying launch/test.launch.py -> /home/lanea/ros2_ws/install/mycobot_280_x3pi/share/mycobot_280_x3pi/launch
+[8.047s] copying launch/simple_gui.launch.py -> /home/lanea/ros2_ws/install/mycobot_280_x3pi/share/mycobot_280_x3pi/launch
+[8.047s] copying launch/slider_control.launch.py -> /home/lanea/ros2_ws/install/mycobot_280_x3pi/share/mycobot_280_x3pi/launch
+[8.047s] copying launch/mycobot_follow.launch.py -> /home/lanea/ros2_ws/install/mycobot_280_x3pi/share/mycobot_280_x3pi/launch
+[8.047s] copying launch/teleop_keyboard.launch.py -> /home/lanea/ros2_ws/install/mycobot_280_x3pi/share/mycobot_280_x3pi/launch
+[8.048s] copying config/mycobot_with_marker.rviz -> /home/lanea/ros2_ws/install/mycobot_280_x3pi/share/mycobot_280_x3pi/config
+[8.049s] copying config/mycobot_x3pi.rviz -> /home/lanea/ros2_ws/install/mycobot_280_x3pi/share/mycobot_280_x3pi/config
+[8.054s] running install_egg_info
+[8.063s] Copying ../../../../build/mycobot_280_x3pi/mycobot_280_x3pi.egg-info to /home/lanea/ros2_ws/install/mycobot_280_x3pi/lib/python3.10/site-packages/mycobot_280_x3pi-0.0.0-py3.10.egg-info
+[8.066s] running install_scripts
+[8.174s] Installing camera_display script to /home/lanea/ros2_ws/install/mycobot_280_x3pi/lib/mycobot_280_x3pi
+[8.176s] Installing follow_display script to /home/lanea/ros2_ws/install/mycobot_280_x3pi/lib/mycobot_280_x3pi
+[8.176s] Installing listen_real script to /home/lanea/ros2_ws/install/mycobot_280_x3pi/lib/mycobot_280_x3pi
+[8.176s] Installing listen_real_of_topic script to /home/lanea/ros2_ws/install/mycobot_280_x3pi/lib/mycobot_280_x3pi
+[8.176s] Installing opencv_camera script to /home/lanea/ros2_ws/install/mycobot_280_x3pi/lib/mycobot_280_x3pi
+[8.176s] Installing simple_gui script to /home/lanea/ros2_ws/install/mycobot_280_x3pi/lib/mycobot_280_x3pi
+[8.182s] Installing slider_control script to /home/lanea/ros2_ws/install/mycobot_280_x3pi/lib/mycobot_280_x3pi
+[8.185s] Installing teleop_keyboard script to /home/lanea/ros2_ws/install/mycobot_280_x3pi/lib/mycobot_280_x3pi
+[8.186s] writing list of installed files to '/home/lanea/ros2_ws/build/mycobot_280_x3pi/install.log'
+[8.912s] Invoked command in '/home/lanea/ros2_ws/src/mycobot_ros2/mycobot_280/mycobot_280_x3pi' returned '0': AMENT_PREFIX_PATH=/home/lanea/ros2_ws/install/mycobot_description:${AMENT_PREFIX_PATH} PYTHONPATH=/home/lanea/ros2_ws/build/mycobot_280_x3pi/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/lanea/ros2_ws/install/mycobot_280_x3pi/lib/python3.10/site-packages:/home/lanea/ros2_ws/install/mycobot_description/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../../../build/mycobot_280_x3pi build --build-base /home/lanea/ros2_ws/build/mycobot_280_x3pi/build install --record /home/lanea/ros2_ws/build/mycobot_280_x3pi/install.log --single-version-externally-managed install_data --force

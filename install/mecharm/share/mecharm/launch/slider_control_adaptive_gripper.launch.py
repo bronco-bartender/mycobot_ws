@@ -1,0 +1,1 @@
+/home/lanea/ros2_ws/build/mecharm/launch/slider_control_adaptive_gripper.launch.py

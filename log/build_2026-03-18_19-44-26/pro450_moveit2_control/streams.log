@@ -1,0 +1,26 @@
+[7.720s] Invoking command in '/home/lanea/ros2_ws/build/pro450_moveit2_control': AMENT_PREFIX_PATH=/home/lanea/ros2_ws/install/mycobot_description:${AMENT_PREFIX_PATH} PYTHONPATH=/home/lanea/ros2_ws/build/pro450_moveit2_control/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/lanea/ros2_ws/install/pro450_moveit2_control/lib/python3.10/site-packages:/home/lanea/ros2_ws/build/mycobot_description:/home/lanea/ros2_ws/install/mycobot_description/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/lanea/ros2_ws/build/pro450_moveit2_control/build --no-deps symlink_data
+[8.311s] running develop
+[8.575s] running egg_info
+[8.575s] creating pro450_moveit2_control.egg-info
+[8.575s] writing pro450_moveit2_control.egg-info/PKG-INFO
+[8.575s] writing dependency_links to pro450_moveit2_control.egg-info/dependency_links.txt
+[8.575s] writing entry points to pro450_moveit2_control.egg-info/entry_points.txt
+[8.576s] writing requirements to pro450_moveit2_control.egg-info/requires.txt
+[8.576s] writing top-level names to pro450_moveit2_control.egg-info/top_level.txt
+[8.587s] writing manifest file 'pro450_moveit2_control.egg-info/SOURCES.txt'
+[8.587s] reading manifest file 'pro450_moveit2_control.egg-info/SOURCES.txt'
+[8.590s] writing manifest file 'pro450_moveit2_control.egg-info/SOURCES.txt'
+[8.593s] running build_ext
+[8.593s] Creating /home/lanea/ros2_ws/install/pro450_moveit2_control/lib/python3.10/site-packages/pro450-moveit2-control.egg-link (link to .)
+[8.595s] Installing sync_plan script to /home/lanea/ros2_ws/install/pro450_moveit2_control/lib/pro450_moveit2_control
+[8.604s] 
+[8.604s] Installed /home/lanea/ros2_ws/build/pro450_moveit2_control
+[8.604s] running symlink_data
+[8.607s] creating /home/lanea/ros2_ws/install/pro450_moveit2_control/share/ament_index
+[8.607s] creating /home/lanea/ros2_ws/install/pro450_moveit2_control/share/ament_index/resource_index
+[8.607s] creating /home/lanea/ros2_ws/install/pro450_moveit2_control/share/ament_index/resource_index/packages
+[8.608s] symbolically linking /home/lanea/ros2_ws/build/pro450_moveit2_control/resource/pro450_moveit2_control -> /home/lanea/ros2_ws/install/pro450_moveit2_control/share/ament_index/resource_index/packages
+[8.608s] symbolically linking /home/lanea/ros2_ws/build/pro450_moveit2_control/package.xml -> /home/lanea/ros2_ws/install/pro450_moveit2_control/share/pro450_moveit2_control
+[8.608s] creating /home/lanea/ros2_ws/install/pro450_moveit2_control/share/pro450_moveit2_control/launch
+[8.608s] creating /home/lanea/ros2_ws/install/pro450_moveit2_control/share/pro450_moveit2_control/config
+[8.719s] Invoked command in '/home/lanea/ros2_ws/build/pro450_moveit2_control' returned '0': AMENT_PREFIX_PATH=/home/lanea/ros2_ws/install/mycobot_description:${AMENT_PREFIX_PATH} PYTHONPATH=/home/lanea/ros2_ws/build/pro450_moveit2_control/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/lanea/ros2_ws/install/pro450_moveit2_control/lib/python3.10/site-packages:/home/lanea/ros2_ws/build/mycobot_description:/home/lanea/ros2_ws/install/mycobot_description/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/lanea/ros2_ws/build/pro450_moveit2_control/build --no-deps symlink_data

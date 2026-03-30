@@ -1,0 +1,38 @@
+[3.707s] Invoking command in '/home/lanea/ros2_ws/build/mycobot_320': AMENT_PREFIX_PATH=/home/lanea/ros2_ws/install/mycobot_description:${AMENT_PREFIX_PATH} PYTHONPATH=/home/lanea/ros2_ws/build/mycobot_320/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/lanea/ros2_ws/install/mycobot_320/lib/python3.10/site-packages:/home/lanea/ros2_ws/build/mycobot_description:/home/lanea/ros2_ws/install/mycobot_description/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/lanea/ros2_ws/build/mycobot_320/build --no-deps symlink_data --force
+[4.120s] running develop
+[4.349s] running egg_info
+[4.350s] writing mycobot_320.egg-info/PKG-INFO
+[4.350s] writing dependency_links to mycobot_320.egg-info/dependency_links.txt
+[4.351s] writing entry points to mycobot_320.egg-info/entry_points.txt
+[4.351s] writing requirements to mycobot_320.egg-info/requires.txt
+[4.352s] writing top-level names to mycobot_320.egg-info/top_level.txt
+[4.357s] reading manifest file 'mycobot_320.egg-info/SOURCES.txt'
+[4.361s] writing manifest file 'mycobot_320.egg-info/SOURCES.txt'
+[4.364s] running build_ext
+[4.364s] Creating /home/lanea/ros2_ws/install/mycobot_320/lib/python3.10/site-packages/mycobot-320.egg-link (link to .)
+[4.366s] Installing camera_display script to /home/lanea/ros2_ws/install/mycobot_320/lib/mycobot_320
+[4.367s] Installing follow_display script to /home/lanea/ros2_ws/install/mycobot_320/lib/mycobot_320
+[4.367s] Installing listen_real script to /home/lanea/ros2_ws/install/mycobot_320/lib/mycobot_320
+[4.367s] Installing listen_real_of_topic script to /home/lanea/ros2_ws/install/mycobot_320/lib/mycobot_320
+[4.368s] Installing listen_real_service script to /home/lanea/ros2_ws/install/mycobot_320/lib/mycobot_320
+[4.368s] Installing simple_gui script to /home/lanea/ros2_ws/install/mycobot_320/lib/mycobot_320
+[4.369s] Installing slider_control script to /home/lanea/ros2_ws/install/mycobot_320/lib/mycobot_320
+[4.369s] Installing slider_control_adaptive_gripper script to /home/lanea/ros2_ws/install/mycobot_320/lib/mycobot_320
+[4.370s] Installing slider_control_force_gripper script to /home/lanea/ros2_ws/install/mycobot_320/lib/mycobot_320
+[4.370s] Installing teleop_keyboard script to /home/lanea/ros2_ws/install/mycobot_320/lib/mycobot_320
+[4.370s] 
+[4.370s] Installed /home/lanea/ros2_ws/build/mycobot_320
+[4.370s] running symlink_data
+[4.371s] symbolically linking /home/lanea/ros2_ws/build/mycobot_320/resource/mycobot_320 -> /home/lanea/ros2_ws/install/mycobot_320/share/ament_index/resource_index/packages
+[4.372s] symbolically linking /home/lanea/ros2_ws/build/mycobot_320/package.xml -> /home/lanea/ros2_ws/install/mycobot_320/share/mycobot_320
+[4.373s] symbolically linking /home/lanea/ros2_ws/build/mycobot_320/launch/test.launch.py -> /home/lanea/ros2_ws/install/mycobot_320/share/mycobot_320/launch
+[4.373s] symbolically linking /home/lanea/ros2_ws/build/mycobot_320/launch/slider_control_force_gripper.launch.py -> /home/lanea/ros2_ws/install/mycobot_320/share/mycobot_320/launch
+[4.375s] symbolically linking /home/lanea/ros2_ws/build/mycobot_320/launch/simple_gui.launch.py -> /home/lanea/ros2_ws/install/mycobot_320/share/mycobot_320/launch
+[4.376s] symbolically linking /home/lanea/ros2_ws/build/mycobot_320/launch/test_force_gripper.launch.py -> /home/lanea/ros2_ws/install/mycobot_320/share/mycobot_320/launch
+[4.378s] symbolically linking /home/lanea/ros2_ws/build/mycobot_320/launch/slider_control.launch.py -> /home/lanea/ros2_ws/install/mycobot_320/share/mycobot_320/launch
+[4.378s] symbolically linking /home/lanea/ros2_ws/build/mycobot_320/launch/mycobot_follow.launch.py -> /home/lanea/ros2_ws/install/mycobot_320/share/mycobot_320/launch
+[4.379s] symbolically linking /home/lanea/ros2_ws/build/mycobot_320/launch/slider_control_adaptive_gripper.launch.py -> /home/lanea/ros2_ws/install/mycobot_320/share/mycobot_320/launch
+[4.380s] symbolically linking /home/lanea/ros2_ws/build/mycobot_320/launch/teleop_keyboard.launch.py -> /home/lanea/ros2_ws/install/mycobot_320/share/mycobot_320/launch
+[4.380s] symbolically linking /home/lanea/ros2_ws/build/mycobot_320/launch/test_adaptive_gripper.launch.py -> /home/lanea/ros2_ws/install/mycobot_320/share/mycobot_320/launch
+[4.381s] symbolically linking /home/lanea/ros2_ws/build/mycobot_320/config/mycobot_pro_320.rviz -> /home/lanea/ros2_ws/install/mycobot_320/share/mycobot_320/config
+[5.100s] Invoked command in '/home/lanea/ros2_ws/build/mycobot_320' returned '0': AMENT_PREFIX_PATH=/home/lanea/ros2_ws/install/mycobot_description:${AMENT_PREFIX_PATH} PYTHONPATH=/home/lanea/ros2_ws/build/mycobot_320/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/lanea/ros2_ws/install/mycobot_320/lib/python3.10/site-packages:/home/lanea/ros2_ws/build/mycobot_description:/home/lanea/ros2_ws/install/mycobot_description/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/lanea/ros2_ws/build/mycobot_320/build --no-deps symlink_data --force

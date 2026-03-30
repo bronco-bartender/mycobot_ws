@@ -1,0 +1,1 @@
+/home/lanea/ros2_ws/src/mycobot_ros2/mycobot_280/mycobot_280arduino_moveit2/launch/move_group.launch.py

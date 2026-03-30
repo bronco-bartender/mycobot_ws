@@ -1,0 +1,1 @@
+/home/lanea/ros2_ws/build/mycobot_interfaces/rosidl_typesupport_fastrtps_cpp/mycobot_interfaces/srv/detail/gripper_status__rosidl_typesupport_fastrtps_cpp.hpp

@@ -1,0 +1,1 @@
+/home/lanea/ros2_ws/src/mycobot_ros2/myArm/myarm_m750/launch/slider_control.launch.py

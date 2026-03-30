@@ -1,0 +1,33 @@
+running develop
+running egg_info
+writing mecharm_pi.egg-info/PKG-INFO
+writing dependency_links to mecharm_pi.egg-info/dependency_links.txt
+writing entry points to mecharm_pi.egg-info/entry_points.txt
+writing requirements to mecharm_pi.egg-info/requires.txt
+writing top-level names to mecharm_pi.egg-info/top_level.txt
+reading manifest file 'mecharm_pi.egg-info/SOURCES.txt'
+writing manifest file 'mecharm_pi.egg-info/SOURCES.txt'
+running build_ext
+Creating /home/lanea/ros2_ws/install/mecharm_pi/lib/python3.10/site-packages/mecharm-pi.egg-link (link to .)
+Installing follow_display script to /home/lanea/ros2_ws/install/mecharm_pi/lib/mecharm_pi
+Installing listen_real script to /home/lanea/ros2_ws/install/mecharm_pi/lib/mecharm_pi
+Installing listen_real_of_topic script to /home/lanea/ros2_ws/install/mecharm_pi/lib/mecharm_pi
+Installing listen_real_service script to /home/lanea/ros2_ws/install/mecharm_pi/lib/mecharm_pi
+Installing simple_gui script to /home/lanea/ros2_ws/install/mecharm_pi/lib/mecharm_pi
+Installing slider_control script to /home/lanea/ros2_ws/install/mecharm_pi/lib/mecharm_pi
+Installing slider_control_adaptive_gripper script to /home/lanea/ros2_ws/install/mecharm_pi/lib/mecharm_pi
+Installing teleop_keyboard script to /home/lanea/ros2_ws/install/mecharm_pi/lib/mecharm_pi
+
+Installed /home/lanea/ros2_ws/build/mecharm_pi
+running symlink_data
+symbolically linking /home/lanea/ros2_ws/build/mecharm_pi/resource/mecharm_pi -> /home/lanea/ros2_ws/install/mecharm_pi/share/ament_index/resource_index/packages
+symbolically linking /home/lanea/ros2_ws/build/mecharm_pi/package.xml -> /home/lanea/ros2_ws/install/mecharm_pi/share/mecharm_pi
+symbolically linking /home/lanea/ros2_ws/build/mecharm_pi/launch/test.launch.py -> /home/lanea/ros2_ws/install/mecharm_pi/share/mecharm_pi/launch
+symbolically linking /home/lanea/ros2_ws/build/mecharm_pi/launch/simple_gui.launch.py -> /home/lanea/ros2_ws/install/mecharm_pi/share/mecharm_pi/launch
+symbolically linking /home/lanea/ros2_ws/build/mecharm_pi/launch/slider_control.launch.py -> /home/lanea/ros2_ws/install/mecharm_pi/share/mecharm_pi/launch
+symbolically linking /home/lanea/ros2_ws/build/mecharm_pi/launch/slider_control_adaptive_gripper.launch.py -> /home/lanea/ros2_ws/install/mecharm_pi/share/mecharm_pi/launch
+symbolically linking /home/lanea/ros2_ws/build/mecharm_pi/launch/follow.launch.py -> /home/lanea/ros2_ws/install/mecharm_pi/share/mecharm_pi/launch
+symbolically linking /home/lanea/ros2_ws/build/mecharm_pi/launch/teleop_keyboard.launch.py -> /home/lanea/ros2_ws/install/mecharm_pi/share/mecharm_pi/launch
+symbolically linking /home/lanea/ros2_ws/build/mecharm_pi/launch/test_adaptive_gripper.launch.py -> /home/lanea/ros2_ws/install/mecharm_pi/share/mecharm_pi/launch
+symbolically linking /home/lanea/ros2_ws/build/mecharm_pi/config/mycobot_with_marker.rviz -> /home/lanea/ros2_ws/install/mecharm_pi/share/mecharm_pi/config
+symbolically linking /home/lanea/ros2_ws/build/mecharm_pi/config/mecharm_pi.rviz -> /home/lanea/ros2_ws/install/mecharm_pi/share/mecharm_pi/config

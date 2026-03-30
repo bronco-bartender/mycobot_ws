@@ -1,0 +1,48 @@
+[5.832s] Invoking command in '/home/lanea/ros2_ws/build/mycobot_280_moveit2_control': AMENT_PREFIX_PATH=/home/lanea/ros2_ws/install/mycobot_description:${AMENT_PREFIX_PATH} PYTHONPATH=/home/lanea/ros2_ws/build/mycobot_280_moveit2_control/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/lanea/ros2_ws/install/mycobot_280_moveit2_control/lib/python3.10/site-packages:/home/lanea/ros2_ws/install/mycobot_description/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --uninstall --editable --build-directory /home/lanea/ros2_ws/build/mycobot_280_moveit2_control/build
+[6.595s] running develop
+[7.098s] Removing /home/lanea/ros2_ws/install/mycobot_280_moveit2_control/lib/python3.10/site-packages/mycobot-280-moveit2-control.egg-link (link to .)
+[7.346s] Invoked command in '/home/lanea/ros2_ws/build/mycobot_280_moveit2_control' returned '0': AMENT_PREFIX_PATH=/home/lanea/ros2_ws/install/mycobot_description:${AMENT_PREFIX_PATH} PYTHONPATH=/home/lanea/ros2_ws/build/mycobot_280_moveit2_control/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/lanea/ros2_ws/install/mycobot_280_moveit2_control/lib/python3.10/site-packages:/home/lanea/ros2_ws/install/mycobot_description/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --uninstall --editable --build-directory /home/lanea/ros2_ws/build/mycobot_280_moveit2_control/build
+[7.349s] Invoking command in '/home/lanea/ros2_ws/src/mycobot_ros2/mycobot_280/mycobot_280_moveit2_control': AMENT_PREFIX_PATH=/home/lanea/ros2_ws/install/mycobot_description:${AMENT_PREFIX_PATH} PYTHONPATH=/home/lanea/ros2_ws/build/mycobot_280_moveit2_control/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/lanea/ros2_ws/install/mycobot_280_moveit2_control/lib/python3.10/site-packages:/home/lanea/ros2_ws/install/mycobot_description/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../../../build/mycobot_280_moveit2_control build --build-base /home/lanea/ros2_ws/build/mycobot_280_moveit2_control/build install --record /home/lanea/ros2_ws/build/mycobot_280_moveit2_control/install.log --single-version-externally-managed install_data --force
+[8.453s] running egg_info
+[8.456s] writing ../../../../build/mycobot_280_moveit2_control/mycobot_280_moveit2_control.egg-info/PKG-INFO
+[8.458s] writing dependency_links to ../../../../build/mycobot_280_moveit2_control/mycobot_280_moveit2_control.egg-info/dependency_links.txt
+[8.458s] writing entry points to ../../../../build/mycobot_280_moveit2_control/mycobot_280_moveit2_control.egg-info/entry_points.txt
+[8.460s] writing requirements to ../../../../build/mycobot_280_moveit2_control/mycobot_280_moveit2_control.egg-info/requires.txt
+[8.460s] writing top-level names to ../../../../build/mycobot_280_moveit2_control/mycobot_280_moveit2_control.egg-info/top_level.txt
+[8.464s] reading manifest file '../../../../build/mycobot_280_moveit2_control/mycobot_280_moveit2_control.egg-info/SOURCES.txt'
+[8.465s] adding license file 'LICENSE'
+[8.469s] writing manifest file '../../../../build/mycobot_280_moveit2_control/mycobot_280_moveit2_control.egg-info/SOURCES.txt'
+[8.472s] running build
+[8.473s] running build_py
+[8.475s] creating /home/lanea/ros2_ws/build/mycobot_280_moveit2_control/build
+[8.476s] creating /home/lanea/ros2_ws/build/mycobot_280_moveit2_control/build/lib
+[8.476s] creating /home/lanea/ros2_ws/build/mycobot_280_moveit2_control/build/lib/mycobot_280_moveit2_control
+[8.477s] copying mycobot_280_moveit2_control/__init__.py -> /home/lanea/ros2_ws/build/mycobot_280_moveit2_control/build/lib/mycobot_280_moveit2_control
+[8.477s] copying mycobot_280_moveit2_control/sync_plan.py -> /home/lanea/ros2_ws/build/mycobot_280_moveit2_control/build/lib/mycobot_280_moveit2_control
+[8.478s] copying mycobot_280_moveit2_control/sync_plan_rdkx5.py -> /home/lanea/ros2_ws/build/mycobot_280_moveit2_control/build/lib/mycobot_280_moveit2_control
+[8.478s] copying mycobot_280_moveit2_control/test.py -> /home/lanea/ros2_ws/build/mycobot_280_moveit2_control/build/lib/mycobot_280_moveit2_control
+[8.479s] copying mycobot_280_moveit2_control/sync_plan_arduino.py -> /home/lanea/ros2_ws/build/mycobot_280_moveit2_control/build/lib/mycobot_280_moveit2_control
+[8.479s] running install
+[8.479s] running install_lib
+[8.480s] creating /home/lanea/ros2_ws/install/mycobot_280_moveit2_control/lib/python3.10/site-packages/mycobot_280_moveit2_control
+[8.481s] copying /home/lanea/ros2_ws/build/mycobot_280_moveit2_control/build/lib/mycobot_280_moveit2_control/__init__.py -> /home/lanea/ros2_ws/install/mycobot_280_moveit2_control/lib/python3.10/site-packages/mycobot_280_moveit2_control
+[8.481s] copying /home/lanea/ros2_ws/build/mycobot_280_moveit2_control/build/lib/mycobot_280_moveit2_control/sync_plan.py -> /home/lanea/ros2_ws/install/mycobot_280_moveit2_control/lib/python3.10/site-packages/mycobot_280_moveit2_control
+[8.482s] copying /home/lanea/ros2_ws/build/mycobot_280_moveit2_control/build/lib/mycobot_280_moveit2_control/sync_plan_rdkx5.py -> /home/lanea/ros2_ws/install/mycobot_280_moveit2_control/lib/python3.10/site-packages/mycobot_280_moveit2_control
+[8.482s] copying /home/lanea/ros2_ws/build/mycobot_280_moveit2_control/build/lib/mycobot_280_moveit2_control/test.py -> /home/lanea/ros2_ws/install/mycobot_280_moveit2_control/lib/python3.10/site-packages/mycobot_280_moveit2_control
+[8.482s] copying /home/lanea/ros2_ws/build/mycobot_280_moveit2_control/build/lib/mycobot_280_moveit2_control/sync_plan_arduino.py -> /home/lanea/ros2_ws/install/mycobot_280_moveit2_control/lib/python3.10/site-packages/mycobot_280_moveit2_control
+[8.483s] byte-compiling /home/lanea/ros2_ws/install/mycobot_280_moveit2_control/lib/python3.10/site-packages/mycobot_280_moveit2_control/__init__.py to __init__.cpython-310.pyc
+[8.483s] byte-compiling /home/lanea/ros2_ws/install/mycobot_280_moveit2_control/lib/python3.10/site-packages/mycobot_280_moveit2_control/sync_plan.py to sync_plan.cpython-310.pyc
+[8.484s] byte-compiling /home/lanea/ros2_ws/install/mycobot_280_moveit2_control/lib/python3.10/site-packages/mycobot_280_moveit2_control/sync_plan_rdkx5.py to sync_plan_rdkx5.cpython-310.pyc
+[8.486s] byte-compiling /home/lanea/ros2_ws/install/mycobot_280_moveit2_control/lib/python3.10/site-packages/mycobot_280_moveit2_control/test.py to test.cpython-310.pyc
+[8.487s] byte-compiling /home/lanea/ros2_ws/install/mycobot_280_moveit2_control/lib/python3.10/site-packages/mycobot_280_moveit2_control/sync_plan_arduino.py to sync_plan_arduino.cpython-310.pyc
+[8.489s] running install_data
+[8.490s] copying resource/mycobot_280_moveit2_control -> /home/lanea/ros2_ws/install/mycobot_280_moveit2_control/share/ament_index/resource_index/packages
+[8.491s] copying package.xml -> /home/lanea/ros2_ws/install/mycobot_280_moveit2_control/share/mycobot_280_moveit2_control
+[8.491s] running install_egg_info
+[8.495s] Copying ../../../../build/mycobot_280_moveit2_control/mycobot_280_moveit2_control.egg-info to /home/lanea/ros2_ws/install/mycobot_280_moveit2_control/lib/python3.10/site-packages/mycobot_280_moveit2_control-0.0.0-py3.10.egg-info
+[8.498s] running install_scripts
+[8.552s] Installing sync_plan script to /home/lanea/ros2_ws/install/mycobot_280_moveit2_control/lib/mycobot_280_moveit2_control
+[8.553s] Installing sync_plan_arduino script to /home/lanea/ros2_ws/install/mycobot_280_moveit2_control/lib/mycobot_280_moveit2_control
+[8.558s] Installing sync_plan_rdkx5 script to /home/lanea/ros2_ws/install/mycobot_280_moveit2_control/lib/mycobot_280_moveit2_control
+[8.558s] writing list of installed files to '/home/lanea/ros2_ws/build/mycobot_280_moveit2_control/install.log'
+[9.057s] Invoked command in '/home/lanea/ros2_ws/src/mycobot_ros2/mycobot_280/mycobot_280_moveit2_control' returned '0': AMENT_PREFIX_PATH=/home/lanea/ros2_ws/install/mycobot_description:${AMENT_PREFIX_PATH} PYTHONPATH=/home/lanea/ros2_ws/build/mycobot_280_moveit2_control/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/lanea/ros2_ws/install/mycobot_280_moveit2_control/lib/python3.10/site-packages:/home/lanea/ros2_ws/install/mycobot_description/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../../../build/mycobot_280_moveit2_control build --build-base /home/lanea/ros2_ws/build/mycobot_280_moveit2_control/build install --record /home/lanea/ros2_ws/build/mycobot_280_moveit2_control/install.log --single-version-externally-managed install_data --force

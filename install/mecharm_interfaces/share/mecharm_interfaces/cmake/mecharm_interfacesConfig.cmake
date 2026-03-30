@@ -1,0 +1,1 @@
+/home/lanea/ros2_ws/build/mecharm_interfaces/ament_cmake_core/mecharm_interfacesConfig.cmake

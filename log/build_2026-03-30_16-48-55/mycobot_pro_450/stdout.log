@@ -1,0 +1,37 @@
+running develop
+running egg_info
+writing mycobot_pro_450.egg-info/PKG-INFO
+writing dependency_links to mycobot_pro_450.egg-info/dependency_links.txt
+writing entry points to mycobot_pro_450.egg-info/entry_points.txt
+writing requirements to mycobot_pro_450.egg-info/requires.txt
+writing top-level names to mycobot_pro_450.egg-info/top_level.txt
+reading manifest file 'mycobot_pro_450.egg-info/SOURCES.txt'
+writing manifest file 'mycobot_pro_450.egg-info/SOURCES.txt'
+running build_ext
+Creating /home/lanea/ros2_ws/install/mycobot_pro_450/lib/python3.10/site-packages/mycobot-pro-450.egg-link (link to .)
+Installing camera_display script to /home/lanea/ros2_ws/install/mycobot_pro_450/lib/mycobot_pro_450
+Installing follow_display script to /home/lanea/ros2_ws/install/mycobot_pro_450/lib/mycobot_pro_450
+Installing listen_real script to /home/lanea/ros2_ws/install/mycobot_pro_450/lib/mycobot_pro_450
+Installing listen_real_of_topic script to /home/lanea/ros2_ws/install/mycobot_pro_450/lib/mycobot_pro_450
+Installing listen_real_service script to /home/lanea/ros2_ws/install/mycobot_pro_450/lib/mycobot_pro_450
+Installing simple_gui script to /home/lanea/ros2_ws/install/mycobot_pro_450/lib/mycobot_pro_450
+Installing simple_gui_force_gripper script to /home/lanea/ros2_ws/install/mycobot_pro_450/lib/mycobot_pro_450
+Installing slider_control script to /home/lanea/ros2_ws/install/mycobot_pro_450/lib/mycobot_pro_450
+Installing slider_control_force_gripper script to /home/lanea/ros2_ws/install/mycobot_pro_450/lib/mycobot_pro_450
+Installing teleop_keyboard script to /home/lanea/ros2_ws/install/mycobot_pro_450/lib/mycobot_pro_450
+Installing teleop_keyboard_force_gripper script to /home/lanea/ros2_ws/install/mycobot_pro_450/lib/mycobot_pro_450
+
+Installed /home/lanea/ros2_ws/build/mycobot_pro_450
+running symlink_data
+symbolically linking /home/lanea/ros2_ws/build/mycobot_pro_450/resource/mycobot_pro_450 -> /home/lanea/ros2_ws/install/mycobot_pro_450/share/ament_index/resource_index/packages
+symbolically linking /home/lanea/ros2_ws/build/mycobot_pro_450/package.xml -> /home/lanea/ros2_ws/install/mycobot_pro_450/share/mycobot_pro_450
+symbolically linking /home/lanea/ros2_ws/build/mycobot_pro_450/launch/test.launch.py -> /home/lanea/ros2_ws/install/mycobot_pro_450/share/mycobot_pro_450/launch
+symbolically linking /home/lanea/ros2_ws/build/mycobot_pro_450/launch/slider_control_force_gripper.launch.py -> /home/lanea/ros2_ws/install/mycobot_pro_450/share/mycobot_pro_450/launch
+symbolically linking /home/lanea/ros2_ws/build/mycobot_pro_450/launch/simple_gui.launch.py -> /home/lanea/ros2_ws/install/mycobot_pro_450/share/mycobot_pro_450/launch
+symbolically linking /home/lanea/ros2_ws/build/mycobot_pro_450/launch/test_force_gripper.launch.py -> /home/lanea/ros2_ws/install/mycobot_pro_450/share/mycobot_pro_450/launch
+symbolically linking /home/lanea/ros2_ws/build/mycobot_pro_450/launch/slider_control.launch.py -> /home/lanea/ros2_ws/install/mycobot_pro_450/share/mycobot_pro_450/launch
+symbolically linking /home/lanea/ros2_ws/build/mycobot_pro_450/launch/simple_gui_force_gripper.launch.py -> /home/lanea/ros2_ws/install/mycobot_pro_450/share/mycobot_pro_450/launch
+symbolically linking /home/lanea/ros2_ws/build/mycobot_pro_450/launch/teleop_keyboard_force_gripper.launch.py -> /home/lanea/ros2_ws/install/mycobot_pro_450/share/mycobot_pro_450/launch
+symbolically linking /home/lanea/ros2_ws/build/mycobot_pro_450/launch/mycobot_follow.launch.py -> /home/lanea/ros2_ws/install/mycobot_pro_450/share/mycobot_pro_450/launch
+symbolically linking /home/lanea/ros2_ws/build/mycobot_pro_450/launch/teleop_keyboard.launch.py -> /home/lanea/ros2_ws/install/mycobot_pro_450/share/mycobot_pro_450/launch
+symbolically linking /home/lanea/ros2_ws/build/mycobot_pro_450/config/mycobot_pro_450.rviz -> /home/lanea/ros2_ws/install/mycobot_pro_450/share/mycobot_pro_450/config

@@ -1,0 +1,21 @@
+[6.346s] Invoking command in '/home/lanea/ros2_ws/build/mycobot_280_moveit2_control': AMENT_PREFIX_PATH=/home/lanea/ros2_ws/install/mycobot_description:${AMENT_PREFIX_PATH} PYTHONPATH=/home/lanea/ros2_ws/build/mycobot_280_moveit2_control/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/lanea/ros2_ws/install/mycobot_280_moveit2_control/lib/python3.10/site-packages:/home/lanea/ros2_ws/build/mycobot_description:/home/lanea/ros2_ws/install/mycobot_description/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/lanea/ros2_ws/build/mycobot_280_moveit2_control/build --no-deps symlink_data --force
+[6.734s] running develop
+[7.093s] running egg_info
+[7.094s] writing mycobot_280_moveit2_control.egg-info/PKG-INFO
+[7.096s] writing dependency_links to mycobot_280_moveit2_control.egg-info/dependency_links.txt
+[7.103s] writing entry points to mycobot_280_moveit2_control.egg-info/entry_points.txt
+[7.103s] writing requirements to mycobot_280_moveit2_control.egg-info/requires.txt
+[7.104s] writing top-level names to mycobot_280_moveit2_control.egg-info/top_level.txt
+[7.107s] reading manifest file 'mycobot_280_moveit2_control.egg-info/SOURCES.txt'
+[7.110s] writing manifest file 'mycobot_280_moveit2_control.egg-info/SOURCES.txt'
+[7.118s] running build_ext
+[7.119s] Creating /home/lanea/ros2_ws/install/mycobot_280_moveit2_control/lib/python3.10/site-packages/mycobot-280-moveit2-control.egg-link (link to .)
+[7.121s] Installing sync_plan script to /home/lanea/ros2_ws/install/mycobot_280_moveit2_control/lib/mycobot_280_moveit2_control
+[7.122s] Installing sync_plan_arduino script to /home/lanea/ros2_ws/install/mycobot_280_moveit2_control/lib/mycobot_280_moveit2_control
+[7.123s] Installing sync_plan_rdkx5 script to /home/lanea/ros2_ws/install/mycobot_280_moveit2_control/lib/mycobot_280_moveit2_control
+[7.125s] 
+[7.125s] Installed /home/lanea/ros2_ws/build/mycobot_280_moveit2_control
+[7.126s] running symlink_data
+[7.126s] symbolically linking /home/lanea/ros2_ws/build/mycobot_280_moveit2_control/resource/mycobot_280_moveit2_control -> /home/lanea/ros2_ws/install/mycobot_280_moveit2_control/share/ament_index/resource_index/packages
+[7.127s] symbolically linking /home/lanea/ros2_ws/build/mycobot_280_moveit2_control/package.xml -> /home/lanea/ros2_ws/install/mycobot_280_moveit2_control/share/mycobot_280_moveit2_control
+[8.085s] Invoked command in '/home/lanea/ros2_ws/build/mycobot_280_moveit2_control' returned '0': AMENT_PREFIX_PATH=/home/lanea/ros2_ws/install/mycobot_description:${AMENT_PREFIX_PATH} PYTHONPATH=/home/lanea/ros2_ws/build/mycobot_280_moveit2_control/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/lanea/ros2_ws/install/mycobot_280_moveit2_control/lib/python3.10/site-packages:/home/lanea/ros2_ws/build/mycobot_description:/home/lanea/ros2_ws/install/mycobot_description/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/lanea/ros2_ws/build/mycobot_280_moveit2_control/build --no-deps symlink_data --force

@@ -1,0 +1,12 @@
+/home/lanea/ros2_ws/build/mycobot_interfaces/rosidl_adapter/mycobot_interfaces:msg/MycobotAngles.idl
+/home/lanea/ros2_ws/build/mycobot_interfaces/rosidl_adapter/mycobot_interfaces:msg/MycobotCoords.idl
+/home/lanea/ros2_ws/build/mycobot_interfaces/rosidl_adapter/mycobot_interfaces:msg/MycobotSetAngles.idl
+/home/lanea/ros2_ws/build/mycobot_interfaces/rosidl_adapter/mycobot_interfaces:msg/MycobotSetCoords.idl
+/home/lanea/ros2_ws/build/mycobot_interfaces/rosidl_adapter/mycobot_interfaces:msg/MycobotGripperStatus.idl
+/home/lanea/ros2_ws/build/mycobot_interfaces/rosidl_adapter/mycobot_interfaces:msg/MycobotPumpStatus.idl
+/home/lanea/ros2_ws/build/mycobot_interfaces/rosidl_adapter/mycobot_interfaces:srv/GetAngles.idl
+/home/lanea/ros2_ws/build/mycobot_interfaces/rosidl_adapter/mycobot_interfaces:srv/SetAngles.idl
+/home/lanea/ros2_ws/build/mycobot_interfaces/rosidl_adapter/mycobot_interfaces:srv/GetCoords.idl
+/home/lanea/ros2_ws/build/mycobot_interfaces/rosidl_adapter/mycobot_interfaces:srv/SetCoords.idl
+/home/lanea/ros2_ws/build/mycobot_interfaces/rosidl_adapter/mycobot_interfaces:srv/GripperStatus.idl
+/home/lanea/ros2_ws/build/mycobot_interfaces/rosidl_adapter/mycobot_interfaces:srv/PumpStatus.idl

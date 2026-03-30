@@ -1,0 +1,233 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"childIndexes" : 
+					[
+						1
+					],
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-.-36bad5256ddee94ca2f2.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.12"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10,
+						11,
+						12,
+						13,
+						14,
+						15,
+						16,
+						17
+					]
+				},
+				{
+					"build" : "mecharm_interfaces__py",
+					"jsonFile" : "directory-mecharm_interfaces__py-c4fb5925cc03545ca6d9.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.12"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 0,
+					"source" : "/home/lanea/ros2_ws/build/mecharm_interfaces/mecharm_interfaces__py",
+					"targetIndexes" : 
+					[
+						4
+					]
+				}
+			],
+			"name" : "",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0,
+						1
+					],
+					"name" : "mecharm_interfaces",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10,
+						11,
+						12,
+						13,
+						14,
+						15,
+						16,
+						17
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "ament_cmake_python_build_mecharm_interfaces_egg::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ament_cmake_python_build_mecharm_interfaces_egg-0b94a30d53c2ebdde6df.json",
+					"name" : "ament_cmake_python_build_mecharm_interfaces_egg",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "ament_cmake_python_symlink_mecharm_interfaces::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ament_cmake_python_symlink_mecharm_interfaces-1af45c27e79412d1c676.json",
+					"name" : "ament_cmake_python_symlink_mecharm_interfaces",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "mecharm_interfaces::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-mecharm_interfaces-e104eea784d972631fab.json",
+					"name" : "mecharm_interfaces",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "mecharm_interfaces__cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-mecharm_interfaces__cpp-b850192a4f662ba34ce3.json",
+					"name" : "mecharm_interfaces__cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 1,
+					"id" : "mecharm_interfaces__py::@69b8d623444d25dc8fef",
+					"jsonFile" : "target-mecharm_interfaces__py-908dbde52573c70c3428.json",
+					"name" : "mecharm_interfaces__py",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "mecharm_interfaces__rosidl_generator_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-mecharm_interfaces__rosidl_generator_c-8dfcd73d47d82e5da513.json",
+					"name" : "mecharm_interfaces__rosidl_generator_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "mecharm_interfaces__rosidl_generator_py::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-mecharm_interfaces__rosidl_generator_py-78db042db82894c02d42.json",
+					"name" : "mecharm_interfaces__rosidl_generator_py",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "mecharm_interfaces__rosidl_typesupport_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-mecharm_interfaces__rosidl_typesupport_c-82c64178a823e7b437b0.json",
+					"name" : "mecharm_interfaces__rosidl_typesupport_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "mecharm_interfaces__rosidl_typesupport_c__pyext::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-mecharm_interfaces__rosidl_typesupport_c__pyext-7a99705212a327170ce3.json",
+					"name" : "mecharm_interfaces__rosidl_typesupport_c__pyext",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "mecharm_interfaces__rosidl_typesupport_cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-mecharm_interfaces__rosidl_typesupport_cpp-86eed27e56a5d0f10068.json",
+					"name" : "mecharm_interfaces__rosidl_typesupport_cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "mecharm_interfaces__rosidl_typesupport_fastrtps_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-mecharm_interfaces__rosidl_typesupport_fastrtps_c-dde98147a802dff8050f.json",
+					"name" : "mecharm_interfaces__rosidl_typesupport_fastrtps_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "mecharm_interfaces__rosidl_typesupport_fastrtps_c__pyext::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-mecharm_interfaces__rosidl_typesupport_fastrtps_c__pyext-2dddb96b551691de4d39.json",
+					"name" : "mecharm_interfaces__rosidl_typesupport_fastrtps_c__pyext",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "mecharm_interfaces__rosidl_typesupport_fastrtps_cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-mecharm_interfaces__rosidl_typesupport_fastrtps_cpp-bc2f55cb20f19f8d3e3b.json",
+					"name" : "mecharm_interfaces__rosidl_typesupport_fastrtps_cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "mecharm_interfaces__rosidl_typesupport_introspection_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-mecharm_interfaces__rosidl_typesupport_introspection_c-3d99dfb844f6919ba7df.json",
+					"name" : "mecharm_interfaces__rosidl_typesupport_introspection_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "mecharm_interfaces__rosidl_typesupport_introspection_c__pyext::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-mecharm_interfaces__rosidl_typesupport_introspection_c__pyext-49d3d91722a4691504bb.json",
+					"name" : "mecharm_interfaces__rosidl_typesupport_introspection_c__pyext",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "mecharm_interfaces__rosidl_typesupport_introspection_cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-mecharm_interfaces__rosidl_typesupport_introspection_cpp-a5f916a28bf2656824ff.json",
+					"name" : "mecharm_interfaces__rosidl_typesupport_introspection_cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "mecharm_interfaces_uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-mecharm_interfaces_uninstall-b96d87e6baf9e54ef7d2.json",
+					"name" : "mecharm_interfaces_uninstall",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-uninstall-a6c3a7c0d2e45d05f654.json",
+					"name" : "uninstall",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "/home/lanea/ros2_ws/build/mecharm_interfaces",
+		"source" : "/home/lanea/ros2_ws/src/mycobot_ros2/mecharm/mecharm_interfaces"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 3
+	}
+}

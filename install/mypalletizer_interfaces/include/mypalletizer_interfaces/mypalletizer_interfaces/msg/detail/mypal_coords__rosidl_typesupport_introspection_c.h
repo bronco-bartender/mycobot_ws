@@ -1,0 +1,1 @@
+/home/lanea/ros2_ws/build/mypalletizer_interfaces/rosidl_typesupport_introspection_c/mypalletizer_interfaces/msg/detail/mypal_coords__rosidl_typesupport_introspection_c.h

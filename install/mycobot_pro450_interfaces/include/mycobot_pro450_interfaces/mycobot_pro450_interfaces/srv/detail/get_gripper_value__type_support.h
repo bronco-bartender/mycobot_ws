@@ -1,0 +1,1 @@
+/home/lanea/ros2_ws/build/mycobot_pro450_interfaces/rosidl_generator_c/mycobot_pro450_interfaces/srv/detail/get_gripper_value__type_support.h

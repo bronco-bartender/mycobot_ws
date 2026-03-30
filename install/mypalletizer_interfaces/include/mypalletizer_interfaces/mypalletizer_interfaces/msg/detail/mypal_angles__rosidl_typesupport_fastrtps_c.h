@@ -1,0 +1,1 @@
+/home/lanea/ros2_ws/build/mypalletizer_interfaces/rosidl_typesupport_fastrtps_c/mypalletizer_interfaces/msg/detail/mypal_angles__rosidl_typesupport_fastrtps_c.h

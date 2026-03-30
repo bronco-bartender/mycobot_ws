@@ -1,0 +1,30 @@
+[3.665s] Invoking command in '/home/lanea/ros2_ws/build/mycobot_320_riscv': AMENT_PREFIX_PATH=/home/lanea/ros2_ws/install/mycobot_description:${AMENT_PREFIX_PATH} PYTHONPATH=/home/lanea/ros2_ws/build/mycobot_320_riscv/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/lanea/ros2_ws/install/mycobot_320_riscv/lib/python3.10/site-packages:/home/lanea/ros2_ws/build/mycobot_description:/home/lanea/ros2_ws/install/mycobot_description/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/lanea/ros2_ws/build/mycobot_320_riscv/build --no-deps symlink_data --force
+[4.046s] running develop
+[4.260s] running egg_info
+[4.260s] writing mycobot_320_riscv.egg-info/PKG-INFO
+[4.260s] writing dependency_links to mycobot_320_riscv.egg-info/dependency_links.txt
+[4.261s] writing entry points to mycobot_320_riscv.egg-info/entry_points.txt
+[4.261s] writing requirements to mycobot_320_riscv.egg-info/requires.txt
+[4.261s] writing top-level names to mycobot_320_riscv.egg-info/top_level.txt
+[4.265s] reading manifest file 'mycobot_320_riscv.egg-info/SOURCES.txt'
+[4.267s] writing manifest file 'mycobot_320_riscv.egg-info/SOURCES.txt'
+[4.269s] running build_ext
+[4.270s] Creating /home/lanea/ros2_ws/install/mycobot_320_riscv/lib/python3.10/site-packages/mycobot-320-riscv.egg-link (link to .)
+[4.273s] Installing follow_display script to /home/lanea/ros2_ws/install/mycobot_320_riscv/lib/mycobot_320_riscv
+[4.273s] Installing listen_real script to /home/lanea/ros2_ws/install/mycobot_320_riscv/lib/mycobot_320_riscv
+[4.274s] Installing listen_real_of_topic script to /home/lanea/ros2_ws/install/mycobot_320_riscv/lib/mycobot_320_riscv
+[4.274s] Installing simple_gui script to /home/lanea/ros2_ws/install/mycobot_320_riscv/lib/mycobot_320_riscv
+[4.274s] Installing slider_control script to /home/lanea/ros2_ws/install/mycobot_320_riscv/lib/mycobot_320_riscv
+[4.275s] Installing teleop_keyboard script to /home/lanea/ros2_ws/install/mycobot_320_riscv/lib/mycobot_320_riscv
+[4.275s] 
+[4.275s] Installed /home/lanea/ros2_ws/build/mycobot_320_riscv
+[4.275s] running symlink_data
+[4.275s] symbolically linking /home/lanea/ros2_ws/build/mycobot_320_riscv/resource/mycobot_320_riscv -> /home/lanea/ros2_ws/install/mycobot_320_riscv/share/ament_index/resource_index/packages
+[4.276s] symbolically linking /home/lanea/ros2_ws/build/mycobot_320_riscv/package.xml -> /home/lanea/ros2_ws/install/mycobot_320_riscv/share/mycobot_320_riscv
+[4.277s] symbolically linking /home/lanea/ros2_ws/build/mycobot_320_riscv/launch/test.launch.py -> /home/lanea/ros2_ws/install/mycobot_320_riscv/share/mycobot_320_riscv/launch
+[4.278s] symbolically linking /home/lanea/ros2_ws/build/mycobot_320_riscv/launch/simple_gui.launch.py -> /home/lanea/ros2_ws/install/mycobot_320_riscv/share/mycobot_320_riscv/launch
+[4.278s] symbolically linking /home/lanea/ros2_ws/build/mycobot_320_riscv/launch/slider_control.launch.py -> /home/lanea/ros2_ws/install/mycobot_320_riscv/share/mycobot_320_riscv/launch
+[4.278s] symbolically linking /home/lanea/ros2_ws/build/mycobot_320_riscv/launch/mycobot_follow.launch.py -> /home/lanea/ros2_ws/install/mycobot_320_riscv/share/mycobot_320_riscv/launch
+[4.279s] symbolically linking /home/lanea/ros2_ws/build/mycobot_320_riscv/launch/teleop_keyboard.launch.py -> /home/lanea/ros2_ws/install/mycobot_320_riscv/share/mycobot_320_riscv/launch
+[4.280s] symbolically linking /home/lanea/ros2_ws/build/mycobot_320_riscv/config/mycobot_320_riscv.rviz -> /home/lanea/ros2_ws/install/mycobot_320_riscv/share/mycobot_320_riscv/config
+[4.994s] Invoked command in '/home/lanea/ros2_ws/build/mycobot_320_riscv' returned '0': AMENT_PREFIX_PATH=/home/lanea/ros2_ws/install/mycobot_description:${AMENT_PREFIX_PATH} PYTHONPATH=/home/lanea/ros2_ws/build/mycobot_320_riscv/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/lanea/ros2_ws/install/mycobot_320_riscv/lib/python3.10/site-packages:/home/lanea/ros2_ws/build/mycobot_description:/home/lanea/ros2_ws/install/mycobot_description/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/lanea/ros2_ws/build/mycobot_320_riscv/build --no-deps symlink_data --force

@@ -1,0 +1,1 @@
+/home/lanea/ros2_ws/build/myarm_c650/launch/slider_control.launch.py

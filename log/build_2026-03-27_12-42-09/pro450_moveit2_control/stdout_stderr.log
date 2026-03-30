@@ -1,0 +1,36 @@
+running develop
+Removing /home/lanea/ros2_ws/install/pro450_moveit2_control/lib/python3.10/site-packages/pro450-moveit2-control.egg-link (link to .)
+running egg_info
+writing ../../../../build/pro450_moveit2_control/pro450_moveit2_control.egg-info/PKG-INFO
+writing dependency_links to ../../../../build/pro450_moveit2_control/pro450_moveit2_control.egg-info/dependency_links.txt
+writing entry points to ../../../../build/pro450_moveit2_control/pro450_moveit2_control.egg-info/entry_points.txt
+writing requirements to ../../../../build/pro450_moveit2_control/pro450_moveit2_control.egg-info/requires.txt
+writing top-level names to ../../../../build/pro450_moveit2_control/pro450_moveit2_control.egg-info/top_level.txt
+reading manifest file '../../../../build/pro450_moveit2_control/pro450_moveit2_control.egg-info/SOURCES.txt'
+adding license file 'LICENSE'
+writing manifest file '../../../../build/pro450_moveit2_control/pro450_moveit2_control.egg-info/SOURCES.txt'
+running build
+running build_py
+creating /home/lanea/ros2_ws/build/pro450_moveit2_control/build
+creating /home/lanea/ros2_ws/build/pro450_moveit2_control/build/lib
+creating /home/lanea/ros2_ws/build/pro450_moveit2_control/build/lib/pro450_moveit2_control
+copying pro450_moveit2_control/__init__.py -> /home/lanea/ros2_ws/build/pro450_moveit2_control/build/lib/pro450_moveit2_control
+copying pro450_moveit2_control/sync_plan.py -> /home/lanea/ros2_ws/build/pro450_moveit2_control/build/lib/pro450_moveit2_control
+copying pro450_moveit2_control/test.py -> /home/lanea/ros2_ws/build/pro450_moveit2_control/build/lib/pro450_moveit2_control
+running install
+running install_lib
+creating /home/lanea/ros2_ws/install/pro450_moveit2_control/lib/python3.10/site-packages/pro450_moveit2_control
+copying /home/lanea/ros2_ws/build/pro450_moveit2_control/build/lib/pro450_moveit2_control/__init__.py -> /home/lanea/ros2_ws/install/pro450_moveit2_control/lib/python3.10/site-packages/pro450_moveit2_control
+copying /home/lanea/ros2_ws/build/pro450_moveit2_control/build/lib/pro450_moveit2_control/sync_plan.py -> /home/lanea/ros2_ws/install/pro450_moveit2_control/lib/python3.10/site-packages/pro450_moveit2_control
+copying /home/lanea/ros2_ws/build/pro450_moveit2_control/build/lib/pro450_moveit2_control/test.py -> /home/lanea/ros2_ws/install/pro450_moveit2_control/lib/python3.10/site-packages/pro450_moveit2_control
+byte-compiling /home/lanea/ros2_ws/install/pro450_moveit2_control/lib/python3.10/site-packages/pro450_moveit2_control/__init__.py to __init__.cpython-310.pyc
+byte-compiling /home/lanea/ros2_ws/install/pro450_moveit2_control/lib/python3.10/site-packages/pro450_moveit2_control/sync_plan.py to sync_plan.cpython-310.pyc
+byte-compiling /home/lanea/ros2_ws/install/pro450_moveit2_control/lib/python3.10/site-packages/pro450_moveit2_control/test.py to test.cpython-310.pyc
+running install_data
+copying resource/pro450_moveit2_control -> /home/lanea/ros2_ws/install/pro450_moveit2_control/share/ament_index/resource_index/packages
+copying package.xml -> /home/lanea/ros2_ws/install/pro450_moveit2_control/share/pro450_moveit2_control
+running install_egg_info
+Copying ../../../../build/pro450_moveit2_control/pro450_moveit2_control.egg-info to /home/lanea/ros2_ws/install/pro450_moveit2_control/lib/python3.10/site-packages/pro450_moveit2_control-0.0.0-py3.10.egg-info
+running install_scripts
+Installing sync_plan script to /home/lanea/ros2_ws/install/pro450_moveit2_control/lib/pro450_moveit2_control
+writing list of installed files to '/home/lanea/ros2_ws/build/pro450_moveit2_control/install.log'

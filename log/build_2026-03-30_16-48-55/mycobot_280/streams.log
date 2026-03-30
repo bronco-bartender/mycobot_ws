@@ -1,0 +1,43 @@
+[3.637s] Invoking command in '/home/lanea/ros2_ws/build/mycobot_280': AMENT_PREFIX_PATH=/home/lanea/ros2_ws/install/mycobot_description:${AMENT_PREFIX_PATH} PYTHONPATH=/home/lanea/ros2_ws/build/mycobot_280/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/lanea/ros2_ws/install/mycobot_280/lib/python3.10/site-packages:/home/lanea/ros2_ws/build/mycobot_description:/home/lanea/ros2_ws/install/mycobot_description/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/lanea/ros2_ws/build/mycobot_280/build --no-deps symlink_data --force
+[4.497s] running develop
+[4.984s] running egg_info
+[4.984s] writing mycobot_280.egg-info/PKG-INFO
+[4.985s] writing dependency_links to mycobot_280.egg-info/dependency_links.txt
+[4.986s] writing entry points to mycobot_280.egg-info/entry_points.txt
+[4.987s] writing requirements to mycobot_280.egg-info/requires.txt
+[4.987s] writing top-level names to mycobot_280.egg-info/top_level.txt
+[4.996s] reading manifest file 'mycobot_280.egg-info/SOURCES.txt'
+[5.003s] writing manifest file 'mycobot_280.egg-info/SOURCES.txt'
+[5.006s] running build_ext
+[5.007s] Creating /home/lanea/ros2_ws/install/mycobot_280/lib/python3.10/site-packages/mycobot-280.egg-link (link to .)
+[5.009s] Installing camera_display script to /home/lanea/ros2_ws/install/mycobot_280/lib/mycobot_280
+[5.011s] Installing follow_display script to /home/lanea/ros2_ws/install/mycobot_280/lib/mycobot_280
+[5.011s] Installing listen_real script to /home/lanea/ros2_ws/install/mycobot_280/lib/mycobot_280
+[5.011s] Installing listen_real_of_topic script to /home/lanea/ros2_ws/install/mycobot_280/lib/mycobot_280
+[5.012s] Installing listen_real_service script to /home/lanea/ros2_ws/install/mycobot_280/lib/mycobot_280
+[5.013s] Installing opencv_camera script to /home/lanea/ros2_ws/install/mycobot_280/lib/mycobot_280
+[5.013s] Installing simple_gui script to /home/lanea/ros2_ws/install/mycobot_280/lib/mycobot_280
+[5.014s] Installing slider_control script to /home/lanea/ros2_ws/install/mycobot_280/lib/mycobot_280
+[5.014s] Installing slider_control_adaptive_gripper script to /home/lanea/ros2_ws/install/mycobot_280/lib/mycobot_280
+[5.015s] Installing teleop_keyboard script to /home/lanea/ros2_ws/install/mycobot_280/lib/mycobot_280
+[5.015s] 
+[5.017s] Installed /home/lanea/ros2_ws/build/mycobot_280
+[5.017s] running symlink_data
+[5.018s] symbolically linking /home/lanea/ros2_ws/build/mycobot_280/resource/mycobot_280 -> /home/lanea/ros2_ws/install/mycobot_280/share/ament_index/resource_index/packages
+[5.018s] symbolically linking /home/lanea/ros2_ws/build/mycobot_280/package.xml -> /home/lanea/ros2_ws/install/mycobot_280/share/mycobot_280
+[5.019s] symbolically linking /home/lanea/ros2_ws/build/mycobot_280/launch/test_camera_flange_pump.launch.py -> /home/lanea/ros2_ws/install/mycobot_280/share/mycobot_280/launch
+[5.022s] symbolically linking /home/lanea/ros2_ws/build/mycobot_280/launch/test.launch.py -> /home/lanea/ros2_ws/install/mycobot_280/share/mycobot_280/launch
+[5.022s] symbolically linking /home/lanea/ros2_ws/build/mycobot_280/launch/simple_gui.launch.py -> /home/lanea/ros2_ws/install/mycobot_280/share/mycobot_280/launch
+[5.023s] symbolically linking /home/lanea/ros2_ws/build/mycobot_280/launch/slider_control_camera_flange.launch.py -> /home/lanea/ros2_ws/install/mycobot_280/share/mycobot_280/launch
+[5.024s] symbolically linking /home/lanea/ros2_ws/build/mycobot_280/launch/simple_gui_pump.launch.py -> /home/lanea/ros2_ws/install/mycobot_280/share/mycobot_280/launch
+[5.025s] symbolically linking /home/lanea/ros2_ws/build/mycobot_280/launch/slider_control_pump.launch.py -> /home/lanea/ros2_ws/install/mycobot_280/share/mycobot_280/launch
+[5.026s] symbolically linking /home/lanea/ros2_ws/build/mycobot_280/launch/slider_control.launch.py -> /home/lanea/ros2_ws/install/mycobot_280/share/mycobot_280/launch
+[5.026s] symbolically linking /home/lanea/ros2_ws/build/mycobot_280/launch/test_camera_flange.launch.py -> /home/lanea/ros2_ws/install/mycobot_280/share/mycobot_280/launch
+[5.026s] symbolically linking /home/lanea/ros2_ws/build/mycobot_280/launch/test_pump.launch.py -> /home/lanea/ros2_ws/install/mycobot_280/share/mycobot_280/launch
+[5.027s] symbolically linking /home/lanea/ros2_ws/build/mycobot_280/launch/mycobot_follow.launch.py -> /home/lanea/ros2_ws/install/mycobot_280/share/mycobot_280/launch
+[5.028s] symbolically linking /home/lanea/ros2_ws/build/mycobot_280/launch/test_gripper.launch.py -> /home/lanea/ros2_ws/install/mycobot_280/share/mycobot_280/launch
+[5.029s] symbolically linking /home/lanea/ros2_ws/build/mycobot_280/launch/slider_control_adaptive_gripper.launch.py -> /home/lanea/ros2_ws/install/mycobot_280/share/mycobot_280/launch
+[5.029s] symbolically linking /home/lanea/ros2_ws/build/mycobot_280/launch/teleop_keyboard.launch.py -> /home/lanea/ros2_ws/install/mycobot_280/share/mycobot_280/launch
+[5.031s] symbolically linking /home/lanea/ros2_ws/build/mycobot_280/config/mycobot_with_marker.rviz -> /home/lanea/ros2_ws/install/mycobot_280/share/mycobot_280/config
+[5.031s] symbolically linking /home/lanea/ros2_ws/build/mycobot_280/config/mycobot.rviz -> /home/lanea/ros2_ws/install/mycobot_280/share/mycobot_280/config
+[5.537s] Invoked command in '/home/lanea/ros2_ws/build/mycobot_280' returned '0': AMENT_PREFIX_PATH=/home/lanea/ros2_ws/install/mycobot_description:${AMENT_PREFIX_PATH} PYTHONPATH=/home/lanea/ros2_ws/build/mycobot_280/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/lanea/ros2_ws/install/mycobot_280/lib/python3.10/site-packages:/home/lanea/ros2_ws/build/mycobot_description:/home/lanea/ros2_ws/install/mycobot_description/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/lanea/ros2_ws/build/mycobot_280/build --no-deps symlink_data --force

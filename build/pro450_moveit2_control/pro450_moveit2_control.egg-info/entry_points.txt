@@ -1,0 +1,3 @@
+[console_scripts]
+sync_plan = pro450_moveit2_control.sync_plan:main
+

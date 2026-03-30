@@ -1,0 +1,1 @@
+/home/lanea/ros2_ws/build/mycobot_pro450_interfaces/rosidl_generator_py/mycobot_pro450_interfaces/msg/_mycobot_set_angles_s.c

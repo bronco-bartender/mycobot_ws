@@ -1,0 +1,1 @@
+/home/lanea/ros2_ws/build/mecharm_interfaces/rosidl_generator_py/mecharm_interfaces/msg/_mecharm_set_coords_s.c

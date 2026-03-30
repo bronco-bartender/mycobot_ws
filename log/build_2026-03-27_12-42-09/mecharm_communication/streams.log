@@ -1,0 +1,57 @@
+[4.634s] Invoking command in '/home/lanea/ros2_ws/build/mecharm_communication': AMENT_PREFIX_PATH=/home/lanea/ros2_ws/install/mycobot_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/lanea/ros2_ws/install/mycobot_interfaces LD_LIBRARY_PATH=/home/lanea/ros2_ws/install/mycobot_interfaces/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/lanea/ros2_ws/build/mecharm_communication/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/lanea/ros2_ws/install/mecharm_communication/lib/python3.10/site-packages:/home/lanea/ros2_ws/install/mycobot_interfaces/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --uninstall --editable --build-directory /home/lanea/ros2_ws/build/mecharm_communication/build
+[5.320s] running develop
+[5.611s] Removing /home/lanea/ros2_ws/install/mecharm_communication/lib/python3.10/site-packages/mecharm-communication.egg-link (link to .)
+[5.671s] Invoked command in '/home/lanea/ros2_ws/build/mecharm_communication' returned '0': AMENT_PREFIX_PATH=/home/lanea/ros2_ws/install/mycobot_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/lanea/ros2_ws/install/mycobot_interfaces LD_LIBRARY_PATH=/home/lanea/ros2_ws/install/mycobot_interfaces/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/lanea/ros2_ws/build/mecharm_communication/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/lanea/ros2_ws/install/mecharm_communication/lib/python3.10/site-packages:/home/lanea/ros2_ws/install/mycobot_interfaces/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --uninstall --editable --build-directory /home/lanea/ros2_ws/build/mecharm_communication/build
+[5.673s] Invoking command in '/home/lanea/ros2_ws/src/mycobot_ros2/mecharm/mecharm_communication': AMENT_PREFIX_PATH=/home/lanea/ros2_ws/install/mycobot_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/lanea/ros2_ws/install/mycobot_interfaces LD_LIBRARY_PATH=/home/lanea/ros2_ws/install/mycobot_interfaces/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/lanea/ros2_ws/build/mecharm_communication/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/lanea/ros2_ws/install/mecharm_communication/lib/python3.10/site-packages:/home/lanea/ros2_ws/install/mycobot_interfaces/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../../../build/mecharm_communication build --build-base /home/lanea/ros2_ws/build/mecharm_communication/build install --record /home/lanea/ros2_ws/build/mecharm_communication/install.log --single-version-externally-managed install_data --force
+[6.203s] running egg_info
+[6.205s] writing ../../../../build/mecharm_communication/mecharm_communication.egg-info/PKG-INFO
+[6.205s] writing dependency_links to ../../../../build/mecharm_communication/mecharm_communication.egg-info/dependency_links.txt
+[6.206s] writing entry points to ../../../../build/mecharm_communication/mecharm_communication.egg-info/entry_points.txt
+[6.206s] writing requirements to ../../../../build/mecharm_communication/mecharm_communication.egg-info/requires.txt
+[6.207s] writing top-level names to ../../../../build/mecharm_communication/mecharm_communication.egg-info/top_level.txt
+[6.211s] reading manifest file '../../../../build/mecharm_communication/mecharm_communication.egg-info/SOURCES.txt'
+[6.213s] writing manifest file '../../../../build/mecharm_communication/mecharm_communication.egg-info/SOURCES.txt'
+[6.214s] running build
+[6.214s] running build_py
+[6.214s] creating /home/lanea/ros2_ws/build/mecharm_communication/build
+[6.215s] creating /home/lanea/ros2_ws/build/mecharm_communication/build/lib
+[6.215s] creating /home/lanea/ros2_ws/build/mecharm_communication/build/lib/mecharm_communication
+[6.216s] copying mecharm_communication/__init__.py -> /home/lanea/ros2_ws/build/mecharm_communication/build/lib/mecharm_communication
+[6.216s] copying mecharm_communication/mecharm_topics.py -> /home/lanea/ros2_ws/build/mecharm_communication/build/lib/mecharm_communication
+[6.217s] copying mecharm_communication/mecharm_topics_jsnn.py -> /home/lanea/ros2_ws/build/mecharm_communication/build/lib/mecharm_communication
+[6.218s] copying mecharm_communication/mecharm_services.py -> /home/lanea/ros2_ws/build/mecharm_communication/build/lib/mecharm_communication
+[6.221s] copying mecharm_communication/mecharm_topics_seeed.py -> /home/lanea/ros2_ws/build/mecharm_communication/build/lib/mecharm_communication
+[6.222s] copying mecharm_communication/mecharm_topics_pi.py -> /home/lanea/ros2_ws/build/mecharm_communication/build/lib/mecharm_communication
+[6.222s] running install
+[6.223s] running install_lib
+[6.224s] creating /home/lanea/ros2_ws/install/mecharm_communication/lib/python3.10/site-packages/mecharm_communication
+[6.224s] copying /home/lanea/ros2_ws/build/mecharm_communication/build/lib/mecharm_communication/__init__.py -> /home/lanea/ros2_ws/install/mecharm_communication/lib/python3.10/site-packages/mecharm_communication
+[6.225s] copying /home/lanea/ros2_ws/build/mecharm_communication/build/lib/mecharm_communication/mecharm_topics.py -> /home/lanea/ros2_ws/install/mecharm_communication/lib/python3.10/site-packages/mecharm_communication
+[6.226s] copying /home/lanea/ros2_ws/build/mecharm_communication/build/lib/mecharm_communication/mecharm_topics_jsnn.py -> /home/lanea/ros2_ws/install/mecharm_communication/lib/python3.10/site-packages/mecharm_communication
+[6.226s] copying /home/lanea/ros2_ws/build/mecharm_communication/build/lib/mecharm_communication/mecharm_services.py -> /home/lanea/ros2_ws/install/mecharm_communication/lib/python3.10/site-packages/mecharm_communication
+[6.227s] copying /home/lanea/ros2_ws/build/mecharm_communication/build/lib/mecharm_communication/mecharm_topics_seeed.py -> /home/lanea/ros2_ws/install/mecharm_communication/lib/python3.10/site-packages/mecharm_communication
+[6.227s] copying /home/lanea/ros2_ws/build/mecharm_communication/build/lib/mecharm_communication/mecharm_topics_pi.py -> /home/lanea/ros2_ws/install/mecharm_communication/lib/python3.10/site-packages/mecharm_communication
+[6.227s] byte-compiling /home/lanea/ros2_ws/install/mecharm_communication/lib/python3.10/site-packages/mecharm_communication/__init__.py to __init__.cpython-310.pyc
+[6.227s] byte-compiling /home/lanea/ros2_ws/install/mecharm_communication/lib/python3.10/site-packages/mecharm_communication/mecharm_topics.py to mecharm_topics.cpython-310.pyc
+[6.231s] byte-compiling /home/lanea/ros2_ws/install/mecharm_communication/lib/python3.10/site-packages/mecharm_communication/mecharm_topics_jsnn.py to mecharm_topics_jsnn.cpython-310.pyc
+[6.234s] byte-compiling /home/lanea/ros2_ws/install/mecharm_communication/lib/python3.10/site-packages/mecharm_communication/mecharm_services.py to mecharm_services.cpython-310.pyc
+[6.236s] byte-compiling /home/lanea/ros2_ws/install/mecharm_communication/lib/python3.10/site-packages/mecharm_communication/mecharm_topics_seeed.py to mecharm_topics_seeed.cpython-310.pyc
+[6.238s] byte-compiling /home/lanea/ros2_ws/install/mecharm_communication/lib/python3.10/site-packages/mecharm_communication/mecharm_topics_pi.py to mecharm_topics_pi.cpython-310.pyc
+[6.240s] running install_data
+[6.240s] copying resource/mecharm_communication -> /home/lanea/ros2_ws/install/mecharm_communication/share/ament_index/resource_index/packages
+[6.241s] copying package.xml -> /home/lanea/ros2_ws/install/mecharm_communication/share/mecharm_communication
+[6.242s] copying launch/communication_seeed.launch.py -> /home/lanea/ros2_ws/install/mecharm_communication/share/mecharm_communication/launch
+[6.244s] copying launch/communication_service.launch.py -> /home/lanea/ros2_ws/install/mecharm_communication/share/mecharm_communication/launch
+[6.245s] copying launch/communication_jsnn.launch.py -> /home/lanea/ros2_ws/install/mecharm_communication/share/mecharm_communication/launch
+[6.246s] copying launch/communication_topic.launch.py -> /home/lanea/ros2_ws/install/mecharm_communication/share/mecharm_communication/launch
+[6.247s] copying launch/communication_topic_pi.launch.py -> /home/lanea/ros2_ws/install/mecharm_communication/share/mecharm_communication/launch
+[6.248s] running install_egg_info
+[6.251s] Copying ../../../../build/mecharm_communication/mecharm_communication.egg-info to /home/lanea/ros2_ws/install/mecharm_communication/lib/python3.10/site-packages/mecharm_communication-0.0.0-py3.10.egg-info
+[6.254s] running install_scripts
+[6.304s] Installing mecharm_services script to /home/lanea/ros2_ws/install/mecharm_communication/lib/mecharm_communication
+[6.305s] Installing mycobot_topics script to /home/lanea/ros2_ws/install/mecharm_communication/lib/mecharm_communication
+[6.307s] Installing mycobot_topics_jsnn script to /home/lanea/ros2_ws/install/mecharm_communication/lib/mecharm_communication
+[6.307s] Installing mycobot_topics_pi script to /home/lanea/ros2_ws/install/mecharm_communication/lib/mecharm_communication
+[6.308s] Installing mycobot_topics_seeed script to /home/lanea/ros2_ws/install/mecharm_communication/lib/mecharm_communication
+[6.308s] writing list of installed files to '/home/lanea/ros2_ws/build/mecharm_communication/install.log'
+[6.362s] Invoked command in '/home/lanea/ros2_ws/src/mycobot_ros2/mecharm/mecharm_communication' returned '0': AMENT_PREFIX_PATH=/home/lanea/ros2_ws/install/mycobot_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/lanea/ros2_ws/install/mycobot_interfaces LD_LIBRARY_PATH=/home/lanea/ros2_ws/install/mycobot_interfaces/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/lanea/ros2_ws/build/mecharm_communication/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/lanea/ros2_ws/install/mecharm_communication/lib/python3.10/site-packages:/home/lanea/ros2_ws/install/mycobot_interfaces/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../../../build/mecharm_communication build --build-base /home/lanea/ros2_ws/build/mecharm_communication/build install --record /home/lanea/ros2_ws/build/mecharm_communication/install.log --single-version-externally-managed install_data --force

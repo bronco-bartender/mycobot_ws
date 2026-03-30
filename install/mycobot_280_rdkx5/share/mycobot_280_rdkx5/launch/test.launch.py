@@ -1,0 +1,1 @@
+/home/lanea/ros2_ws/build/mycobot_280_rdkx5/launch/test.launch.py

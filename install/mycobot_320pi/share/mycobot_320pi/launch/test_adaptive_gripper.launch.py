@@ -1,0 +1,1 @@
+/home/lanea/ros2_ws/build/mycobot_320pi/launch/test_adaptive_gripper.launch.py

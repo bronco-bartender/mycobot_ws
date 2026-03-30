@@ -1,0 +1,1 @@
+/home/lanea/ros2_ws/build/mycobot_interfaces/rosidl_generator_c/mycobot_interfaces/srv/detail/get_angles__type_support.h

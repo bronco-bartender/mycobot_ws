@@ -1,0 +1,1 @@
+/home/lanea/ros2_ws/build/mycobot_280_arduino/launch/slider_control_adaptive_gripper.launch.py

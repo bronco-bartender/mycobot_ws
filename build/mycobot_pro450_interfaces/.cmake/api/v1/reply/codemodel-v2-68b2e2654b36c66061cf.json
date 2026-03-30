@@ -1,0 +1,233 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"childIndexes" : 
+					[
+						1
+					],
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-.-1d8f9196545273fe23ee.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.12"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10,
+						11,
+						12,
+						13,
+						14,
+						15,
+						16,
+						17
+					]
+				},
+				{
+					"build" : "mycobot_pro450_interfaces__py",
+					"jsonFile" : "directory-mycobot_pro450_interfaces__py-33c640f14a215e54b2ff.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.12"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 0,
+					"source" : "/home/lanea/ros2_ws/build/mycobot_pro450_interfaces/mycobot_pro450_interfaces__py",
+					"targetIndexes" : 
+					[
+						4
+					]
+				}
+			],
+			"name" : "",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0,
+						1
+					],
+					"name" : "mycobot_pro450_interfaces",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10,
+						11,
+						12,
+						13,
+						14,
+						15,
+						16,
+						17
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "ament_cmake_python_build_mycobot_pro450_interfaces_egg::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ament_cmake_python_build_mycobot_pro450_interfaces_egg-9c6c29adac17c9355d84.json",
+					"name" : "ament_cmake_python_build_mycobot_pro450_interfaces_egg",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "ament_cmake_python_symlink_mycobot_pro450_interfaces::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ament_cmake_python_symlink_mycobot_pro450_interfaces-077b4ac4863fae5f5dea.json",
+					"name" : "ament_cmake_python_symlink_mycobot_pro450_interfaces",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "mycobot_pro450_interfaces::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-mycobot_pro450_interfaces-71cdcf0eab9f834e2107.json",
+					"name" : "mycobot_pro450_interfaces",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "mycobot_pro450_interfaces__cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-mycobot_pro450_interfaces__cpp-a6a43088b0ca21e8a0a3.json",
+					"name" : "mycobot_pro450_interfaces__cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 1,
+					"id" : "mycobot_pro450_interfaces__py::@0f1123f339b72fda6d09",
+					"jsonFile" : "target-mycobot_pro450_interfaces__py-3e97936d942608b71321.json",
+					"name" : "mycobot_pro450_interfaces__py",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "mycobot_pro450_interfaces__rosidl_generator_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-mycobot_pro450_interfaces__rosidl_generator_c-b4efb2590f36cc065ef8.json",
+					"name" : "mycobot_pro450_interfaces__rosidl_generator_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "mycobot_pro450_interfaces__rosidl_generator_py::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-mycobot_pro450_interfaces__rosidl_generator_py-fcac69cb4a14f0f52498.json",
+					"name" : "mycobot_pro450_interfaces__rosidl_generator_py",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "mycobot_pro450_interfaces__rosidl_typesupport_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-mycobot_pro450_interfaces__rosidl_typesupport_c-5e2509c8ba74f9ff011d.json",
+					"name" : "mycobot_pro450_interfaces__rosidl_typesupport_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "mycobot_pro450_interfaces__rosidl_typesupport_c__pyext::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-mycobot_pro450_interfaces__rosidl_typesupport_c__pyext-cbb46e867be07f0b4eec.json",
+					"name" : "mycobot_pro450_interfaces__rosidl_typesupport_c__pyext",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "mycobot_pro450_interfaces__rosidl_typesupport_cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-mycobot_pro450_interfaces__rosidl_typesupport_cpp-a00abce293aec6309470.json",
+					"name" : "mycobot_pro450_interfaces__rosidl_typesupport_cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "mycobot_pro450_interfaces__rosidl_typesupport_fastrtps_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-mycobot_pro450_interfaces__rosidl_typesupport_fastrtps_c-91712f2abdf0f10ec18f.json",
+					"name" : "mycobot_pro450_interfaces__rosidl_typesupport_fastrtps_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "mycobot_pro450_interfaces__rosidl_typesupport_fastrtps_c__pyext::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-mycobot_pro450_interfaces__rosidl_typesupport_fastrtps_c__pyext-1b185851f9534db744dc.json",
+					"name" : "mycobot_pro450_interfaces__rosidl_typesupport_fastrtps_c__pyext",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "mycobot_pro450_interfaces__rosidl_typesupport_fastrtps_cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-mycobot_pro450_interfaces__rosidl_typesupport_fastrtps_cpp-5e75019750ed2a42f7c6.json",
+					"name" : "mycobot_pro450_interfaces__rosidl_typesupport_fastrtps_cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "mycobot_pro450_interfaces__rosidl_typesupport_introspection_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-mycobot_pro450_interfaces__rosidl_typesupport_introspection_c-332a54d1723c6d6310c8.json",
+					"name" : "mycobot_pro450_interfaces__rosidl_typesupport_introspection_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "mycobot_pro450_interfaces__rosidl_typesupport_introspection_c__pyext::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-mycobot_pro450_interfaces__rosidl_typesupport_introspection_c__pyext-5b85b3b6e564ef66e2cf.json",
+					"name" : "mycobot_pro450_interfaces__rosidl_typesupport_introspection_c__pyext",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "mycobot_pro450_interfaces__rosidl_typesupport_introspection_cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-mycobot_pro450_interfaces__rosidl_typesupport_introspection_cpp-a5dbe1f3b2f697f95e1f.json",
+					"name" : "mycobot_pro450_interfaces__rosidl_typesupport_introspection_cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "mycobot_pro450_interfaces_uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-mycobot_pro450_interfaces_uninstall-48f761a4b4cdd0c68aad.json",
+					"name" : "mycobot_pro450_interfaces_uninstall",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-uninstall-ffe6dfc7c11a69acf994.json",
+					"name" : "uninstall",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "/home/lanea/ros2_ws/build/mycobot_pro450_interfaces",
+		"source" : "/home/lanea/ros2_ws/src/mycobot_ros2/mycobot_pro/mycobot_pro450_interfaces"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 3
+	}
+}

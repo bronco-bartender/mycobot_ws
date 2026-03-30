@@ -1,0 +1,1 @@
+/home/lanea/ros2_ws/build/mycobot_320_riscv/launch/slider_control.launch.py

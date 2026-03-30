@@ -1,0 +1,1 @@
+/home/lanea/ros2_ws/build/mecharm/launch/test_adaptive_gripper.launch.py

@@ -1,0 +1,55 @@
+[5.901s] Invoking command in '/home/lanea/ros2_ws/build/myarm_300': AMENT_PREFIX_PATH=/home/lanea/ros2_ws/install/mycobot_description:${AMENT_PREFIX_PATH} PYTHONPATH=/home/lanea/ros2_ws/build/myarm_300/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/lanea/ros2_ws/install/myarm_300/lib/python3.10/site-packages:/home/lanea/ros2_ws/install/mycobot_description/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --uninstall --editable --build-directory /home/lanea/ros2_ws/build/myarm_300/build
+[6.630s] running develop
+[7.087s] Removing /home/lanea/ros2_ws/install/myarm_300/lib/python3.10/site-packages/myarm-300.egg-link (link to .)
+[7.221s] Invoked command in '/home/lanea/ros2_ws/build/myarm_300' returned '0': AMENT_PREFIX_PATH=/home/lanea/ros2_ws/install/mycobot_description:${AMENT_PREFIX_PATH} PYTHONPATH=/home/lanea/ros2_ws/build/myarm_300/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/lanea/ros2_ws/install/myarm_300/lib/python3.10/site-packages:/home/lanea/ros2_ws/install/mycobot_description/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --uninstall --editable --build-directory /home/lanea/ros2_ws/build/myarm_300/build
+[7.236s] Invoking command in '/home/lanea/ros2_ws/src/mycobot_ros2/myArm/myarm_300': AMENT_PREFIX_PATH=/home/lanea/ros2_ws/install/mycobot_description:${AMENT_PREFIX_PATH} PYTHONPATH=/home/lanea/ros2_ws/build/myarm_300/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/lanea/ros2_ws/install/myarm_300/lib/python3.10/site-packages:/home/lanea/ros2_ws/install/mycobot_description/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../../../build/myarm_300 build --build-base /home/lanea/ros2_ws/build/myarm_300/build install --record /home/lanea/ros2_ws/build/myarm_300/install.log --single-version-externally-managed install_data --force
+[8.067s] running egg_info
+[8.072s] writing ../../../../build/myarm_300/myarm_300.egg-info/PKG-INFO
+[8.072s] writing dependency_links to ../../../../build/myarm_300/myarm_300.egg-info/dependency_links.txt
+[8.073s] writing entry points to ../../../../build/myarm_300/myarm_300.egg-info/entry_points.txt
+[8.073s] writing requirements to ../../../../build/myarm_300/myarm_300.egg-info/requires.txt
+[8.073s] writing top-level names to ../../../../build/myarm_300/myarm_300.egg-info/top_level.txt
+[8.073s] reading manifest file '../../../../build/myarm_300/myarm_300.egg-info/SOURCES.txt'
+[8.073s] adding license file 'LICENSE'
+[8.083s] writing manifest file '../../../../build/myarm_300/myarm_300.egg-info/SOURCES.txt'
+[8.083s] running build
+[8.084s] running build_py
+[8.084s] creating /home/lanea/ros2_ws/build/myarm_300/build
+[8.084s] creating /home/lanea/ros2_ws/build/myarm_300/build/lib
+[8.084s] creating /home/lanea/ros2_ws/build/myarm_300/build/lib/myarm_300
+[8.085s] copying myarm_300/__init__.py -> /home/lanea/ros2_ws/build/myarm_300/build/lib/myarm_300
+[8.086s] copying myarm_300/slider_control.py -> /home/lanea/ros2_ws/build/myarm_300/build/lib/myarm_300
+[8.089s] copying myarm_300/simple_gui.py -> /home/lanea/ros2_ws/build/myarm_300/build/lib/myarm_300
+[8.096s] copying myarm_300/teleop_keyboard.py -> /home/lanea/ros2_ws/build/myarm_300/build/lib/myarm_300
+[8.098s] copying myarm_300/follow_display.py -> /home/lanea/ros2_ws/build/myarm_300/build/lib/myarm_300
+[8.098s] running install
+[8.098s] running install_lib
+[8.112s] creating /home/lanea/ros2_ws/install/myarm_300/lib/python3.10/site-packages/myarm_300
+[8.113s] copying /home/lanea/ros2_ws/build/myarm_300/build/lib/myarm_300/__init__.py -> /home/lanea/ros2_ws/install/myarm_300/lib/python3.10/site-packages/myarm_300
+[8.113s] copying /home/lanea/ros2_ws/build/myarm_300/build/lib/myarm_300/slider_control.py -> /home/lanea/ros2_ws/install/myarm_300/lib/python3.10/site-packages/myarm_300
+[8.113s] copying /home/lanea/ros2_ws/build/myarm_300/build/lib/myarm_300/simple_gui.py -> /home/lanea/ros2_ws/install/myarm_300/lib/python3.10/site-packages/myarm_300
+[8.115s] copying /home/lanea/ros2_ws/build/myarm_300/build/lib/myarm_300/teleop_keyboard.py -> /home/lanea/ros2_ws/install/myarm_300/lib/python3.10/site-packages/myarm_300
+[8.115s] copying /home/lanea/ros2_ws/build/myarm_300/build/lib/myarm_300/follow_display.py -> /home/lanea/ros2_ws/install/myarm_300/lib/python3.10/site-packages/myarm_300
+[8.116s] byte-compiling /home/lanea/ros2_ws/install/myarm_300/lib/python3.10/site-packages/myarm_300/__init__.py to __init__.cpython-310.pyc
+[8.116s] byte-compiling /home/lanea/ros2_ws/install/myarm_300/lib/python3.10/site-packages/myarm_300/slider_control.py to slider_control.cpython-310.pyc
+[8.116s] byte-compiling /home/lanea/ros2_ws/install/myarm_300/lib/python3.10/site-packages/myarm_300/simple_gui.py to simple_gui.cpython-310.pyc
+[8.129s] byte-compiling /home/lanea/ros2_ws/install/myarm_300/lib/python3.10/site-packages/myarm_300/teleop_keyboard.py to teleop_keyboard.cpython-310.pyc
+[8.130s] byte-compiling /home/lanea/ros2_ws/install/myarm_300/lib/python3.10/site-packages/myarm_300/follow_display.py to follow_display.cpython-310.pyc
+[8.131s] running install_data
+[8.131s] copying resource/myarm_300 -> /home/lanea/ros2_ws/install/myarm_300/share/ament_index/resource_index/packages
+[8.132s] copying package.xml -> /home/lanea/ros2_ws/install/myarm_300/share/myarm_300
+[8.132s] copying launch/test.launch.py -> /home/lanea/ros2_ws/install/myarm_300/share/myarm_300/launch
+[8.132s] copying launch/simple_gui.launch.py -> /home/lanea/ros2_ws/install/myarm_300/share/myarm_300/launch
+[8.133s] copying launch/slider_control.launch.py -> /home/lanea/ros2_ws/install/myarm_300/share/myarm_300/launch
+[8.133s] copying launch/mycobot_follow.launch.py -> /home/lanea/ros2_ws/install/myarm_300/share/myarm_300/launch
+[8.133s] copying launch/teleop_keyboard.launch.py -> /home/lanea/ros2_ws/install/myarm_300/share/myarm_300/launch
+[8.134s] copying config/myarm_300.rviz -> /home/lanea/ros2_ws/install/myarm_300/share/myarm_300/config
+[8.134s] running install_egg_info
+[8.134s] Copying ../../../../build/myarm_300/myarm_300.egg-info to /home/lanea/ros2_ws/install/myarm_300/lib/python3.10/site-packages/myarm_300-0.0.0-py3.10.egg-info
+[8.146s] running install_scripts
+[8.249s] Installing follow_display script to /home/lanea/ros2_ws/install/myarm_300/lib/myarm_300
+[8.254s] Installing simple_gui script to /home/lanea/ros2_ws/install/myarm_300/lib/myarm_300
+[8.257s] Installing slider_control script to /home/lanea/ros2_ws/install/myarm_300/lib/myarm_300
+[8.257s] Installing teleop_keyboard script to /home/lanea/ros2_ws/install/myarm_300/lib/myarm_300
+[8.258s] writing list of installed files to '/home/lanea/ros2_ws/build/myarm_300/install.log'
+[9.004s] Invoked command in '/home/lanea/ros2_ws/src/mycobot_ros2/myArm/myarm_300' returned '0': AMENT_PREFIX_PATH=/home/lanea/ros2_ws/install/mycobot_description:${AMENT_PREFIX_PATH} PYTHONPATH=/home/lanea/ros2_ws/build/myarm_300/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/lanea/ros2_ws/install/myarm_300/lib/python3.10/site-packages:/home/lanea/ros2_ws/install/mycobot_description/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../../../build/myarm_300 build --build-base /home/lanea/ros2_ws/build/myarm_300/build install --record /home/lanea/ros2_ws/build/myarm_300/install.log --single-version-externally-managed install_data --force

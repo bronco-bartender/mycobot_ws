@@ -1,0 +1,31 @@
+[3.498s] Invoking command in '/home/lanea/ros2_ws/build/myarm_c650': AMENT_PREFIX_PATH=/home/lanea/ros2_ws/install/mycobot_communication:/home/lanea/ros2_ws/install/mycobot_interfaces:/home/lanea/ros2_ws/install/mycobot_description:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/lanea/ros2_ws/install/mycobot_interfaces LD_LIBRARY_PATH=/home/lanea/ros2_ws/install/mycobot_interfaces/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/lanea/ros2_ws/build/myarm_c650/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/lanea/ros2_ws/install/myarm_c650/lib/python3.10/site-packages:/home/lanea/ros2_ws/build/mycobot_communication:/home/lanea/ros2_ws/install/mycobot_communication/lib/python3.10/site-packages:/home/lanea/ros2_ws/install/mycobot_interfaces/local/lib/python3.10/dist-packages:/home/lanea/ros2_ws/build/mycobot_description:/home/lanea/ros2_ws/install/mycobot_description/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/lanea/ros2_ws/build/myarm_c650/build --no-deps symlink_data --force
+[3.718s] running develop
+[3.863s] running egg_info
+[3.863s] writing myarm_c650.egg-info/PKG-INFO
+[3.864s] writing dependency_links to myarm_c650.egg-info/dependency_links.txt
+[3.866s] writing entry points to myarm_c650.egg-info/entry_points.txt
+[3.867s] writing requirements to myarm_c650.egg-info/requires.txt
+[3.867s] writing top-level names to myarm_c650.egg-info/top_level.txt
+[3.875s] reading manifest file 'myarm_c650.egg-info/SOURCES.txt'
+[3.877s] writing manifest file 'myarm_c650.egg-info/SOURCES.txt'
+[3.879s] running build_ext
+[3.879s] Creating /home/lanea/ros2_ws/install/myarm_c650/lib/python3.10/site-packages/myarm-c650.egg-link (link to .)
+[3.881s] Installing debug script to /home/lanea/ros2_ws/install/myarm_c650/lib/myarm_c650
+[3.882s] Installing follow_display script to /home/lanea/ros2_ws/install/myarm_c650/lib/myarm_c650
+[3.882s] Installing simple_gui script to /home/lanea/ros2_ws/install/myarm_c650/lib/myarm_c650
+[3.883s] Installing slider_control script to /home/lanea/ros2_ws/install/myarm_c650/lib/myarm_c650
+[3.884s] Installing teleop_keyboard script to /home/lanea/ros2_ws/install/myarm_c650/lib/myarm_c650
+[3.884s] Installing test script to /home/lanea/ros2_ws/install/myarm_c650/lib/myarm_c650
+[3.884s] 
+[3.885s] Installed /home/lanea/ros2_ws/build/myarm_c650
+[3.885s] running symlink_data
+[3.886s] symbolically linking /home/lanea/ros2_ws/build/myarm_c650/resource/myarm_c650 -> /home/lanea/ros2_ws/install/myarm_c650/share/ament_index/resource_index/packages
+[3.886s] symbolically linking /home/lanea/ros2_ws/build/myarm_c650/package.xml -> /home/lanea/ros2_ws/install/myarm_c650/share/myarm_c650
+[3.887s] symbolically linking /home/lanea/ros2_ws/build/myarm_c650/launch/test.launch.py -> /home/lanea/ros2_ws/install/myarm_c650/share/myarm_c650/launch
+[3.891s] symbolically linking /home/lanea/ros2_ws/build/myarm_c650/launch/simple_gui.launch.py -> /home/lanea/ros2_ws/install/myarm_c650/share/myarm_c650/launch
+[3.892s] symbolically linking /home/lanea/ros2_ws/build/myarm_c650/launch/slider_control.launch.py -> /home/lanea/ros2_ws/install/myarm_c650/share/myarm_c650/launch
+[3.893s] symbolically linking /home/lanea/ros2_ws/build/myarm_c650/launch/mycobot_follow.launch.py -> /home/lanea/ros2_ws/install/myarm_c650/share/myarm_c650/launch
+[3.895s] symbolically linking /home/lanea/ros2_ws/build/myarm_c650/launch/teleop_keyboard.launch.py -> /home/lanea/ros2_ws/install/myarm_c650/share/myarm_c650/launch
+[3.897s] symbolically linking /home/lanea/ros2_ws/build/myarm_c650/config/myarm_with_marker.rviz -> /home/lanea/ros2_ws/install/myarm_c650/share/myarm_c650/config
+[3.899s] symbolically linking /home/lanea/ros2_ws/build/myarm_c650/config/myarm_c650.rviz -> /home/lanea/ros2_ws/install/myarm_c650/share/myarm_c650/config
+[3.971s] Invoked command in '/home/lanea/ros2_ws/build/myarm_c650' returned '0': AMENT_PREFIX_PATH=/home/lanea/ros2_ws/install/mycobot_communication:/home/lanea/ros2_ws/install/mycobot_interfaces:/home/lanea/ros2_ws/install/mycobot_description:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/lanea/ros2_ws/install/mycobot_interfaces LD_LIBRARY_PATH=/home/lanea/ros2_ws/install/mycobot_interfaces/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/lanea/ros2_ws/build/myarm_c650/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/lanea/ros2_ws/install/myarm_c650/lib/python3.10/site-packages:/home/lanea/ros2_ws/build/mycobot_communication:/home/lanea/ros2_ws/install/mycobot_communication/lib/python3.10/site-packages:/home/lanea/ros2_ws/install/mycobot_interfaces/local/lib/python3.10/dist-packages:/home/lanea/ros2_ws/build/mycobot_description:/home/lanea/ros2_ws/install/mycobot_description/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/lanea/ros2_ws/build/myarm_c650/build --no-deps symlink_data --force

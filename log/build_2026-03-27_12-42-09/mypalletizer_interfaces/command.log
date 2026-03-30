@@ -1,0 +1,6 @@
+Invoking command in '/home/lanea/ros2_ws/build/mypalletizer_interfaces': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/lanea/ros2_ws/src/mycobot_ros2/mypalletizer_260/mypalletizer_interfaces -DCMAKE_INSTALL_PREFIX=/home/lanea/ros2_ws/install/mypalletizer_interfaces
+Invoked command in '/home/lanea/ros2_ws/build/mypalletizer_interfaces' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/lanea/ros2_ws/src/mycobot_ros2/mypalletizer_260/mypalletizer_interfaces -DCMAKE_INSTALL_PREFIX=/home/lanea/ros2_ws/install/mypalletizer_interfaces
+Invoking command in '/home/lanea/ros2_ws/build/mypalletizer_interfaces': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/lanea/ros2_ws/build/mypalletizer_interfaces -- -j12 -l12
+Invoked command in '/home/lanea/ros2_ws/build/mypalletizer_interfaces' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/lanea/ros2_ws/build/mypalletizer_interfaces -- -j12 -l12
+Invoking command in '/home/lanea/ros2_ws/build/mypalletizer_interfaces': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/lanea/ros2_ws/build/mypalletizer_interfaces
+Invoked command in '/home/lanea/ros2_ws/build/mypalletizer_interfaces' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/lanea/ros2_ws/build/mypalletizer_interfaces

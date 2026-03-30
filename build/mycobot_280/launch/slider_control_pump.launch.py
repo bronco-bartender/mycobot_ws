@@ -1,0 +1,1 @@
+/home/lanea/ros2_ws/src/mycobot_ros2/mycobot_280/mycobot_280/launch/slider_control_pump.launch.py

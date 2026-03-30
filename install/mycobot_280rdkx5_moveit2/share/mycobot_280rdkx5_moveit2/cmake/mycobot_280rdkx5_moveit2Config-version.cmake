@@ -1,0 +1,1 @@
+/home/lanea/ros2_ws/build/mycobot_280rdkx5_moveit2/ament_cmake_core/mycobot_280rdkx5_moveit2Config-version.cmake

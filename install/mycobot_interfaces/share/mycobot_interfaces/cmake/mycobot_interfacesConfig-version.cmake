@@ -1,0 +1,1 @@
+/home/lanea/ros2_ws/build/mycobot_interfaces/ament_cmake_core/mycobot_interfacesConfig-version.cmake

@@ -1,0 +1,1 @@
+/home/lanea/ros2_ws/build/mycobot_pro450_interfaces/rosidl_generator_cpp/mycobot_pro450_interfaces/srv/detail/get_coords__type_support.hpp

@@ -1,0 +1,357 @@
+[0.245s] Invoking command in '/home/lanea/ros2_ws/build/mycobot_interfaces': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/lanea/ros2_ws/src/mycobot_ros2/mycobot_280/mycobot_interfaces -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/lanea/ros2_ws/install/mycobot_interfaces
+[0.311s] -- Found ament_cmake: 1.3.13 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.503s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[0.548s] -- Found rosidl_default_generators: 1.2.0 (/opt/ros/humble/share/rosidl_default_generators/cmake)
+[0.554s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.562s] -- Found rosidl_adapter: 3.1.8 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[0.750s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.798s] -- Found rclpy: 3.3.20 (/opt/ros/humble/share/rclpy/cmake)
+[0.799s] -- Found std_msgs: 4.9.1 (/opt/ros/humble/share/std_msgs/cmake)
+[1.271s] -- Found ament_cmake_ros: 0.10.0 (/opt/ros/humble/share/ament_cmake_ros/cmake)
+[1.544s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[1.935s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[1.965s] -- Found python_cmake_module: 0.10.0 (/opt/ros/humble/share/python_cmake_module/cmake)
+[1.989s] -- Using PYTHON_EXECUTABLE: /usr/bin/python3
+[1.989s] -- Using PYTHON_INCLUDE_DIRS: /usr/include/python3.10
+[1.989s] -- Using PYTHON_LIBRARIES: /usr/lib/x86_64-linux-gnu/libpython3.10.so
+[2.021s] -- Found ament_lint_auto: 0.12.15 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[2.058s] -- Added test 'copyright' to check source files copyright and LICENSE
+[2.062s] -- Added test 'lint_cmake' to check CMake code style
+[2.064s] -- Added test 'xmllint' to check XML markup files
+[2.072s] -- Configuring done
+[2.207s] -- Generating done
+[2.227s] -- Build files have been written to: /home/lanea/ros2_ws/build/mycobot_interfaces
+[3.576s] Invoked command in '/home/lanea/ros2_ws/build/mycobot_interfaces' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/lanea/ros2_ws/src/mycobot_ros2/mycobot_280/mycobot_interfaces -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/lanea/ros2_ws/install/mycobot_interfaces
+[3.590s] Invoking command in '/home/lanea/ros2_ws/build/mycobot_interfaces': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/lanea/ros2_ws/build/mycobot_interfaces -- -j12 -l12
+[3.951s] [35m[1mConsolidate compiler generated dependencies of target mycobot_interfaces__rosidl_generator_c[0m
+[4.018s] [  0%] Built target mycobot_interfaces__cpp
+[4.104s] [  0%] Built target ament_cmake_python_symlink_mycobot_interfaces
+[4.136s] [35m[1mConsolidate compiler generated dependencies of target mycobot_interfaces__rosidl_typesupport_cpp[0m
+[4.177s] [ 12%] Built target mycobot_interfaces__rosidl_generator_c
+[4.210s] [35m[1mConsolidate compiler generated dependencies of target mycobot_interfaces__rosidl_typesupport_introspection_cpp[0m
+[4.225s] [35m[1mConsolidate compiler generated dependencies of target mycobot_interfaces__rosidl_typesupport_fastrtps_cpp[0m
+[4.329s] [35m[1mConsolidate compiler generated dependencies of target mycobot_interfaces__rosidl_typesupport_c[0m
+[4.391s] [35m[1mConsolidate compiler generated dependencies of target mycobot_interfaces__rosidl_typesupport_introspection_c[0m
+[4.412s] [ 24%] Built target mycobot_interfaces__rosidl_typesupport_introspection_cpp
+[4.424s] [35m[1mConsolidate compiler generated dependencies of target mycobot_interfaces__rosidl_typesupport_fastrtps_c[0m
+[4.427s] [ 36%] Built target mycobot_interfaces__rosidl_typesupport_cpp
+[4.443s] [ 47%] Built target mycobot_interfaces__rosidl_typesupport_fastrtps_cpp
+[4.452s] [ 59%] Built target mycobot_interfaces__rosidl_typesupport_c
+[4.512s] [ 71%] Built target mycobot_interfaces__rosidl_typesupport_introspection_c
+[4.578s] [ 83%] Built target mycobot_interfaces__rosidl_typesupport_fastrtps_c
+[4.769s] [ 83%] Built target mycobot_interfaces
+[4.961s] [ 84%] Built target mycobot_interfaces__py
+[5.097s] [35m[1mConsolidate compiler generated dependencies of target mycobot_interfaces__rosidl_generator_py[0m
+[5.279s] [ 95%] Built target mycobot_interfaces__rosidl_generator_py
+[5.322s] [35m[1mConsolidate compiler generated dependencies of target mycobot_interfaces__rosidl_typesupport_fastrtps_c__pyext[0m
+[5.394s] [35m[1mConsolidate compiler generated dependencies of target mycobot_interfaces__rosidl_typesupport_introspection_c__pyext[0m
+[5.394s] [ 97%] Built target mycobot_interfaces__rosidl_typesupport_fastrtps_c__pyext
+[5.452s] running egg_info
+[5.455s] writing mycobot_interfaces.egg-info/PKG-INFO
+[5.456s] writing dependency_links to mycobot_interfaces.egg-info/dependency_links.txt
+[5.457s] writing top-level names to mycobot_interfaces.egg-info/top_level.txt
+[5.465s] reading manifest file 'mycobot_interfaces.egg-info/SOURCES.txt'
+[5.469s] writing manifest file 'mycobot_interfaces.egg-info/SOURCES.txt'
+[5.476s] [ 99%] Built target mycobot_interfaces__rosidl_typesupport_introspection_c__pyext
+[5.480s] [35m[1mConsolidate compiler generated dependencies of target mycobot_interfaces__rosidl_typesupport_c__pyext[0m
+[5.536s] [100%] Built target mycobot_interfaces__rosidl_typesupport_c__pyext
+[5.661s] [100%] Built target ament_cmake_python_build_mycobot_interfaces_egg
+[6.857s] Invoked command in '/home/lanea/ros2_ws/build/mycobot_interfaces' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/lanea/ros2_ws/build/mycobot_interfaces -- -j12 -l12
+[6.864s] Invoking command in '/home/lanea/ros2_ws/build/mycobot_interfaces': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/lanea/ros2_ws/build/mycobot_interfaces
+[7.037s] -- Install configuration: ""
+[7.037s] -- Execute custom install script
+[7.037s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mycobot_interfaces/share/ament_index/resource_index/rosidl_interfaces/mycobot_interfaces
+[7.038s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mycobot_interfaces/include/mycobot_interfaces/mycobot_interfaces/msg/detail/mycobot_angles__functions.h
+[7.038s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mycobot_interfaces/include/mycobot_interfaces/mycobot_interfaces/msg/detail/mycobot_angles__struct.h
+[7.038s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mycobot_interfaces/include/mycobot_interfaces/mycobot_interfaces/msg/detail/mycobot_angles__type_support.h
+[7.038s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mycobot_interfaces/include/mycobot_interfaces/mycobot_interfaces/msg/detail/mycobot_coords__functions.h
+[7.046s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mycobot_interfaces/include/mycobot_interfaces/mycobot_interfaces/msg/detail/mycobot_coords__struct.h
+[7.053s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mycobot_interfaces/include/mycobot_interfaces/mycobot_interfaces/msg/detail/mycobot_coords__type_support.h
+[7.054s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mycobot_interfaces/include/mycobot_interfaces/mycobot_interfaces/msg/detail/mycobot_gripper_status__functions.h
+[7.054s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mycobot_interfaces/include/mycobot_interfaces/mycobot_interfaces/msg/detail/mycobot_gripper_status__struct.h
+[7.054s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mycobot_interfaces/include/mycobot_interfaces/mycobot_interfaces/msg/detail/mycobot_gripper_status__type_support.h
+[7.054s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mycobot_interfaces/include/mycobot_interfaces/mycobot_interfaces/msg/detail/mycobot_pump_status__functions.h
+[7.055s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mycobot_interfaces/include/mycobot_interfaces/mycobot_interfaces/msg/detail/mycobot_pump_status__struct.h
+[7.059s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mycobot_interfaces/include/mycobot_interfaces/mycobot_interfaces/msg/detail/mycobot_pump_status__type_support.h
+[7.059s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mycobot_interfaces/include/mycobot_interfaces/mycobot_interfaces/msg/detail/mycobot_set_angles__functions.h
+[7.065s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mycobot_interfaces/include/mycobot_interfaces/mycobot_interfaces/msg/detail/mycobot_set_angles__struct.h
+[7.068s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mycobot_interfaces/include/mycobot_interfaces/mycobot_interfaces/msg/detail/mycobot_set_angles__type_support.h
+[7.072s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mycobot_interfaces/include/mycobot_interfaces/mycobot_interfaces/msg/detail/mycobot_set_coords__functions.h
+[7.074s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mycobot_interfaces/include/mycobot_interfaces/mycobot_interfaces/msg/detail/mycobot_set_coords__struct.h
+[7.083s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mycobot_interfaces/include/mycobot_interfaces/mycobot_interfaces/msg/detail/mycobot_set_coords__type_support.h
+[7.084s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mycobot_interfaces/include/mycobot_interfaces/mycobot_interfaces/msg/mycobot_angles.h
+[7.084s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mycobot_interfaces/include/mycobot_interfaces/mycobot_interfaces/msg/mycobot_coords.h
+[7.084s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mycobot_interfaces/include/mycobot_interfaces/mycobot_interfaces/msg/mycobot_gripper_status.h
+[7.095s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mycobot_interfaces/include/mycobot_interfaces/mycobot_interfaces/msg/mycobot_pump_status.h
+[7.100s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mycobot_interfaces/include/mycobot_interfaces/mycobot_interfaces/msg/mycobot_set_angles.h
+[7.102s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mycobot_interfaces/include/mycobot_interfaces/mycobot_interfaces/msg/mycobot_set_coords.h
+[7.108s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mycobot_interfaces/include/mycobot_interfaces/mycobot_interfaces/msg/rosidl_generator_c__visibility_control.h
+[7.194s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mycobot_interfaces/include/mycobot_interfaces/mycobot_interfaces/srv/detail/get_angles__functions.h
+[7.194s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mycobot_interfaces/include/mycobot_interfaces/mycobot_interfaces/srv/detail/get_angles__struct.h
+[7.197s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mycobot_interfaces/include/mycobot_interfaces/mycobot_interfaces/srv/detail/get_angles__type_support.h
+[7.200s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mycobot_interfaces/include/mycobot_interfaces/mycobot_interfaces/srv/detail/get_coords__functions.h
+[7.200s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mycobot_interfaces/include/mycobot_interfaces/mycobot_interfaces/srv/detail/get_coords__struct.h
+[7.200s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mycobot_interfaces/include/mycobot_interfaces/mycobot_interfaces/srv/detail/get_coords__type_support.h
+[7.201s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mycobot_interfaces/include/mycobot_interfaces/mycobot_interfaces/srv/detail/gripper_status__functions.h
+[7.201s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mycobot_interfaces/include/mycobot_interfaces/mycobot_interfaces/srv/detail/gripper_status__struct.h
+[7.201s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mycobot_interfaces/include/mycobot_interfaces/mycobot_interfaces/srv/detail/gripper_status__type_support.h
+[7.201s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mycobot_interfaces/include/mycobot_interfaces/mycobot_interfaces/srv/detail/pump_status__functions.h
+[7.201s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mycobot_interfaces/include/mycobot_interfaces/mycobot_interfaces/srv/detail/pump_status__struct.h
+[7.201s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mycobot_interfaces/include/mycobot_interfaces/mycobot_interfaces/srv/detail/pump_status__type_support.h
+[7.202s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mycobot_interfaces/include/mycobot_interfaces/mycobot_interfaces/srv/detail/set_angles__functions.h
+[7.202s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mycobot_interfaces/include/mycobot_interfaces/mycobot_interfaces/srv/detail/set_angles__struct.h
+[7.202s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mycobot_interfaces/include/mycobot_interfaces/mycobot_interfaces/srv/detail/set_angles__type_support.h
+[7.203s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mycobot_interfaces/include/mycobot_interfaces/mycobot_interfaces/srv/detail/set_coords__functions.h
+[7.205s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mycobot_interfaces/include/mycobot_interfaces/mycobot_interfaces/srv/detail/set_coords__struct.h
+[7.207s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mycobot_interfaces/include/mycobot_interfaces/mycobot_interfaces/srv/detail/set_coords__type_support.h
+[7.207s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mycobot_interfaces/include/mycobot_interfaces/mycobot_interfaces/srv/get_angles.h
+[7.209s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mycobot_interfaces/include/mycobot_interfaces/mycobot_interfaces/srv/get_coords.h
+[7.212s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mycobot_interfaces/include/mycobot_interfaces/mycobot_interfaces/srv/gripper_status.h
+[7.214s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mycobot_interfaces/include/mycobot_interfaces/mycobot_interfaces/srv/pump_status.h
+[7.214s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mycobot_interfaces/include/mycobot_interfaces/mycobot_interfaces/srv/set_angles.h
+[7.215s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mycobot_interfaces/include/mycobot_interfaces/mycobot_interfaces/srv/set_coords.h
+[7.215s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mycobot_interfaces/share/mycobot_interfaces/environment/library_path.sh
+[7.216s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mycobot_interfaces/share/mycobot_interfaces/environment/library_path.dsv
+[7.216s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mycobot_interfaces/include/mycobot_interfaces/mycobot_interfaces/msg/detail/mycobot_angles__rosidl_typesupport_fastrtps_c.h
+[7.217s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mycobot_interfaces/include/mycobot_interfaces/mycobot_interfaces/msg/detail/mycobot_coords__rosidl_typesupport_fastrtps_c.h
+[7.217s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mycobot_interfaces/include/mycobot_interfaces/mycobot_interfaces/msg/detail/mycobot_gripper_status__rosidl_typesupport_fastrtps_c.h
+[7.217s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mycobot_interfaces/include/mycobot_interfaces/mycobot_interfaces/msg/detail/mycobot_pump_status__rosidl_typesupport_fastrtps_c.h
+[7.217s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mycobot_interfaces/include/mycobot_interfaces/mycobot_interfaces/msg/detail/mycobot_set_angles__rosidl_typesupport_fastrtps_c.h
+[7.218s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mycobot_interfaces/include/mycobot_interfaces/mycobot_interfaces/msg/detail/mycobot_set_coords__rosidl_typesupport_fastrtps_c.h
+[7.218s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mycobot_interfaces/include/mycobot_interfaces/mycobot_interfaces/msg/rosidl_typesupport_fastrtps_c__visibility_control.h
+[7.220s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mycobot_interfaces/include/mycobot_interfaces/mycobot_interfaces/srv/detail/get_angles__rosidl_typesupport_fastrtps_c.h
+[7.222s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mycobot_interfaces/include/mycobot_interfaces/mycobot_interfaces/srv/detail/get_coords__rosidl_typesupport_fastrtps_c.h
+[7.223s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mycobot_interfaces/include/mycobot_interfaces/mycobot_interfaces/srv/detail/gripper_status__rosidl_typesupport_fastrtps_c.h
+[7.226s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mycobot_interfaces/include/mycobot_interfaces/mycobot_interfaces/srv/detail/pump_status__rosidl_typesupport_fastrtps_c.h
+[7.226s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mycobot_interfaces/include/mycobot_interfaces/mycobot_interfaces/srv/detail/set_angles__rosidl_typesupport_fastrtps_c.h
+[7.231s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mycobot_interfaces/include/mycobot_interfaces/mycobot_interfaces/srv/detail/set_coords__rosidl_typesupport_fastrtps_c.h
+[7.232s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mycobot_interfaces/include/mycobot_interfaces/mycobot_interfaces/msg/detail/mycobot_angles__rosidl_typesupport_introspection_c.h
+[7.233s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mycobot_interfaces/include/mycobot_interfaces/mycobot_interfaces/msg/detail/mycobot_coords__rosidl_typesupport_introspection_c.h
+[7.233s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mycobot_interfaces/include/mycobot_interfaces/mycobot_interfaces/msg/detail/mycobot_gripper_status__rosidl_typesupport_introspection_c.h
+[7.234s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mycobot_interfaces/include/mycobot_interfaces/mycobot_interfaces/msg/detail/mycobot_pump_status__rosidl_typesupport_introspection_c.h
+[7.292s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mycobot_interfaces/include/mycobot_interfaces/mycobot_interfaces/msg/detail/mycobot_set_angles__rosidl_typesupport_introspection_c.h
+[7.292s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mycobot_interfaces/include/mycobot_interfaces/mycobot_interfaces/msg/detail/mycobot_set_coords__rosidl_typesupport_introspection_c.h
+[7.292s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mycobot_interfaces/include/mycobot_interfaces/mycobot_interfaces/msg/rosidl_typesupport_introspection_c__visibility_control.h
+[7.295s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mycobot_interfaces/include/mycobot_interfaces/mycobot_interfaces/srv/detail/get_angles__rosidl_typesupport_introspection_c.h
+[7.314s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mycobot_interfaces/include/mycobot_interfaces/mycobot_interfaces/srv/detail/get_coords__rosidl_typesupport_introspection_c.h
+[7.322s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mycobot_interfaces/include/mycobot_interfaces/mycobot_interfaces/srv/detail/gripper_status__rosidl_typesupport_introspection_c.h
+[7.325s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mycobot_interfaces/include/mycobot_interfaces/mycobot_interfaces/srv/detail/pump_status__rosidl_typesupport_introspection_c.h
+[7.327s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mycobot_interfaces/include/mycobot_interfaces/mycobot_interfaces/srv/detail/set_angles__rosidl_typesupport_introspection_c.h
+[7.329s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mycobot_interfaces/include/mycobot_interfaces/mycobot_interfaces/srv/detail/set_coords__rosidl_typesupport_introspection_c.h
+[7.360s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mycobot_interfaces/include/mycobot_interfaces/mycobot_interfaces/msg/detail/mycobot_angles__builder.hpp
+[7.360s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mycobot_interfaces/include/mycobot_interfaces/mycobot_interfaces/msg/detail/mycobot_angles__struct.hpp
+[7.361s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mycobot_interfaces/include/mycobot_interfaces/mycobot_interfaces/msg/detail/mycobot_angles__traits.hpp
+[7.362s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mycobot_interfaces/include/mycobot_interfaces/mycobot_interfaces/msg/detail/mycobot_angles__type_support.hpp
+[7.362s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mycobot_interfaces/include/mycobot_interfaces/mycobot_interfaces/msg/detail/mycobot_coords__builder.hpp
+[7.366s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mycobot_interfaces/include/mycobot_interfaces/mycobot_interfaces/msg/detail/mycobot_coords__struct.hpp
+[7.371s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mycobot_interfaces/include/mycobot_interfaces/mycobot_interfaces/msg/detail/mycobot_coords__traits.hpp
+[7.371s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mycobot_interfaces/include/mycobot_interfaces/mycobot_interfaces/msg/detail/mycobot_coords__type_support.hpp
+[7.375s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mycobot_interfaces/include/mycobot_interfaces/mycobot_interfaces/msg/detail/mycobot_gripper_status__builder.hpp
+[7.390s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mycobot_interfaces/include/mycobot_interfaces/mycobot_interfaces/msg/detail/mycobot_gripper_status__struct.hpp
+[7.394s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mycobot_interfaces/include/mycobot_interfaces/mycobot_interfaces/msg/detail/mycobot_gripper_status__traits.hpp
+[7.394s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mycobot_interfaces/include/mycobot_interfaces/mycobot_interfaces/msg/detail/mycobot_gripper_status__type_support.hpp
+[7.395s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mycobot_interfaces/include/mycobot_interfaces/mycobot_interfaces/msg/detail/mycobot_pump_status__builder.hpp
+[7.417s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mycobot_interfaces/include/mycobot_interfaces/mycobot_interfaces/msg/detail/mycobot_pump_status__struct.hpp
+[7.418s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mycobot_interfaces/include/mycobot_interfaces/mycobot_interfaces/msg/detail/mycobot_pump_status__traits.hpp
+[7.418s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mycobot_interfaces/include/mycobot_interfaces/mycobot_interfaces/msg/detail/mycobot_pump_status__type_support.hpp
+[7.418s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mycobot_interfaces/include/mycobot_interfaces/mycobot_interfaces/msg/detail/mycobot_set_angles__builder.hpp
+[7.418s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mycobot_interfaces/include/mycobot_interfaces/mycobot_interfaces/msg/detail/mycobot_set_angles__struct.hpp
+[7.418s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mycobot_interfaces/include/mycobot_interfaces/mycobot_interfaces/msg/detail/mycobot_set_angles__traits.hpp
+[7.418s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mycobot_interfaces/include/mycobot_interfaces/mycobot_interfaces/msg/detail/mycobot_set_angles__type_support.hpp
+[7.418s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mycobot_interfaces/include/mycobot_interfaces/mycobot_interfaces/msg/detail/mycobot_set_coords__builder.hpp
+[7.420s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mycobot_interfaces/include/mycobot_interfaces/mycobot_interfaces/msg/detail/mycobot_set_coords__struct.hpp
+[7.449s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mycobot_interfaces/include/mycobot_interfaces/mycobot_interfaces/msg/detail/mycobot_set_coords__traits.hpp
+[7.450s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mycobot_interfaces/include/mycobot_interfaces/mycobot_interfaces/msg/detail/mycobot_set_coords__type_support.hpp
+[7.461s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mycobot_interfaces/include/mycobot_interfaces/mycobot_interfaces/msg/mycobot_angles.hpp
+[7.462s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mycobot_interfaces/include/mycobot_interfaces/mycobot_interfaces/msg/mycobot_coords.hpp
+[7.462s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mycobot_interfaces/include/mycobot_interfaces/mycobot_interfaces/msg/mycobot_gripper_status.hpp
+[7.462s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mycobot_interfaces/include/mycobot_interfaces/mycobot_interfaces/msg/mycobot_pump_status.hpp
+[7.462s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mycobot_interfaces/include/mycobot_interfaces/mycobot_interfaces/msg/mycobot_set_angles.hpp
+[7.462s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mycobot_interfaces/include/mycobot_interfaces/mycobot_interfaces/msg/mycobot_set_coords.hpp
+[7.462s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mycobot_interfaces/include/mycobot_interfaces/mycobot_interfaces/msg/rosidl_generator_cpp__visibility_control.hpp
+[7.464s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mycobot_interfaces/include/mycobot_interfaces/mycobot_interfaces/srv/detail/get_angles__builder.hpp
+[7.477s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mycobot_interfaces/include/mycobot_interfaces/mycobot_interfaces/srv/detail/get_angles__struct.hpp
+[7.478s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mycobot_interfaces/include/mycobot_interfaces/mycobot_interfaces/srv/detail/get_angles__traits.hpp
+[7.478s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mycobot_interfaces/include/mycobot_interfaces/mycobot_interfaces/srv/detail/get_angles__type_support.hpp
+[7.499s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mycobot_interfaces/include/mycobot_interfaces/mycobot_interfaces/srv/detail/get_coords__builder.hpp
+[7.503s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mycobot_interfaces/include/mycobot_interfaces/mycobot_interfaces/srv/detail/get_coords__struct.hpp
+[7.559s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mycobot_interfaces/include/mycobot_interfaces/mycobot_interfaces/srv/detail/get_coords__traits.hpp
+[7.560s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mycobot_interfaces/include/mycobot_interfaces/mycobot_interfaces/srv/detail/get_coords__type_support.hpp
+[7.563s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mycobot_interfaces/include/mycobot_interfaces/mycobot_interfaces/srv/detail/gripper_status__builder.hpp
+[7.563s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mycobot_interfaces/include/mycobot_interfaces/mycobot_interfaces/srv/detail/gripper_status__struct.hpp
+[7.563s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mycobot_interfaces/include/mycobot_interfaces/mycobot_interfaces/srv/detail/gripper_status__traits.hpp
+[7.563s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mycobot_interfaces/include/mycobot_interfaces/mycobot_interfaces/srv/detail/gripper_status__type_support.hpp
+[7.564s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mycobot_interfaces/include/mycobot_interfaces/mycobot_interfaces/srv/detail/pump_status__builder.hpp
+[7.564s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mycobot_interfaces/include/mycobot_interfaces/mycobot_interfaces/srv/detail/pump_status__struct.hpp
+[7.564s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mycobot_interfaces/include/mycobot_interfaces/mycobot_interfaces/srv/detail/pump_status__traits.hpp
+[7.584s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mycobot_interfaces/include/mycobot_interfaces/mycobot_interfaces/srv/detail/pump_status__type_support.hpp
+[7.584s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mycobot_interfaces/include/mycobot_interfaces/mycobot_interfaces/srv/detail/set_angles__builder.hpp
+[7.585s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mycobot_interfaces/include/mycobot_interfaces/mycobot_interfaces/srv/detail/set_angles__struct.hpp
+[7.585s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mycobot_interfaces/include/mycobot_interfaces/mycobot_interfaces/srv/detail/set_angles__traits.hpp
+[7.586s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mycobot_interfaces/include/mycobot_interfaces/mycobot_interfaces/srv/detail/set_angles__type_support.hpp
+[7.586s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mycobot_interfaces/include/mycobot_interfaces/mycobot_interfaces/srv/detail/set_coords__builder.hpp
+[7.586s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mycobot_interfaces/include/mycobot_interfaces/mycobot_interfaces/srv/detail/set_coords__struct.hpp
+[7.592s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mycobot_interfaces/include/mycobot_interfaces/mycobot_interfaces/srv/detail/set_coords__traits.hpp
+[7.601s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mycobot_interfaces/include/mycobot_interfaces/mycobot_interfaces/srv/detail/set_coords__type_support.hpp
+[7.602s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mycobot_interfaces/include/mycobot_interfaces/mycobot_interfaces/srv/get_angles.hpp
+[7.603s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mycobot_interfaces/include/mycobot_interfaces/mycobot_interfaces/srv/get_coords.hpp
+[7.607s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mycobot_interfaces/include/mycobot_interfaces/mycobot_interfaces/srv/gripper_status.hpp
+[7.611s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mycobot_interfaces/include/mycobot_interfaces/mycobot_interfaces/srv/pump_status.hpp
+[7.619s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mycobot_interfaces/include/mycobot_interfaces/mycobot_interfaces/srv/set_angles.hpp
+[7.621s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mycobot_interfaces/include/mycobot_interfaces/mycobot_interfaces/srv/set_coords.hpp
+[7.622s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mycobot_interfaces/include/mycobot_interfaces/mycobot_interfaces/msg/detail/mycobot_angles__rosidl_typesupport_fastrtps_cpp.hpp
+[7.635s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mycobot_interfaces/include/mycobot_interfaces/mycobot_interfaces/msg/detail/mycobot_coords__rosidl_typesupport_fastrtps_cpp.hpp
+[7.637s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mycobot_interfaces/include/mycobot_interfaces/mycobot_interfaces/msg/detail/mycobot_gripper_status__rosidl_typesupport_fastrtps_cpp.hpp
+[7.638s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mycobot_interfaces/include/mycobot_interfaces/mycobot_interfaces/msg/detail/mycobot_pump_status__rosidl_typesupport_fastrtps_cpp.hpp
+[7.638s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mycobot_interfaces/include/mycobot_interfaces/mycobot_interfaces/msg/detail/mycobot_set_angles__rosidl_typesupport_fastrtps_cpp.hpp
+[7.639s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mycobot_interfaces/include/mycobot_interfaces/mycobot_interfaces/msg/detail/mycobot_set_coords__rosidl_typesupport_fastrtps_cpp.hpp
+[7.640s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mycobot_interfaces/include/mycobot_interfaces/mycobot_interfaces/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h
+[7.642s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mycobot_interfaces/include/mycobot_interfaces/mycobot_interfaces/srv/detail/get_angles__rosidl_typesupport_fastrtps_cpp.hpp
+[7.642s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mycobot_interfaces/include/mycobot_interfaces/mycobot_interfaces/srv/detail/get_coords__rosidl_typesupport_fastrtps_cpp.hpp
+[7.642s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mycobot_interfaces/include/mycobot_interfaces/mycobot_interfaces/srv/detail/gripper_status__rosidl_typesupport_fastrtps_cpp.hpp
+[7.645s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mycobot_interfaces/include/mycobot_interfaces/mycobot_interfaces/srv/detail/pump_status__rosidl_typesupport_fastrtps_cpp.hpp
+[7.645s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mycobot_interfaces/include/mycobot_interfaces/mycobot_interfaces/srv/detail/set_angles__rosidl_typesupport_fastrtps_cpp.hpp
+[7.653s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mycobot_interfaces/include/mycobot_interfaces/mycobot_interfaces/srv/detail/set_coords__rosidl_typesupport_fastrtps_cpp.hpp
+[7.659s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mycobot_interfaces/include/mycobot_interfaces/mycobot_interfaces/msg/detail/mycobot_angles__rosidl_typesupport_introspection_cpp.hpp
+[7.674s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mycobot_interfaces/include/mycobot_interfaces/mycobot_interfaces/msg/detail/mycobot_coords__rosidl_typesupport_introspection_cpp.hpp
+[7.676s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mycobot_interfaces/include/mycobot_interfaces/mycobot_interfaces/msg/detail/mycobot_gripper_status__rosidl_typesupport_introspection_cpp.hpp
+[7.676s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mycobot_interfaces/include/mycobot_interfaces/mycobot_interfaces/msg/detail/mycobot_pump_status__rosidl_typesupport_introspection_cpp.hpp
+[7.677s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mycobot_interfaces/include/mycobot_interfaces/mycobot_interfaces/msg/detail/mycobot_set_angles__rosidl_typesupport_introspection_cpp.hpp
+[7.678s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mycobot_interfaces/include/mycobot_interfaces/mycobot_interfaces/msg/detail/mycobot_set_coords__rosidl_typesupport_introspection_cpp.hpp
+[7.709s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mycobot_interfaces/include/mycobot_interfaces/mycobot_interfaces/srv/detail/get_angles__rosidl_typesupport_introspection_cpp.hpp
+[7.716s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mycobot_interfaces/include/mycobot_interfaces/mycobot_interfaces/srv/detail/get_coords__rosidl_typesupport_introspection_cpp.hpp
+[7.717s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mycobot_interfaces/include/mycobot_interfaces/mycobot_interfaces/srv/detail/gripper_status__rosidl_typesupport_introspection_cpp.hpp
+[7.718s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mycobot_interfaces/include/mycobot_interfaces/mycobot_interfaces/srv/detail/pump_status__rosidl_typesupport_introspection_cpp.hpp
+[7.746s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mycobot_interfaces/include/mycobot_interfaces/mycobot_interfaces/srv/detail/set_angles__rosidl_typesupport_introspection_cpp.hpp
+[7.747s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mycobot_interfaces/include/mycobot_interfaces/mycobot_interfaces/srv/detail/set_coords__rosidl_typesupport_introspection_cpp.hpp
+[7.774s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mycobot_interfaces/share/mycobot_interfaces/environment/pythonpath.sh
+[7.774s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mycobot_interfaces/share/mycobot_interfaces/environment/pythonpath.dsv
+[7.775s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mycobot_interfaces/local/lib/python3.10/dist-packages/mycobot_interfaces-0.0.0-py3.10.egg-info/PKG-INFO
+[7.778s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mycobot_interfaces/local/lib/python3.10/dist-packages/mycobot_interfaces-0.0.0-py3.10.egg-info/SOURCES.txt
+[7.779s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mycobot_interfaces/local/lib/python3.10/dist-packages/mycobot_interfaces-0.0.0-py3.10.egg-info/dependency_links.txt
+[7.781s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mycobot_interfaces/local/lib/python3.10/dist-packages/mycobot_interfaces-0.0.0-py3.10.egg-info/top_level.txt
+[7.809s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mycobot_interfaces/local/lib/python3.10/dist-packages/mycobot_interfaces/__init__.py
+[7.813s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mycobot_interfaces/local/lib/python3.10/dist-packages/mycobot_interfaces/_mycobot_interfaces_s.ep.rosidl_typesupport_c.c
+[7.826s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mycobot_interfaces/local/lib/python3.10/dist-packages/mycobot_interfaces/_mycobot_interfaces_s.ep.rosidl_typesupport_fastrtps_c.c
+[7.826s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mycobot_interfaces/local/lib/python3.10/dist-packages/mycobot_interfaces/_mycobot_interfaces_s.ep.rosidl_typesupport_introspection_c.c
+[7.829s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mycobot_interfaces/local/lib/python3.10/dist-packages/mycobot_interfaces/libmycobot_interfaces__rosidl_generator_py.so
+[7.831s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mycobot_interfaces/local/lib/python3.10/dist-packages/mycobot_interfaces/msg/__init__.py
+[7.831s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mycobot_interfaces/local/lib/python3.10/dist-packages/mycobot_interfaces/msg/_mycobot_angles.py
+[7.832s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mycobot_interfaces/local/lib/python3.10/dist-packages/mycobot_interfaces/msg/_mycobot_angles_s.c
+[7.887s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mycobot_interfaces/local/lib/python3.10/dist-packages/mycobot_interfaces/msg/_mycobot_coords.py
+[7.891s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mycobot_interfaces/local/lib/python3.10/dist-packages/mycobot_interfaces/msg/_mycobot_coords_s.c
+[7.894s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mycobot_interfaces/local/lib/python3.10/dist-packages/mycobot_interfaces/msg/_mycobot_gripper_status.py
+[7.923s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mycobot_interfaces/local/lib/python3.10/dist-packages/mycobot_interfaces/msg/_mycobot_gripper_status_s.c
+[7.924s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mycobot_interfaces/local/lib/python3.10/dist-packages/mycobot_interfaces/msg/_mycobot_pump_status.py
+[7.924s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mycobot_interfaces/local/lib/python3.10/dist-packages/mycobot_interfaces/msg/_mycobot_pump_status_s.c
+[7.924s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mycobot_interfaces/local/lib/python3.10/dist-packages/mycobot_interfaces/msg/_mycobot_set_angles.py
+[7.924s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mycobot_interfaces/local/lib/python3.10/dist-packages/mycobot_interfaces/msg/_mycobot_set_angles_s.c
+[7.924s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mycobot_interfaces/local/lib/python3.10/dist-packages/mycobot_interfaces/msg/_mycobot_set_coords.py
+[7.925s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mycobot_interfaces/local/lib/python3.10/dist-packages/mycobot_interfaces/msg/_mycobot_set_coords_s.c
+[7.926s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mycobot_interfaces/local/lib/python3.10/dist-packages/mycobot_interfaces/mycobot_interfaces_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so
+[7.927s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mycobot_interfaces/local/lib/python3.10/dist-packages/mycobot_interfaces/mycobot_interfaces_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so
+[7.943s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mycobot_interfaces/local/lib/python3.10/dist-packages/mycobot_interfaces/mycobot_interfaces_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so
+[7.944s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mycobot_interfaces/local/lib/python3.10/dist-packages/mycobot_interfaces/srv/__init__.py
+[7.944s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mycobot_interfaces/local/lib/python3.10/dist-packages/mycobot_interfaces/srv/_get_angles.py
+[7.946s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mycobot_interfaces/local/lib/python3.10/dist-packages/mycobot_interfaces/srv/_get_angles_s.c
+[7.954s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mycobot_interfaces/local/lib/python3.10/dist-packages/mycobot_interfaces/srv/_get_coords.py
+[7.954s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mycobot_interfaces/local/lib/python3.10/dist-packages/mycobot_interfaces/srv/_get_coords_s.c
+[7.954s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mycobot_interfaces/local/lib/python3.10/dist-packages/mycobot_interfaces/srv/_gripper_status.py
+[7.955s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mycobot_interfaces/local/lib/python3.10/dist-packages/mycobot_interfaces/srv/_gripper_status_s.c
+[7.964s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mycobot_interfaces/local/lib/python3.10/dist-packages/mycobot_interfaces/srv/_pump_status.py
+[7.978s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mycobot_interfaces/local/lib/python3.10/dist-packages/mycobot_interfaces/srv/_pump_status_s.c
+[7.980s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mycobot_interfaces/local/lib/python3.10/dist-packages/mycobot_interfaces/srv/_set_angles.py
+[7.987s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mycobot_interfaces/local/lib/python3.10/dist-packages/mycobot_interfaces/srv/_set_angles_s.c
+[7.989s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mycobot_interfaces/local/lib/python3.10/dist-packages/mycobot_interfaces/srv/_set_coords.py
+[7.995s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mycobot_interfaces/local/lib/python3.10/dist-packages/mycobot_interfaces/srv/_set_coords_s.c
+[8.013s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mycobot_interfaces/local/lib/python3.10/dist-packages/mycobot_interfaces/mycobot_interfaces_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so
+[8.013s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mycobot_interfaces/local/lib/python3.10/dist-packages/mycobot_interfaces/mycobot_interfaces_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so
+[8.013s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mycobot_interfaces/local/lib/python3.10/dist-packages/mycobot_interfaces/mycobot_interfaces_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so
+[8.013s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mycobot_interfaces/share/mycobot_interfaces/msg/MycobotAngles.idl
+[8.013s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mycobot_interfaces/share/mycobot_interfaces/msg/MycobotCoords.idl
+[8.015s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mycobot_interfaces/share/mycobot_interfaces/msg/MycobotSetAngles.idl
+[8.015s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mycobot_interfaces/share/mycobot_interfaces/msg/MycobotSetCoords.idl
+[8.034s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mycobot_interfaces/share/mycobot_interfaces/msg/MycobotGripperStatus.idl
+[8.039s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mycobot_interfaces/share/mycobot_interfaces/msg/MycobotPumpStatus.idl
+[8.049s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mycobot_interfaces/share/mycobot_interfaces/srv/GetAngles.idl
+[8.049s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mycobot_interfaces/share/mycobot_interfaces/srv/SetAngles.idl
+[8.050s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mycobot_interfaces/share/mycobot_interfaces/srv/GetCoords.idl
+[8.050s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mycobot_interfaces/share/mycobot_interfaces/srv/SetCoords.idl
+[8.050s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mycobot_interfaces/share/mycobot_interfaces/srv/GripperStatus.idl
+[8.052s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mycobot_interfaces/share/mycobot_interfaces/srv/PumpStatus.idl
+[8.052s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mycobot_interfaces/share/mycobot_interfaces/msg/MycobotAngles.msg
+[8.076s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mycobot_interfaces/share/mycobot_interfaces/msg/MycobotCoords.msg
+[8.076s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mycobot_interfaces/share/mycobot_interfaces/msg/MycobotSetAngles.msg
+[8.076s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mycobot_interfaces/share/mycobot_interfaces/msg/MycobotSetCoords.msg
+[8.077s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mycobot_interfaces/share/mycobot_interfaces/msg/MycobotGripperStatus.msg
+[8.077s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mycobot_interfaces/share/mycobot_interfaces/msg/MycobotPumpStatus.msg
+[8.078s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mycobot_interfaces/share/mycobot_interfaces/srv/GetAngles.srv
+[8.078s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mycobot_interfaces/share/mycobot_interfaces/srv/GetAngles_Request.msg
+[8.081s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mycobot_interfaces/share/mycobot_interfaces/srv/GetAngles_Response.msg
+[8.082s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mycobot_interfaces/share/mycobot_interfaces/srv/SetAngles.srv
+[8.116s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mycobot_interfaces/share/mycobot_interfaces/srv/SetAngles_Request.msg
+[8.117s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mycobot_interfaces/share/mycobot_interfaces/srv/SetAngles_Response.msg
+[8.117s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mycobot_interfaces/share/mycobot_interfaces/srv/GetCoords.srv
+[8.117s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mycobot_interfaces/share/mycobot_interfaces/srv/GetCoords_Request.msg
+[8.118s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mycobot_interfaces/share/mycobot_interfaces/srv/GetCoords_Response.msg
+[8.121s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mycobot_interfaces/share/mycobot_interfaces/srv/SetCoords.srv
+[8.122s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mycobot_interfaces/share/mycobot_interfaces/srv/SetCoords_Request.msg
+[8.130s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mycobot_interfaces/share/mycobot_interfaces/srv/SetCoords_Response.msg
+[8.131s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mycobot_interfaces/share/mycobot_interfaces/srv/GripperStatus.srv
+[8.158s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mycobot_interfaces/share/mycobot_interfaces/srv/GripperStatus_Request.msg
+[8.162s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mycobot_interfaces/share/mycobot_interfaces/srv/GripperStatus_Response.msg
+[8.163s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mycobot_interfaces/share/mycobot_interfaces/srv/PumpStatus.srv
+[8.165s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mycobot_interfaces/share/mycobot_interfaces/srv/PumpStatus_Request.msg
+[8.166s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mycobot_interfaces/share/mycobot_interfaces/srv/PumpStatus_Response.msg
+[8.169s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mycobot_interfaces/share/ament_index/resource_index/package_run_dependencies/mycobot_interfaces
+[8.171s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mycobot_interfaces/share/ament_index/resource_index/parent_prefix_path/mycobot_interfaces
+[8.174s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mycobot_interfaces/share/mycobot_interfaces/environment/ament_prefix_path.sh
+[8.179s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mycobot_interfaces/share/mycobot_interfaces/environment/ament_prefix_path.dsv
+[8.209s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mycobot_interfaces/share/mycobot_interfaces/environment/path.sh
+[8.211s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mycobot_interfaces/share/mycobot_interfaces/environment/path.dsv
+[8.216s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mycobot_interfaces/share/mycobot_interfaces/local_setup.bash
+[8.218s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mycobot_interfaces/share/mycobot_interfaces/local_setup.sh
+[8.220s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mycobot_interfaces/share/mycobot_interfaces/local_setup.zsh
+[8.229s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mycobot_interfaces/share/mycobot_interfaces/local_setup.dsv
+[8.229s] -- Symlinking: /home/lanea/ros2_ws/install/mycobot_interfaces/share/mycobot_interfaces/package.dsv
+[8.279s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mycobot_interfaces/share/ament_index/resource_index/packages/mycobot_interfaces
+[8.280s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mycobot_interfaces/share/mycobot_interfaces/cmake/rosidl_cmake-extras.cmake
+[8.281s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mycobot_interfaces/share/mycobot_interfaces/cmake/ament_cmake_export_dependencies-extras.cmake
+[8.289s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mycobot_interfaces/share/mycobot_interfaces/cmake/ament_cmake_export_include_directories-extras.cmake
+[8.290s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mycobot_interfaces/share/mycobot_interfaces/cmake/ament_cmake_export_libraries-extras.cmake
+[8.291s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mycobot_interfaces/share/mycobot_interfaces/cmake/ament_cmake_export_targets-extras.cmake
+[8.292s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mycobot_interfaces/share/mycobot_interfaces/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake
+[8.305s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mycobot_interfaces/share/mycobot_interfaces/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake
+[8.309s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mycobot_interfaces/share/mycobot_interfaces/cmake/mycobot_interfacesConfig.cmake
+[8.318s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mycobot_interfaces/share/mycobot_interfaces/cmake/mycobot_interfacesConfig-version.cmake
+[8.320s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mycobot_interfaces/share/mycobot_interfaces/package.xml
+[8.323s] -- Up-to-date: /home/lanea/ros2_ws/install/mycobot_interfaces/lib/libmycobot_interfaces__rosidl_generator_c.so
+[8.328s] -- Up-to-date: /home/lanea/ros2_ws/install/mycobot_interfaces/lib/libmycobot_interfaces__rosidl_typesupport_fastrtps_c.so
+[8.335s] -- Up-to-date: /home/lanea/ros2_ws/install/mycobot_interfaces/lib/libmycobot_interfaces__rosidl_typesupport_introspection_c.so
+[8.337s] -- Up-to-date: /home/lanea/ros2_ws/install/mycobot_interfaces/lib/libmycobot_interfaces__rosidl_typesupport_c.so
+[8.339s] -- Up-to-date: /home/lanea/ros2_ws/install/mycobot_interfaces/lib/libmycobot_interfaces__rosidl_typesupport_fastrtps_cpp.so
+[8.343s] -- Up-to-date: /home/lanea/ros2_ws/install/mycobot_interfaces/lib/libmycobot_interfaces__rosidl_typesupport_introspection_cpp.so
+[8.353s] -- Up-to-date: /home/lanea/ros2_ws/install/mycobot_interfaces/lib/libmycobot_interfaces__rosidl_typesupport_cpp.so
+[8.393s] Listing '/home/lanea/ros2_ws/install/mycobot_interfaces/local/lib/python3.10/dist-packages/mycobot_interfaces'...
+[8.394s] Compiling '/home/lanea/ros2_ws/install/mycobot_interfaces/local/lib/python3.10/dist-packages/mycobot_interfaces/__init__.py'...
+[8.395s] Listing '/home/lanea/ros2_ws/install/mycobot_interfaces/local/lib/python3.10/dist-packages/mycobot_interfaces/msg'...
+[8.396s] Listing '/home/lanea/ros2_ws/install/mycobot_interfaces/local/lib/python3.10/dist-packages/mycobot_interfaces/srv'...
+[8.399s] -- Up-to-date: /home/lanea/ros2_ws/install/mycobot_interfaces/lib/libmycobot_interfaces__rosidl_generator_py.so
+[8.402s] -- Up-to-date: /home/lanea/ros2_ws/install/mycobot_interfaces/share/mycobot_interfaces/cmake/export_mycobot_interfaces__rosidl_generator_cExport.cmake
+[8.414s] -- Up-to-date: /home/lanea/ros2_ws/install/mycobot_interfaces/share/mycobot_interfaces/cmake/export_mycobot_interfaces__rosidl_generator_cExport-noconfig.cmake
+[8.415s] -- Up-to-date: /home/lanea/ros2_ws/install/mycobot_interfaces/share/mycobot_interfaces/cmake/export_mycobot_interfaces__rosidl_typesupport_fastrtps_cExport.cmake
+[8.415s] -- Up-to-date: /home/lanea/ros2_ws/install/mycobot_interfaces/share/mycobot_interfaces/cmake/export_mycobot_interfaces__rosidl_typesupport_fastrtps_cExport-noconfig.cmake
+[8.416s] -- Up-to-date: /home/lanea/ros2_ws/install/mycobot_interfaces/share/mycobot_interfaces/cmake/mycobot_interfaces__rosidl_typesupport_introspection_cExport.cmake
+[8.416s] -- Up-to-date: /home/lanea/ros2_ws/install/mycobot_interfaces/share/mycobot_interfaces/cmake/mycobot_interfaces__rosidl_typesupport_introspection_cExport-noconfig.cmake
+[8.416s] -- Up-to-date: /home/lanea/ros2_ws/install/mycobot_interfaces/share/mycobot_interfaces/cmake/mycobot_interfaces__rosidl_typesupport_cExport.cmake
+[8.417s] -- Up-to-date: /home/lanea/ros2_ws/install/mycobot_interfaces/share/mycobot_interfaces/cmake/mycobot_interfaces__rosidl_typesupport_cExport-noconfig.cmake
+[8.419s] -- Up-to-date: /home/lanea/ros2_ws/install/mycobot_interfaces/share/mycobot_interfaces/cmake/export_mycobot_interfaces__rosidl_generator_cppExport.cmake
+[8.423s] -- Up-to-date: /home/lanea/ros2_ws/install/mycobot_interfaces/share/mycobot_interfaces/cmake/export_mycobot_interfaces__rosidl_typesupport_fastrtps_cppExport.cmake
+[8.425s] -- Up-to-date: /home/lanea/ros2_ws/install/mycobot_interfaces/share/mycobot_interfaces/cmake/export_mycobot_interfaces__rosidl_typesupport_fastrtps_cppExport-noconfig.cmake
+[8.432s] -- Up-to-date: /home/lanea/ros2_ws/install/mycobot_interfaces/share/mycobot_interfaces/cmake/mycobot_interfaces__rosidl_typesupport_introspection_cppExport.cmake
+[8.434s] -- Up-to-date: /home/lanea/ros2_ws/install/mycobot_interfaces/share/mycobot_interfaces/cmake/mycobot_interfaces__rosidl_typesupport_introspection_cppExport-noconfig.cmake
+[8.436s] -- Up-to-date: /home/lanea/ros2_ws/install/mycobot_interfaces/share/mycobot_interfaces/cmake/mycobot_interfaces__rosidl_typesupport_cppExport.cmake
+[8.439s] -- Up-to-date: /home/lanea/ros2_ws/install/mycobot_interfaces/share/mycobot_interfaces/cmake/mycobot_interfaces__rosidl_typesupport_cppExport-noconfig.cmake
+[8.441s] -- Up-to-date: /home/lanea/ros2_ws/install/mycobot_interfaces/share/mycobot_interfaces/cmake/export_mycobot_interfaces__rosidl_generator_pyExport.cmake
+[8.442s] -- Up-to-date: /home/lanea/ros2_ws/install/mycobot_interfaces/share/mycobot_interfaces/cmake/export_mycobot_interfaces__rosidl_generator_pyExport-noconfig.cmake
+[8.502s] Invoked command in '/home/lanea/ros2_ws/build/mycobot_interfaces' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/lanea/ros2_ws/build/mycobot_interfaces

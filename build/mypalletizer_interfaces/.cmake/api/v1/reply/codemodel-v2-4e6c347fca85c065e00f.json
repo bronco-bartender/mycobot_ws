@@ -1,0 +1,233 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"childIndexes" : 
+					[
+						1
+					],
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-.-ce0f53cc0dde8ebc9538.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.12"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10,
+						11,
+						12,
+						13,
+						14,
+						15,
+						16,
+						17
+					]
+				},
+				{
+					"build" : "mypalletizer_interfaces__py",
+					"jsonFile" : "directory-mypalletizer_interfaces__py-7e9ec6e5f8dc83a9c2f8.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.12"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 0,
+					"source" : "/home/lanea/ros2_ws/build/mypalletizer_interfaces/mypalletizer_interfaces__py",
+					"targetIndexes" : 
+					[
+						4
+					]
+				}
+			],
+			"name" : "",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0,
+						1
+					],
+					"name" : "mypalletizer_interfaces",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10,
+						11,
+						12,
+						13,
+						14,
+						15,
+						16,
+						17
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "ament_cmake_python_build_mypalletizer_interfaces_egg::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ament_cmake_python_build_mypalletizer_interfaces_egg-aaa6a3b8b0863436c584.json",
+					"name" : "ament_cmake_python_build_mypalletizer_interfaces_egg",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "ament_cmake_python_symlink_mypalletizer_interfaces::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ament_cmake_python_symlink_mypalletizer_interfaces-41c6077971db744b5c3f.json",
+					"name" : "ament_cmake_python_symlink_mypalletizer_interfaces",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "mypalletizer_interfaces::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-mypalletizer_interfaces-5665b0799aa6d9b0208a.json",
+					"name" : "mypalletizer_interfaces",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "mypalletizer_interfaces__cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-mypalletizer_interfaces__cpp-7a46f2c03fd8d6fcc939.json",
+					"name" : "mypalletizer_interfaces__cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 1,
+					"id" : "mypalletizer_interfaces__py::@d1dbd0380452c71f46ad",
+					"jsonFile" : "target-mypalletizer_interfaces__py-2ba566592b00cdad50db.json",
+					"name" : "mypalletizer_interfaces__py",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "mypalletizer_interfaces__rosidl_generator_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-mypalletizer_interfaces__rosidl_generator_c-936fd3b9a1d0568238cb.json",
+					"name" : "mypalletizer_interfaces__rosidl_generator_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "mypalletizer_interfaces__rosidl_generator_py::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-mypalletizer_interfaces__rosidl_generator_py-aa85fcee310b1a123c66.json",
+					"name" : "mypalletizer_interfaces__rosidl_generator_py",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "mypalletizer_interfaces__rosidl_typesupport_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-mypalletizer_interfaces__rosidl_typesupport_c-c133dabdf74d0075ceda.json",
+					"name" : "mypalletizer_interfaces__rosidl_typesupport_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "mypalletizer_interfaces__rosidl_typesupport_c__pyext::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-mypalletizer_interfaces__rosidl_typesupport_c__pyext-c5254ab1575b1b2fc78d.json",
+					"name" : "mypalletizer_interfaces__rosidl_typesupport_c__pyext",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "mypalletizer_interfaces__rosidl_typesupport_cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-mypalletizer_interfaces__rosidl_typesupport_cpp-dc3e8ffa7ca35cdb1b29.json",
+					"name" : "mypalletizer_interfaces__rosidl_typesupport_cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "mypalletizer_interfaces__rosidl_typesupport_fastrtps_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-mypalletizer_interfaces__rosidl_typesupport_fastrtps_c-c7429b04a7332427d6d6.json",
+					"name" : "mypalletizer_interfaces__rosidl_typesupport_fastrtps_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "mypalletizer_interfaces__rosidl_typesupport_fastrtps_c__pyext::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-mypalletizer_interfaces__rosidl_typesupport_fastrtps_c__pyext-f20a8bfc35442b9aa762.json",
+					"name" : "mypalletizer_interfaces__rosidl_typesupport_fastrtps_c__pyext",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "mypalletizer_interfaces__rosidl_typesupport_fastrtps_cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-mypalletizer_interfaces__rosidl_typesupport_fastrtps_cpp-02407ce1d10c648c15f7.json",
+					"name" : "mypalletizer_interfaces__rosidl_typesupport_fastrtps_cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "mypalletizer_interfaces__rosidl_typesupport_introspection_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-mypalletizer_interfaces__rosidl_typesupport_introspection_c-1110916d4a59156fcc0b.json",
+					"name" : "mypalletizer_interfaces__rosidl_typesupport_introspection_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "mypalletizer_interfaces__rosidl_typesupport_introspection_c__pyext::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-mypalletizer_interfaces__rosidl_typesupport_introspection_c__pyext-1262ca75508e6b704892.json",
+					"name" : "mypalletizer_interfaces__rosidl_typesupport_introspection_c__pyext",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "mypalletizer_interfaces__rosidl_typesupport_introspection_cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-mypalletizer_interfaces__rosidl_typesupport_introspection_cpp-78c348adbdb8a054f123.json",
+					"name" : "mypalletizer_interfaces__rosidl_typesupport_introspection_cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "mypalletizer_interfaces_uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-mypalletizer_interfaces_uninstall-2e3e80371189679a4d47.json",
+					"name" : "mypalletizer_interfaces_uninstall",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-uninstall-bb8f1c8c79bd8a3c110b.json",
+					"name" : "uninstall",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "/home/lanea/ros2_ws/build/mypalletizer_interfaces",
+		"source" : "/home/lanea/ros2_ws/src/mycobot_ros2/mypalletizer_260/mypalletizer_interfaces"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 3
+	}
+}

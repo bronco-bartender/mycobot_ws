@@ -1,0 +1,37 @@
+running develop
+running egg_info
+creating mycobot_280_rdkx5.egg-info
+writing mycobot_280_rdkx5.egg-info/PKG-INFO
+writing dependency_links to mycobot_280_rdkx5.egg-info/dependency_links.txt
+writing entry points to mycobot_280_rdkx5.egg-info/entry_points.txt
+writing requirements to mycobot_280_rdkx5.egg-info/requires.txt
+writing top-level names to mycobot_280_rdkx5.egg-info/top_level.txt
+writing manifest file 'mycobot_280_rdkx5.egg-info/SOURCES.txt'
+reading manifest file 'mycobot_280_rdkx5.egg-info/SOURCES.txt'
+writing manifest file 'mycobot_280_rdkx5.egg-info/SOURCES.txt'
+running build_ext
+Creating /home/lanea/ros2_ws/install/mycobot_280_rdkx5/lib/python3.10/site-packages/mycobot-280-rdkx5.egg-link (link to .)
+Installing follow_display script to /home/lanea/ros2_ws/install/mycobot_280_rdkx5/lib/mycobot_280_rdkx5
+Installing listen_real script to /home/lanea/ros2_ws/install/mycobot_280_rdkx5/lib/mycobot_280_rdkx5
+Installing simple_gui script to /home/lanea/ros2_ws/install/mycobot_280_rdkx5/lib/mycobot_280_rdkx5
+Installing slider_control script to /home/lanea/ros2_ws/install/mycobot_280_rdkx5/lib/mycobot_280_rdkx5
+Installing slider_control_adaptive_gripper script to /home/lanea/ros2_ws/install/mycobot_280_rdkx5/lib/mycobot_280_rdkx5
+Installing teleop_keyboard script to /home/lanea/ros2_ws/install/mycobot_280_rdkx5/lib/mycobot_280_rdkx5
+
+Installed /home/lanea/ros2_ws/build/mycobot_280_rdkx5
+running symlink_data
+creating /home/lanea/ros2_ws/install/mycobot_280_rdkx5/share/ament_index
+creating /home/lanea/ros2_ws/install/mycobot_280_rdkx5/share/ament_index/resource_index
+creating /home/lanea/ros2_ws/install/mycobot_280_rdkx5/share/ament_index/resource_index/packages
+symbolically linking /home/lanea/ros2_ws/build/mycobot_280_rdkx5/resource/mycobot_280_rdkx5 -> /home/lanea/ros2_ws/install/mycobot_280_rdkx5/share/ament_index/resource_index/packages
+symbolically linking /home/lanea/ros2_ws/build/mycobot_280_rdkx5/package.xml -> /home/lanea/ros2_ws/install/mycobot_280_rdkx5/share/mycobot_280_rdkx5
+creating /home/lanea/ros2_ws/install/mycobot_280_rdkx5/share/mycobot_280_rdkx5/launch
+symbolically linking /home/lanea/ros2_ws/build/mycobot_280_rdkx5/launch/test.launch.py -> /home/lanea/ros2_ws/install/mycobot_280_rdkx5/share/mycobot_280_rdkx5/launch
+symbolically linking /home/lanea/ros2_ws/build/mycobot_280_rdkx5/launch/simple_gui.launch.py -> /home/lanea/ros2_ws/install/mycobot_280_rdkx5/share/mycobot_280_rdkx5/launch
+symbolically linking /home/lanea/ros2_ws/build/mycobot_280_rdkx5/launch/slider_control.launch.py -> /home/lanea/ros2_ws/install/mycobot_280_rdkx5/share/mycobot_280_rdkx5/launch
+symbolically linking /home/lanea/ros2_ws/build/mycobot_280_rdkx5/launch/mycobot_follow.launch.py -> /home/lanea/ros2_ws/install/mycobot_280_rdkx5/share/mycobot_280_rdkx5/launch
+symbolically linking /home/lanea/ros2_ws/build/mycobot_280_rdkx5/launch/slider_control_adaptive_gripper.launch.py -> /home/lanea/ros2_ws/install/mycobot_280_rdkx5/share/mycobot_280_rdkx5/launch
+symbolically linking /home/lanea/ros2_ws/build/mycobot_280_rdkx5/launch/teleop_keyboard.launch.py -> /home/lanea/ros2_ws/install/mycobot_280_rdkx5/share/mycobot_280_rdkx5/launch
+symbolically linking /home/lanea/ros2_ws/build/mycobot_280_rdkx5/launch/test_adaptive_gripper.launch.py -> /home/lanea/ros2_ws/install/mycobot_280_rdkx5/share/mycobot_280_rdkx5/launch
+creating /home/lanea/ros2_ws/install/mycobot_280_rdkx5/share/mycobot_280_rdkx5/config
+symbolically linking /home/lanea/ros2_ws/build/mycobot_280_rdkx5/config/mycobot_280_rdkx5.rviz -> /home/lanea/ros2_ws/install/mycobot_280_rdkx5/share/mycobot_280_rdkx5/config

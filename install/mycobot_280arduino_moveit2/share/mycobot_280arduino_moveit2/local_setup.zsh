@@ -1,0 +1,1 @@
+/home/lanea/ros2_ws/build/mycobot_280arduino_moveit2/ament_cmake_environment_hooks/local_setup.zsh

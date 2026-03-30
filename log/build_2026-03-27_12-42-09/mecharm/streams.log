@@ -1,0 +1,74 @@
+[5.967s] Invoking command in '/home/lanea/ros2_ws/build/mecharm': AMENT_PREFIX_PATH=/home/lanea/ros2_ws/install/mycobot_description:${AMENT_PREFIX_PATH} PYTHONPATH=/home/lanea/ros2_ws/build/mecharm/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/lanea/ros2_ws/install/mecharm/lib/python3.10/site-packages:/home/lanea/ros2_ws/install/mycobot_description/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --uninstall --editable --build-directory /home/lanea/ros2_ws/build/mecharm/build
+[6.641s] running develop
+[7.049s] Removing /home/lanea/ros2_ws/install/mecharm/lib/python3.10/site-packages/mecharm.egg-link (link to .)
+[7.138s] Invoked command in '/home/lanea/ros2_ws/build/mecharm' returned '0': AMENT_PREFIX_PATH=/home/lanea/ros2_ws/install/mycobot_description:${AMENT_PREFIX_PATH} PYTHONPATH=/home/lanea/ros2_ws/build/mecharm/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/lanea/ros2_ws/install/mecharm/lib/python3.10/site-packages:/home/lanea/ros2_ws/install/mycobot_description/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --uninstall --editable --build-directory /home/lanea/ros2_ws/build/mecharm/build
+[7.142s] Invoking command in '/home/lanea/ros2_ws/src/mycobot_ros2/mecharm/mecharm': AMENT_PREFIX_PATH=/home/lanea/ros2_ws/install/mycobot_description:${AMENT_PREFIX_PATH} PYTHONPATH=/home/lanea/ros2_ws/build/mecharm/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/lanea/ros2_ws/install/mecharm/lib/python3.10/site-packages:/home/lanea/ros2_ws/install/mycobot_description/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../../../build/mecharm build --build-base /home/lanea/ros2_ws/build/mecharm/build install --record /home/lanea/ros2_ws/build/mecharm/install.log --single-version-externally-managed install_data --force
+[7.815s] running egg_info
+[7.820s] writing ../../../../build/mecharm/mecharm.egg-info/PKG-INFO
+[7.820s] writing dependency_links to ../../../../build/mecharm/mecharm.egg-info/dependency_links.txt
+[7.820s] writing entry points to ../../../../build/mecharm/mecharm.egg-info/entry_points.txt
+[7.823s] writing requirements to ../../../../build/mecharm/mecharm.egg-info/requires.txt
+[7.824s] writing top-level names to ../../../../build/mecharm/mecharm.egg-info/top_level.txt
+[7.826s] reading manifest file '../../../../build/mecharm/mecharm.egg-info/SOURCES.txt'
+[7.828s] adding license file 'LICENSE'
+[7.842s] writing manifest file '../../../../build/mecharm/mecharm.egg-info/SOURCES.txt'
+[7.844s] running build
+[7.845s] running build_py
+[7.856s] creating /home/lanea/ros2_ws/build/mecharm/build
+[7.857s] creating /home/lanea/ros2_ws/build/mecharm/build/lib
+[7.859s] creating /home/lanea/ros2_ws/build/mecharm/build/lib/mecharm
+[7.861s] copying mecharm/__init__.py -> /home/lanea/ros2_ws/build/mecharm/build/lib/mecharm
+[7.863s] copying mecharm/slider_control.py -> /home/lanea/ros2_ws/build/mecharm/build/lib/mecharm
+[7.868s] copying mecharm/simple_gui.py -> /home/lanea/ros2_ws/build/mecharm/build/lib/mecharm
+[7.874s] copying mecharm/teleop_keyboard.py -> /home/lanea/ros2_ws/build/mecharm/build/lib/mecharm
+[7.877s] copying mecharm/follow_display.py -> /home/lanea/ros2_ws/build/mecharm/build/lib/mecharm
+[7.879s] copying mecharm/listen_real_service.py -> /home/lanea/ros2_ws/build/mecharm/build/lib/mecharm
+[7.882s] copying mecharm/listen_real_of_topic.py -> /home/lanea/ros2_ws/build/mecharm/build/lib/mecharm
+[7.894s] copying mecharm/slider_control_adaptive_gripper.py -> /home/lanea/ros2_ws/build/mecharm/build/lib/mecharm
+[7.894s] copying mecharm/listen_real.py -> /home/lanea/ros2_ws/build/mecharm/build/lib/mecharm
+[7.894s] running install
+[7.894s] running install_lib
+[7.898s] creating /home/lanea/ros2_ws/install/mecharm/lib/python3.10/site-packages/mecharm
+[7.901s] copying /home/lanea/ros2_ws/build/mecharm/build/lib/mecharm/__init__.py -> /home/lanea/ros2_ws/install/mecharm/lib/python3.10/site-packages/mecharm
+[7.905s] copying /home/lanea/ros2_ws/build/mecharm/build/lib/mecharm/slider_control.py -> /home/lanea/ros2_ws/install/mecharm/lib/python3.10/site-packages/mecharm
+[7.905s] copying /home/lanea/ros2_ws/build/mecharm/build/lib/mecharm/simple_gui.py -> /home/lanea/ros2_ws/install/mecharm/lib/python3.10/site-packages/mecharm
+[7.905s] copying /home/lanea/ros2_ws/build/mecharm/build/lib/mecharm/teleop_keyboard.py -> /home/lanea/ros2_ws/install/mecharm/lib/python3.10/site-packages/mecharm
+[7.912s] copying /home/lanea/ros2_ws/build/mecharm/build/lib/mecharm/follow_display.py -> /home/lanea/ros2_ws/install/mecharm/lib/python3.10/site-packages/mecharm
+[7.912s] copying /home/lanea/ros2_ws/build/mecharm/build/lib/mecharm/listen_real_service.py -> /home/lanea/ros2_ws/install/mecharm/lib/python3.10/site-packages/mecharm
+[7.912s] copying /home/lanea/ros2_ws/build/mecharm/build/lib/mecharm/listen_real_of_topic.py -> /home/lanea/ros2_ws/install/mecharm/lib/python3.10/site-packages/mecharm
+[7.914s] copying /home/lanea/ros2_ws/build/mecharm/build/lib/mecharm/slider_control_adaptive_gripper.py -> /home/lanea/ros2_ws/install/mecharm/lib/python3.10/site-packages/mecharm
+[7.914s] copying /home/lanea/ros2_ws/build/mecharm/build/lib/mecharm/listen_real.py -> /home/lanea/ros2_ws/install/mecharm/lib/python3.10/site-packages/mecharm
+[7.914s] byte-compiling /home/lanea/ros2_ws/install/mecharm/lib/python3.10/site-packages/mecharm/__init__.py to __init__.cpython-310.pyc
+[7.914s] byte-compiling /home/lanea/ros2_ws/install/mecharm/lib/python3.10/site-packages/mecharm/slider_control.py to slider_control.cpython-310.pyc
+[7.916s] byte-compiling /home/lanea/ros2_ws/install/mecharm/lib/python3.10/site-packages/mecharm/simple_gui.py to simple_gui.cpython-310.pyc
+[7.934s] byte-compiling /home/lanea/ros2_ws/install/mecharm/lib/python3.10/site-packages/mecharm/teleop_keyboard.py to teleop_keyboard.cpython-310.pyc
+[7.936s] byte-compiling /home/lanea/ros2_ws/install/mecharm/lib/python3.10/site-packages/mecharm/follow_display.py to follow_display.cpython-310.pyc
+[7.940s] byte-compiling /home/lanea/ros2_ws/install/mecharm/lib/python3.10/site-packages/mecharm/listen_real_service.py to listen_real_service.cpython-310.pyc
+[7.945s] byte-compiling /home/lanea/ros2_ws/install/mecharm/lib/python3.10/site-packages/mecharm/listen_real_of_topic.py to listen_real_of_topic.cpython-310.pyc
+[7.950s] byte-compiling /home/lanea/ros2_ws/install/mecharm/lib/python3.10/site-packages/mecharm/slider_control_adaptive_gripper.py to slider_control_adaptive_gripper.cpython-310.pyc
+[7.951s] byte-compiling /home/lanea/ros2_ws/install/mecharm/lib/python3.10/site-packages/mecharm/listen_real.py to listen_real.cpython-310.pyc
+[7.956s] running install_data
+[7.956s] copying resource/mecharm -> /home/lanea/ros2_ws/install/mecharm/share/ament_index/resource_index/packages
+[7.957s] copying package.xml -> /home/lanea/ros2_ws/install/mecharm/share/mecharm
+[7.957s] copying launch/test.launch.py -> /home/lanea/ros2_ws/install/mecharm/share/mecharm/launch
+[7.959s] copying launch/simple_gui.launch.py -> /home/lanea/ros2_ws/install/mecharm/share/mecharm/launch
+[7.968s] copying launch/slider_control.launch.py -> /home/lanea/ros2_ws/install/mecharm/share/mecharm/launch
+[7.968s] copying launch/slider_control_adaptive_gripper.launch.py -> /home/lanea/ros2_ws/install/mecharm/share/mecharm/launch
+[7.969s] copying launch/follow.launch.py -> /home/lanea/ros2_ws/install/mecharm/share/mecharm/launch
+[7.969s] copying launch/teleop_keyboard.launch.py -> /home/lanea/ros2_ws/install/mecharm/share/mecharm/launch
+[7.971s] copying launch/test_adaptive_gripper.launch.py -> /home/lanea/ros2_ws/install/mecharm/share/mecharm/launch
+[7.974s] copying config/mycobot_with_marker.rviz -> /home/lanea/ros2_ws/install/mecharm/share/mecharm/config
+[7.980s] copying config/mecharm.rviz -> /home/lanea/ros2_ws/install/mecharm/share/mecharm/config
+[7.981s] running install_egg_info
+[7.994s] Copying ../../../../build/mecharm/mecharm.egg-info to /home/lanea/ros2_ws/install/mecharm/lib/python3.10/site-packages/mecharm-0.0.0-py3.10.egg-info
+[8.000s] running install_scripts
+[8.078s] Installing follow_display script to /home/lanea/ros2_ws/install/mecharm/lib/mecharm
+[8.090s] Installing listen_real script to /home/lanea/ros2_ws/install/mecharm/lib/mecharm
+[8.091s] Installing listen_real_of_topic script to /home/lanea/ros2_ws/install/mecharm/lib/mecharm
+[8.091s] Installing listen_real_service script to /home/lanea/ros2_ws/install/mecharm/lib/mecharm
+[8.091s] Installing simple_gui script to /home/lanea/ros2_ws/install/mecharm/lib/mecharm
+[8.091s] Installing slider_control script to /home/lanea/ros2_ws/install/mecharm/lib/mecharm
+[8.091s] Installing slider_control_adaptive_gripper script to /home/lanea/ros2_ws/install/mecharm/lib/mecharm
+[8.091s] Installing teleop_keyboard script to /home/lanea/ros2_ws/install/mecharm/lib/mecharm
+[8.119s] writing list of installed files to '/home/lanea/ros2_ws/build/mecharm/install.log'
+[9.010s] Invoked command in '/home/lanea/ros2_ws/src/mycobot_ros2/mecharm/mecharm' returned '0': AMENT_PREFIX_PATH=/home/lanea/ros2_ws/install/mycobot_description:${AMENT_PREFIX_PATH} PYTHONPATH=/home/lanea/ros2_ws/build/mecharm/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/lanea/ros2_ws/install/mecharm/lib/python3.10/site-packages:/home/lanea/ros2_ws/install/mycobot_description/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../../../build/mecharm build --build-base /home/lanea/ros2_ws/build/mecharm/build install --record /home/lanea/ros2_ws/build/mecharm/install.log --single-version-externally-managed install_data --force

@@ -1,0 +1,1 @@
+/home/lanea/ros2_ws/build/mycobot_320/launch/slider_control_force_gripper.launch.py

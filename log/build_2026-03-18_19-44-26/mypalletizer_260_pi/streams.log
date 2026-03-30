@@ -1,0 +1,44 @@
+[7.913s] Invoking command in '/home/lanea/ros2_ws/build/mypalletizer_260_pi': AMENT_PREFIX_PATH=/home/lanea/ros2_ws/install/mycobot_description:${AMENT_PREFIX_PATH} PYTHONPATH=/home/lanea/ros2_ws/build/mypalletizer_260_pi/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/lanea/ros2_ws/install/mypalletizer_260_pi/lib/python3.10/site-packages:/home/lanea/ros2_ws/build/mycobot_description:/home/lanea/ros2_ws/install/mycobot_description/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/lanea/ros2_ws/build/mypalletizer_260_pi/build --no-deps symlink_data
+[9.901s] running develop
+[10.920s] running egg_info
+[10.921s] creating mypalletizer_260_pi.egg-info
+[10.926s] writing mypalletizer_260_pi.egg-info/PKG-INFO
+[10.928s] writing dependency_links to mypalletizer_260_pi.egg-info/dependency_links.txt
+[10.930s] writing entry points to mypalletizer_260_pi.egg-info/entry_points.txt
+[10.931s] writing requirements to mypalletizer_260_pi.egg-info/requires.txt
+[10.934s] writing top-level names to mypalletizer_260_pi.egg-info/top_level.txt
+[10.937s] writing manifest file 'mypalletizer_260_pi.egg-info/SOURCES.txt'
+[10.967s] reading manifest file 'mypalletizer_260_pi.egg-info/SOURCES.txt'
+[10.977s] writing manifest file 'mypalletizer_260_pi.egg-info/SOURCES.txt'
+[10.985s] running build_ext
+[10.987s] Creating /home/lanea/ros2_ws/install/mypalletizer_260_pi/lib/python3.10/site-packages/mypalletizer-260-pi.egg-link (link to .)
+[10.992s] Installing detect_marker script to /home/lanea/ros2_ws/install/mypalletizer_260_pi/lib/mypalletizer_260_pi
+[10.994s] Installing follow_display script to /home/lanea/ros2_ws/install/mypalletizer_260_pi/lib/mypalletizer_260_pi
+[10.995s] Installing following_marker script to /home/lanea/ros2_ws/install/mypalletizer_260_pi/lib/mypalletizer_260_pi
+[11.001s] Installing listen_real script to /home/lanea/ros2_ws/install/mypalletizer_260_pi/lib/mypalletizer_260_pi
+[11.001s] Installing listen_real_of_topic script to /home/lanea/ros2_ws/install/mypalletizer_260_pi/lib/mypalletizer_260_pi
+[11.002s] Installing listen_real_service script to /home/lanea/ros2_ws/install/mypalletizer_260_pi/lib/mypalletizer_260_pi
+[11.002s] Installing simple_gui script to /home/lanea/ros2_ws/install/mypalletizer_260_pi/lib/mypalletizer_260_pi
+[11.002s] Installing slider_control script to /home/lanea/ros2_ws/install/mypalletizer_260_pi/lib/mypalletizer_260_pi
+[11.003s] Installing slider_control_adaptive_gripper script to /home/lanea/ros2_ws/install/mypalletizer_260_pi/lib/mypalletizer_260_pi
+[11.003s] Installing teleop_keyboard script to /home/lanea/ros2_ws/install/mypalletizer_260_pi/lib/mypalletizer_260_pi
+[11.003s] 
+[11.003s] Installed /home/lanea/ros2_ws/build/mypalletizer_260_pi
+[11.003s] running symlink_data
+[11.006s] creating /home/lanea/ros2_ws/install/mypalletizer_260_pi/share/ament_index
+[11.008s] creating /home/lanea/ros2_ws/install/mypalletizer_260_pi/share/ament_index/resource_index
+[11.010s] creating /home/lanea/ros2_ws/install/mypalletizer_260_pi/share/ament_index/resource_index/packages
+[11.017s] symbolically linking /home/lanea/ros2_ws/build/mypalletizer_260_pi/resource/mypalletizer_260_pi -> /home/lanea/ros2_ws/install/mypalletizer_260_pi/share/ament_index/resource_index/packages
+[11.017s] symbolically linking /home/lanea/ros2_ws/build/mypalletizer_260_pi/package.xml -> /home/lanea/ros2_ws/install/mypalletizer_260_pi/share/mypalletizer_260_pi
+[11.018s] creating /home/lanea/ros2_ws/install/mypalletizer_260_pi/share/mypalletizer_260_pi/launch
+[11.018s] symbolically linking /home/lanea/ros2_ws/build/mypalletizer_260_pi/launch/test.launch.py -> /home/lanea/ros2_ws/install/mypalletizer_260_pi/share/mypalletizer_260_pi/launch
+[11.018s] symbolically linking /home/lanea/ros2_ws/build/mypalletizer_260_pi/launch/simple_gui.launch.py -> /home/lanea/ros2_ws/install/mypalletizer_260_pi/share/mypalletizer_260_pi/launch
+[11.019s] symbolically linking /home/lanea/ros2_ws/build/mypalletizer_260_pi/launch/slider_control.launch.py -> /home/lanea/ros2_ws/install/mypalletizer_260_pi/share/mypalletizer_260_pi/launch
+[11.022s] symbolically linking /home/lanea/ros2_ws/build/mypalletizer_260_pi/launch/test_gripper.launch.py -> /home/lanea/ros2_ws/install/mypalletizer_260_pi/share/mypalletizer_260_pi/launch
+[11.025s] symbolically linking /home/lanea/ros2_ws/build/mypalletizer_260_pi/launch/slider_control_adaptive_gripper.launch.py -> /home/lanea/ros2_ws/install/mypalletizer_260_pi/share/mypalletizer_260_pi/launch
+[11.027s] symbolically linking /home/lanea/ros2_ws/build/mypalletizer_260_pi/launch/follow.launch.py -> /home/lanea/ros2_ws/install/mypalletizer_260_pi/share/mypalletizer_260_pi/launch
+[11.030s] symbolically linking /home/lanea/ros2_ws/build/mypalletizer_260_pi/launch/teleop_keyboard.launch.py -> /home/lanea/ros2_ws/install/mypalletizer_260_pi/share/mypalletizer_260_pi/launch
+[11.032s] creating /home/lanea/ros2_ws/install/mypalletizer_260_pi/share/mypalletizer_260_pi/config
+[11.033s] symbolically linking /home/lanea/ros2_ws/build/mypalletizer_260_pi/config/mycobot_with_marker.rviz -> /home/lanea/ros2_ws/install/mypalletizer_260_pi/share/mypalletizer_260_pi/config
+[11.035s] symbolically linking /home/lanea/ros2_ws/build/mypalletizer_260_pi/config/mypalletizer_pi.rviz -> /home/lanea/ros2_ws/install/mypalletizer_260_pi/share/mypalletizer_260_pi/config
+[11.170s] Invoked command in '/home/lanea/ros2_ws/build/mypalletizer_260_pi' returned '0': AMENT_PREFIX_PATH=/home/lanea/ros2_ws/install/mycobot_description:${AMENT_PREFIX_PATH} PYTHONPATH=/home/lanea/ros2_ws/build/mypalletizer_260_pi/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/lanea/ros2_ws/install/mypalletizer_260_pi/lib/python3.10/site-packages:/home/lanea/ros2_ws/build/mycobot_description:/home/lanea/ros2_ws/install/mycobot_description/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/lanea/ros2_ws/build/mypalletizer_260_pi/build --no-deps symlink_data

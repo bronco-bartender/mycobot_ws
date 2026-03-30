@@ -1,0 +1,373 @@
+[1.412s] Invoking command in '/home/lanea/ros2_ws/build/mycobot_description': PYTHONPATH=/home/lanea/ros2_ws/build/mycobot_description/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/lanea/ros2_ws/install/mycobot_description/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/lanea/ros2_ws/build/mycobot_description/build --no-deps symlink_data
+[1.792s] running develop
+[2.011s] running egg_info
+[2.011s] creating mycobot_description.egg-info
+[2.014s] writing mycobot_description.egg-info/PKG-INFO
+[2.015s] writing dependency_links to mycobot_description.egg-info/dependency_links.txt
+[2.016s] writing entry points to mycobot_description.egg-info/entry_points.txt
+[2.017s] writing requirements to mycobot_description.egg-info/requires.txt
+[2.017s] writing top-level names to mycobot_description.egg-info/top_level.txt
+[2.018s] writing manifest file 'mycobot_description.egg-info/SOURCES.txt'
+[2.033s] reading manifest file 'mycobot_description.egg-info/SOURCES.txt'
+[2.038s] writing manifest file 'mycobot_description.egg-info/SOURCES.txt'
+[2.039s] running build_ext
+[2.040s] Creating /home/lanea/ros2_ws/install/mycobot_description/lib/python3.10/site-packages/mycobot-description.egg-link (link to .)
+[2.041s] 
+[2.043s] Installed /home/lanea/ros2_ws/build/mycobot_description
+[2.043s] running symlink_data
+[2.044s] creating /home/lanea/ros2_ws/install/mycobot_description/share/ament_index
+[2.045s] creating /home/lanea/ros2_ws/install/mycobot_description/share/ament_index/resource_index
+[2.046s] creating /home/lanea/ros2_ws/install/mycobot_description/share/ament_index/resource_index/packages
+[2.046s] symbolically linking /home/lanea/ros2_ws/build/mycobot_description/resource/mycobot_description -> /home/lanea/ros2_ws/install/mycobot_description/share/ament_index/resource_index/packages
+[2.047s] symbolically linking /home/lanea/ros2_ws/build/mycobot_description/package.xml -> /home/lanea/ros2_ws/install/mycobot_description/share/mycobot_description
+[2.047s] creating /home/lanea/ros2_ws/install/mycobot_description/share/mycobot_description/urdf
+[2.048s] creating /home/lanea/ros2_ws/install/mycobot_description/share/mycobot_description/urdf/mypalletizer_260_pi
+[2.049s] symbolically linking /home/lanea/ros2_ws/build/mycobot_description/urdf/mypalletizer_260_pi/link4.dae -> /home/lanea/ros2_ws/install/mycobot_description/share/mycobot_description/urdf/mypalletizer_260_pi
+[2.050s] symbolically linking /home/lanea/ros2_ws/build/mycobot_description/urdf/mypalletizer_260_pi/mypalletizer_260_pi.urdf -> /home/lanea/ros2_ws/install/mycobot_description/share/mycobot_description/urdf/mypalletizer_260_pi
+[2.050s] symbolically linking /home/lanea/ros2_ws/build/mycobot_description/urdf/mypalletizer_260_pi/link3.dae -> /home/lanea/ros2_ws/install/mycobot_description/share/mycobot_description/urdf/mypalletizer_260_pi
+[2.051s] symbolically linking /home/lanea/ros2_ws/build/mycobot_description/urdf/mypalletizer_260_pi/link1.dae -> /home/lanea/ros2_ws/install/mycobot_description/share/mycobot_description/urdf/mypalletizer_260_pi
+[2.051s] symbolically linking /home/lanea/ros2_ws/build/mycobot_description/urdf/mypalletizer_260_pi/mypalletizer_260_pi_aikit.urdf -> /home/lanea/ros2_ws/install/mycobot_description/share/mycobot_description/urdf/mypalletizer_260_pi
+[2.051s] symbolically linking /home/lanea/ros2_ws/build/mycobot_description/urdf/mypalletizer_260_pi/suit_env.dae -> /home/lanea/ros2_ws/install/mycobot_description/share/mycobot_description/urdf/mypalletizer_260_pi
+[2.052s] symbolically linking /home/lanea/ros2_ws/build/mycobot_description/urdf/mypalletizer_260_pi/link2.dae -> /home/lanea/ros2_ws/install/mycobot_description/share/mycobot_description/urdf/mypalletizer_260_pi
+[2.053s] symbolically linking /home/lanea/ros2_ws/build/mycobot_description/urdf/mypalletizer_260_pi/link5.dae -> /home/lanea/ros2_ws/install/mycobot_description/share/mycobot_description/urdf/mypalletizer_260_pi
+[2.056s] symbolically linking /home/lanea/ros2_ws/build/mycobot_description/urdf/mypalletizer_260_pi/mypalletizer_260_pi_adaptive_gripper.urdf -> /home/lanea/ros2_ws/install/mycobot_description/share/mycobot_description/urdf/mypalletizer_260_pi
+[2.056s] symbolically linking /home/lanea/ros2_ws/build/mycobot_description/urdf/mypalletizer_260_pi/base.dae -> /home/lanea/ros2_ws/install/mycobot_description/share/mycobot_description/urdf/mypalletizer_260_pi
+[2.057s] creating /home/lanea/ros2_ws/install/mycobot_description/share/mycobot_description/urdf/mypalletizer_260_m5
+[2.057s] symbolically linking /home/lanea/ros2_ws/build/mycobot_description/urdf/mypalletizer_260_m5/link4.dae -> /home/lanea/ros2_ws/install/mycobot_description/share/mycobot_description/urdf/mypalletizer_260_m5
+[2.058s] symbolically linking /home/lanea/ros2_ws/build/mycobot_description/urdf/mypalletizer_260_m5/mypalletizer_260_m5_adaptive_gripper.urdf -> /home/lanea/ros2_ws/install/mycobot_description/share/mycobot_description/urdf/mypalletizer_260_m5
+[2.059s] symbolically linking /home/lanea/ros2_ws/build/mycobot_description/urdf/mypalletizer_260_m5/link3.dae -> /home/lanea/ros2_ws/install/mycobot_description/share/mycobot_description/urdf/mypalletizer_260_m5
+[2.060s] symbolically linking /home/lanea/ros2_ws/build/mycobot_description/urdf/mypalletizer_260_m5/link1.dae -> /home/lanea/ros2_ws/install/mycobot_description/share/mycobot_description/urdf/mypalletizer_260_m5
+[2.061s] symbolically linking /home/lanea/ros2_ws/build/mycobot_description/urdf/mypalletizer_260_m5/link2.dae -> /home/lanea/ros2_ws/install/mycobot_description/share/mycobot_description/urdf/mypalletizer_260_m5
+[2.061s] symbolically linking /home/lanea/ros2_ws/build/mycobot_description/urdf/mypalletizer_260_m5/link5.dae -> /home/lanea/ros2_ws/install/mycobot_description/share/mycobot_description/urdf/mypalletizer_260_m5
+[2.062s] symbolically linking /home/lanea/ros2_ws/build/mycobot_description/urdf/mypalletizer_260_m5/mypalletizer_260_m5.urdf -> /home/lanea/ros2_ws/install/mycobot_description/share/mycobot_description/urdf/mypalletizer_260_m5
+[2.062s] symbolically linking /home/lanea/ros2_ws/build/mycobot_description/urdf/mypalletizer_260_m5/base.dae -> /home/lanea/ros2_ws/install/mycobot_description/share/mycobot_description/urdf/mypalletizer_260_m5
+[2.063s] creating /home/lanea/ros2_ws/install/mycobot_description/share/mycobot_description/urdf/mycobot_280_jn
+[2.063s] symbolically linking /home/lanea/ros2_ws/build/mycobot_description/urdf/mycobot_280_jn/joint5.dae -> /home/lanea/ros2_ws/install/mycobot_description/share/mycobot_description/urdf/mycobot_280_jn
+[2.063s] symbolically linking /home/lanea/ros2_ws/build/mycobot_description/urdf/mycobot_280_jn/joint6.dae -> /home/lanea/ros2_ws/install/mycobot_description/share/mycobot_description/urdf/mycobot_280_jn
+[2.063s] symbolically linking /home/lanea/ros2_ws/build/mycobot_description/urdf/mycobot_280_jn/joint7.dae -> /home/lanea/ros2_ws/install/mycobot_description/share/mycobot_description/urdf/mycobot_280_jn
+[2.063s] symbolically linking /home/lanea/ros2_ws/build/mycobot_description/urdf/mycobot_280_jn/mycobot_280_jn.urdf -> /home/lanea/ros2_ws/install/mycobot_description/share/mycobot_description/urdf/mycobot_280_jn
+[2.063s] symbolically linking /home/lanea/ros2_ws/build/mycobot_description/urdf/mycobot_280_jn/mycobot_280_jn_adaptive_gripper.urdf -> /home/lanea/ros2_ws/install/mycobot_description/share/mycobot_description/urdf/mycobot_280_jn
+[2.063s] symbolically linking /home/lanea/ros2_ws/build/mycobot_description/urdf/mycobot_280_jn/joint7.png -> /home/lanea/ros2_ws/install/mycobot_description/share/mycobot_description/urdf/mycobot_280_jn
+[2.064s] symbolically linking /home/lanea/ros2_ws/build/mycobot_description/urdf/mycobot_280_jn/joint6.png -> /home/lanea/ros2_ws/install/mycobot_description/share/mycobot_description/urdf/mycobot_280_jn
+[2.064s] symbolically linking /home/lanea/ros2_ws/build/mycobot_description/urdf/mycobot_280_jn/joint3.dae -> /home/lanea/ros2_ws/install/mycobot_description/share/mycobot_description/urdf/mycobot_280_jn
+[2.064s] symbolically linking /home/lanea/ros2_ws/build/mycobot_description/urdf/mycobot_280_jn/joint4.png -> /home/lanea/ros2_ws/install/mycobot_description/share/mycobot_description/urdf/mycobot_280_jn
+[2.064s] symbolically linking /home/lanea/ros2_ws/build/mycobot_description/urdf/mycobot_280_jn/joint3.png -> /home/lanea/ros2_ws/install/mycobot_description/share/mycobot_description/urdf/mycobot_280_jn
+[2.064s] symbolically linking /home/lanea/ros2_ws/build/mycobot_description/urdf/mycobot_280_jn/joint2.png -> /home/lanea/ros2_ws/install/mycobot_description/share/mycobot_description/urdf/mycobot_280_jn
+[2.066s] symbolically linking /home/lanea/ros2_ws/build/mycobot_description/urdf/mycobot_280_jn/joint5.png -> /home/lanea/ros2_ws/install/mycobot_description/share/mycobot_description/urdf/mycobot_280_jn
+[2.067s] symbolically linking /home/lanea/ros2_ws/build/mycobot_description/urdf/mycobot_280_jn/joint2.dae -> /home/lanea/ros2_ws/install/mycobot_description/share/mycobot_description/urdf/mycobot_280_jn
+[2.067s] symbolically linking /home/lanea/ros2_ws/build/mycobot_description/urdf/mycobot_280_jn/joint4.dae -> /home/lanea/ros2_ws/install/mycobot_description/share/mycobot_description/urdf/mycobot_280_jn
+[2.067s] symbolically linking /home/lanea/ros2_ws/build/mycobot_description/urdf/mycobot_280_jn/joint1_jet.dae -> /home/lanea/ros2_ws/install/mycobot_description/share/mycobot_description/urdf/mycobot_280_jn
+[2.068s] creating /home/lanea/ros2_ws/install/mycobot_description/share/mycobot_description/urdf/mycobot_320_m5_2022
+[2.069s] symbolically linking /home/lanea/ros2_ws/build/mycobot_description/urdf/mycobot_320_m5_2022/link4.dae -> /home/lanea/ros2_ws/install/mycobot_description/share/mycobot_description/urdf/mycobot_320_m5_2022
+[2.070s] symbolically linking /home/lanea/ros2_ws/build/mycobot_description/urdf/mycobot_320_m5_2022/link6.dae -> /home/lanea/ros2_ws/install/mycobot_description/share/mycobot_description/urdf/mycobot_320_m5_2022
+[2.070s] symbolically linking /home/lanea/ros2_ws/build/mycobot_description/urdf/mycobot_320_m5_2022/link3.dae -> /home/lanea/ros2_ws/install/mycobot_description/share/mycobot_description/urdf/mycobot_320_m5_2022
+[2.071s] symbolically linking /home/lanea/ros2_ws/build/mycobot_description/urdf/mycobot_320_m5_2022/link1.dae -> /home/lanea/ros2_ws/install/mycobot_description/share/mycobot_description/urdf/mycobot_320_m5_2022
+[2.071s] symbolically linking /home/lanea/ros2_ws/build/mycobot_description/urdf/mycobot_320_m5_2022/mycobot_320_m5_2022_force_gripper.urdf -> /home/lanea/ros2_ws/install/mycobot_description/share/mycobot_description/urdf/mycobot_320_m5_2022
+[2.072s] symbolically linking /home/lanea/ros2_ws/build/mycobot_description/urdf/mycobot_320_m5_2022/mycobot_320_m5_2022.urdf -> /home/lanea/ros2_ws/install/mycobot_description/share/mycobot_description/urdf/mycobot_320_m5_2022
+[2.072s] symbolically linking /home/lanea/ros2_ws/build/mycobot_description/urdf/mycobot_320_m5_2022/link2.dae -> /home/lanea/ros2_ws/install/mycobot_description/share/mycobot_description/urdf/mycobot_320_m5_2022
+[2.072s] symbolically linking /home/lanea/ros2_ws/build/mycobot_description/urdf/mycobot_320_m5_2022/mycobot_320_m5_2022_adaptive_gripper.urdf -> /home/lanea/ros2_ws/install/mycobot_description/share/mycobot_description/urdf/mycobot_320_m5_2022
+[2.072s] symbolically linking /home/lanea/ros2_ws/build/mycobot_description/urdf/mycobot_320_m5_2022/link5.dae -> /home/lanea/ros2_ws/install/mycobot_description/share/mycobot_description/urdf/mycobot_320_m5_2022
+[2.073s] symbolically linking /home/lanea/ros2_ws/build/mycobot_description/urdf/mycobot_320_m5_2022/base.dae -> /home/lanea/ros2_ws/install/mycobot_description/share/mycobot_description/urdf/mycobot_320_m5_2022
+[2.074s] creating /home/lanea/ros2_ws/install/mycobot_description/share/mycobot_description/urdf/mycobot_pro_600
+[2.074s] symbolically linking /home/lanea/ros2_ws/build/mycobot_description/urdf/mycobot_pro_600/link4.dae -> /home/lanea/ros2_ws/install/mycobot_description/share/mycobot_description/urdf/mycobot_pro_600
+[2.074s] symbolically linking /home/lanea/ros2_ws/build/mycobot_description/urdf/mycobot_pro_600/link6.dae -> /home/lanea/ros2_ws/install/mycobot_description/share/mycobot_description/urdf/mycobot_pro_600
+[2.074s] symbolically linking /home/lanea/ros2_ws/build/mycobot_description/urdf/mycobot_pro_600/link3.dae -> /home/lanea/ros2_ws/install/mycobot_description/share/mycobot_description/urdf/mycobot_pro_600
+[2.075s] symbolically linking /home/lanea/ros2_ws/build/mycobot_description/urdf/mycobot_pro_600/link1.dae -> /home/lanea/ros2_ws/install/mycobot_description/share/mycobot_description/urdf/mycobot_pro_600
+[2.076s] symbolically linking /home/lanea/ros2_ws/build/mycobot_description/urdf/mycobot_pro_600/mycobot_pro_600.urdf -> /home/lanea/ros2_ws/install/mycobot_description/share/mycobot_description/urdf/mycobot_pro_600
+[2.076s] symbolically linking /home/lanea/ros2_ws/build/mycobot_description/urdf/mycobot_pro_600/link2.dae -> /home/lanea/ros2_ws/install/mycobot_description/share/mycobot_description/urdf/mycobot_pro_600
+[2.077s] symbolically linking /home/lanea/ros2_ws/build/mycobot_description/urdf/mycobot_pro_600/link5.dae -> /home/lanea/ros2_ws/install/mycobot_description/share/mycobot_description/urdf/mycobot_pro_600
+[2.078s] symbolically linking /home/lanea/ros2_ws/build/mycobot_description/urdf/mycobot_pro_600/base.dae -> /home/lanea/ros2_ws/install/mycobot_description/share/mycobot_description/urdf/mycobot_pro_600
+[2.078s] creating /home/lanea/ros2_ws/install/mycobot_description/share/mycobot_description/urdf/mycobot_280_m5
+[2.078s] symbolically linking /home/lanea/ros2_ws/build/mycobot_description/urdf/mycobot_280_m5/joint5.dae -> /home/lanea/ros2_ws/install/mycobot_description/share/mycobot_description/urdf/mycobot_280_m5
+[2.078s] symbolically linking /home/lanea/ros2_ws/build/mycobot_description/urdf/mycobot_280_m5/joint1.dae -> /home/lanea/ros2_ws/install/mycobot_description/share/mycobot_description/urdf/mycobot_280_m5
+[2.078s] symbolically linking /home/lanea/ros2_ws/build/mycobot_description/urdf/mycobot_280_m5/mycobot_280_m5_adaptive_gripper.urdf -> /home/lanea/ros2_ws/install/mycobot_description/share/mycobot_description/urdf/mycobot_280_m5
+[2.079s] symbolically linking /home/lanea/ros2_ws/build/mycobot_description/urdf/mycobot_280_m5/joint6.dae -> /home/lanea/ros2_ws/install/mycobot_description/share/mycobot_description/urdf/mycobot_280_m5
+[2.079s] symbolically linking /home/lanea/ros2_ws/build/mycobot_description/urdf/mycobot_280_m5/withenv.urdf -> /home/lanea/ros2_ws/install/mycobot_description/share/mycobot_description/urdf/mycobot_280_m5
+[2.079s] symbolically linking /home/lanea/ros2_ws/build/mycobot_description/urdf/mycobot_280_m5/suit_env.dae -> /home/lanea/ros2_ws/install/mycobot_description/share/mycobot_description/urdf/mycobot_280_m5
+[2.079s] symbolically linking /home/lanea/ros2_ws/build/mycobot_description/urdf/mycobot_280_m5/mycobot_280_m5_with_camera_flange_pump.urdf -> /home/lanea/ros2_ws/install/mycobot_description/share/mycobot_description/urdf/mycobot_280_m5
+[2.080s] symbolically linking /home/lanea/ros2_ws/build/mycobot_description/urdf/mycobot_280_m5/joint7.dae -> /home/lanea/ros2_ws/install/mycobot_description/share/mycobot_description/urdf/mycobot_280_m5
+[2.080s] symbolically linking /home/lanea/ros2_ws/build/mycobot_description/urdf/mycobot_280_m5/pump_head.dae -> /home/lanea/ros2_ws/install/mycobot_description/share/mycobot_description/urdf/mycobot_280_m5
+[2.080s] symbolically linking /home/lanea/ros2_ws/build/mycobot_description/urdf/mycobot_280_m5/mycobot_step.STEP -> /home/lanea/ros2_ws/install/mycobot_description/share/mycobot_description/urdf/mycobot_280_m5
+[2.080s] symbolically linking /home/lanea/ros2_ws/build/mycobot_description/urdf/mycobot_280_m5/mycobot_with_vision_copy.urdf -> /home/lanea/ros2_ws/install/mycobot_description/share/mycobot_description/urdf/mycobot_280_m5
+[2.081s] symbolically linking /home/lanea/ros2_ws/build/mycobot_description/urdf/mycobot_280_m5/joint7.png -> /home/lanea/ros2_ws/install/mycobot_description/share/mycobot_description/urdf/mycobot_280_m5
+[2.081s] symbolically linking /home/lanea/ros2_ws/build/mycobot_description/urdf/mycobot_280_m5/joint6.png -> /home/lanea/ros2_ws/install/mycobot_description/share/mycobot_description/urdf/mycobot_280_m5
+[2.081s] symbolically linking /home/lanea/ros2_ws/build/mycobot_description/urdf/mycobot_280_m5/joint3.dae -> /home/lanea/ros2_ws/install/mycobot_description/share/mycobot_description/urdf/mycobot_280_m5
+[2.083s] symbolically linking /home/lanea/ros2_ws/build/mycobot_description/urdf/mycobot_280_m5/joint4.png -> /home/lanea/ros2_ws/install/mycobot_description/share/mycobot_description/urdf/mycobot_280_m5
+[2.084s] symbolically linking /home/lanea/ros2_ws/build/mycobot_description/urdf/mycobot_280_m5/joint3.png -> /home/lanea/ros2_ws/install/mycobot_description/share/mycobot_description/urdf/mycobot_280_m5
+[2.084s] symbolically linking /home/lanea/ros2_ws/build/mycobot_description/urdf/mycobot_280_m5/joint2.png -> /home/lanea/ros2_ws/install/mycobot_description/share/mycobot_description/urdf/mycobot_280_m5
+[2.084s] symbolically linking /home/lanea/ros2_ws/build/mycobot_description/urdf/mycobot_280_m5/noenv.urdf -> /home/lanea/ros2_ws/install/mycobot_description/share/mycobot_description/urdf/mycobot_280_m5
+[2.085s] symbolically linking /home/lanea/ros2_ws/build/mycobot_description/urdf/mycobot_280_m5/mycobot_280_m5_with_camera_flange.urdf -> /home/lanea/ros2_ws/install/mycobot_description/share/mycobot_description/urdf/mycobot_280_m5
+[2.086s] symbolically linking /home/lanea/ros2_ws/build/mycobot_description/urdf/mycobot_280_m5/camera_flange.dae -> /home/lanea/ros2_ws/install/mycobot_description/share/mycobot_description/urdf/mycobot_280_m5
+[2.087s] symbolically linking /home/lanea/ros2_ws/build/mycobot_description/urdf/mycobot_280_m5/mycobot_with_vision.urdf -> /home/lanea/ros2_ws/install/mycobot_description/share/mycobot_description/urdf/mycobot_280_m5
+[2.087s] symbolically linking /home/lanea/ros2_ws/build/mycobot_description/urdf/mycobot_280_m5/pump_box.dae -> /home/lanea/ros2_ws/install/mycobot_description/share/mycobot_description/urdf/mycobot_280_m5
+[2.088s] symbolically linking /home/lanea/ros2_ws/build/mycobot_description/urdf/mycobot_280_m5/mycobot_280_m5_with_pump.urdf -> /home/lanea/ros2_ws/install/mycobot_description/share/mycobot_description/urdf/mycobot_280_m5
+[2.089s] symbolically linking /home/lanea/ros2_ws/build/mycobot_description/urdf/mycobot_280_m5/joint5.png -> /home/lanea/ros2_ws/install/mycobot_description/share/mycobot_description/urdf/mycobot_280_m5
+[2.089s] symbolically linking /home/lanea/ros2_ws/build/mycobot_description/urdf/mycobot_280_m5/joint2.dae -> /home/lanea/ros2_ws/install/mycobot_description/share/mycobot_description/urdf/mycobot_280_m5
+[2.090s] symbolically linking /home/lanea/ros2_ws/build/mycobot_description/urdf/mycobot_280_m5/G_base.dae -> /home/lanea/ros2_ws/install/mycobot_description/share/mycobot_description/urdf/mycobot_280_m5
+[2.091s] symbolically linking /home/lanea/ros2_ws/build/mycobot_description/urdf/mycobot_280_m5/joint1.png -> /home/lanea/ros2_ws/install/mycobot_description/share/mycobot_description/urdf/mycobot_280_m5
+[2.091s] symbolically linking /home/lanea/ros2_ws/build/mycobot_description/urdf/mycobot_280_m5/joint4.dae -> /home/lanea/ros2_ws/install/mycobot_description/share/mycobot_description/urdf/mycobot_280_m5
+[2.093s] symbolically linking /home/lanea/ros2_ws/build/mycobot_description/urdf/mycobot_280_m5/mycobot_280_m5.urdf -> /home/lanea/ros2_ws/install/mycobot_description/share/mycobot_description/urdf/mycobot_280_m5
+[2.094s] creating /home/lanea/ros2_ws/install/mycobot_description/share/mycobot_description/urdf/mycobot_280_pi
+[2.095s] symbolically linking /home/lanea/ros2_ws/build/mycobot_description/urdf/mycobot_280_pi/joint5.dae -> /home/lanea/ros2_ws/install/mycobot_description/share/mycobot_description/urdf/mycobot_280_pi
+[2.096s] symbolically linking /home/lanea/ros2_ws/build/mycobot_description/urdf/mycobot_280_pi/joint6.dae -> /home/lanea/ros2_ws/install/mycobot_description/share/mycobot_description/urdf/mycobot_280_pi
+[2.096s] symbolically linking /home/lanea/ros2_ws/build/mycobot_description/urdf/mycobot_280_pi/mycobot_280_pi_with_pump.urdf -> /home/lanea/ros2_ws/install/mycobot_description/share/mycobot_description/urdf/mycobot_280_pi
+[2.098s] symbolically linking /home/lanea/ros2_ws/build/mycobot_description/urdf/mycobot_280_pi/mycobot_280_pi_with_camera_flange_pump.urdf -> /home/lanea/ros2_ws/install/mycobot_description/share/mycobot_description/urdf/mycobot_280_pi
+[2.098s] symbolically linking /home/lanea/ros2_ws/build/mycobot_description/urdf/mycobot_280_pi/joint7.dae -> /home/lanea/ros2_ws/install/mycobot_description/share/mycobot_description/urdf/mycobot_280_pi
+[2.098s] symbolically linking /home/lanea/ros2_ws/build/mycobot_description/urdf/mycobot_280_pi/pump_head.dae -> /home/lanea/ros2_ws/install/mycobot_description/share/mycobot_description/urdf/mycobot_280_pi
+[2.100s] symbolically linking /home/lanea/ros2_ws/build/mycobot_description/urdf/mycobot_280_pi/joint1_pi.dae -> /home/lanea/ros2_ws/install/mycobot_description/share/mycobot_description/urdf/mycobot_280_pi
+[2.100s] symbolically linking /home/lanea/ros2_ws/build/mycobot_description/urdf/mycobot_280_pi/mycobot_280_pi.urdf -> /home/lanea/ros2_ws/install/mycobot_description/share/mycobot_description/urdf/mycobot_280_pi
+[2.101s] symbolically linking /home/lanea/ros2_ws/build/mycobot_description/urdf/mycobot_280_pi/joint7.png -> /home/lanea/ros2_ws/install/mycobot_description/share/mycobot_description/urdf/mycobot_280_pi
+[2.101s] symbolically linking /home/lanea/ros2_ws/build/mycobot_description/urdf/mycobot_280_pi/joint6.png -> /home/lanea/ros2_ws/install/mycobot_description/share/mycobot_description/urdf/mycobot_280_pi
+[2.102s] symbolically linking /home/lanea/ros2_ws/build/mycobot_description/urdf/mycobot_280_pi/joint3.dae -> /home/lanea/ros2_ws/install/mycobot_description/share/mycobot_description/urdf/mycobot_280_pi
+[2.102s] symbolically linking /home/lanea/ros2_ws/build/mycobot_description/urdf/mycobot_280_pi/mycobot_280_pi_adaptive_gripper.urdf -> /home/lanea/ros2_ws/install/mycobot_description/share/mycobot_description/urdf/mycobot_280_pi
+[2.102s] symbolically linking /home/lanea/ros2_ws/build/mycobot_description/urdf/mycobot_280_pi/joint4.png -> /home/lanea/ros2_ws/install/mycobot_description/share/mycobot_description/urdf/mycobot_280_pi
+[2.102s] symbolically linking /home/lanea/ros2_ws/build/mycobot_description/urdf/mycobot_280_pi/joint3.png -> /home/lanea/ros2_ws/install/mycobot_description/share/mycobot_description/urdf/mycobot_280_pi
+[2.102s] symbolically linking /home/lanea/ros2_ws/build/mycobot_description/urdf/mycobot_280_pi/joint2.png -> /home/lanea/ros2_ws/install/mycobot_description/share/mycobot_description/urdf/mycobot_280_pi
+[2.103s] symbolically linking /home/lanea/ros2_ws/build/mycobot_description/urdf/mycobot_280_pi/camera_flange.dae -> /home/lanea/ros2_ws/install/mycobot_description/share/mycobot_description/urdf/mycobot_280_pi
+[2.103s] symbolically linking /home/lanea/ros2_ws/build/mycobot_description/urdf/mycobot_280_pi/pump_box.dae -> /home/lanea/ros2_ws/install/mycobot_description/share/mycobot_description/urdf/mycobot_280_pi
+[2.103s] symbolically linking /home/lanea/ros2_ws/build/mycobot_description/urdf/mycobot_280_pi/joint5.png -> /home/lanea/ros2_ws/install/mycobot_description/share/mycobot_description/urdf/mycobot_280_pi
+[2.103s] symbolically linking /home/lanea/ros2_ws/build/mycobot_description/urdf/mycobot_280_pi/joint2.dae -> /home/lanea/ros2_ws/install/mycobot_description/share/mycobot_description/urdf/mycobot_280_pi
+[2.103s] symbolically linking /home/lanea/ros2_ws/build/mycobot_description/urdf/mycobot_280_pi/G_base.dae -> /home/lanea/ros2_ws/install/mycobot_description/share/mycobot_description/urdf/mycobot_280_pi
+[2.104s] symbolically linking /home/lanea/ros2_ws/build/mycobot_description/urdf/mycobot_280_pi/joint1.png -> /home/lanea/ros2_ws/install/mycobot_description/share/mycobot_description/urdf/mycobot_280_pi
+[2.104s] symbolically linking /home/lanea/ros2_ws/build/mycobot_description/urdf/mycobot_280_pi/joint4.dae -> /home/lanea/ros2_ws/install/mycobot_description/share/mycobot_description/urdf/mycobot_280_pi
+[2.104s] symbolically linking /home/lanea/ros2_ws/build/mycobot_description/urdf/mycobot_280_pi/mycobot_280_pi_with_camera_flange.urdf -> /home/lanea/ros2_ws/install/mycobot_description/share/mycobot_description/urdf/mycobot_280_pi
+[2.104s] creating /home/lanea/ros2_ws/install/mycobot_description/share/mycobot_description/urdf/mecharm_270_m5
+[2.104s] symbolically linking /home/lanea/ros2_ws/build/mycobot_description/urdf/mecharm_270_m5/link4.dae -> /home/lanea/ros2_ws/install/mycobot_description/share/mycobot_description/urdf/mecharm_270_m5
+[2.105s] symbolically linking /home/lanea/ros2_ws/build/mycobot_description/urdf/mecharm_270_m5/link6.dae -> /home/lanea/ros2_ws/install/mycobot_description/share/mycobot_description/urdf/mecharm_270_m5
+[2.106s] symbolically linking /home/lanea/ros2_ws/build/mycobot_description/urdf/mecharm_270_m5/link3.dae -> /home/lanea/ros2_ws/install/mycobot_description/share/mycobot_description/urdf/mecharm_270_m5
+[2.107s] symbolically linking /home/lanea/ros2_ws/build/mycobot_description/urdf/mecharm_270_m5/link1.dae -> /home/lanea/ros2_ws/install/mycobot_description/share/mycobot_description/urdf/mecharm_270_m5
+[2.108s] symbolically linking /home/lanea/ros2_ws/build/mycobot_description/urdf/mecharm_270_m5/mecharm_270_m5_adaptive_gripper.urdf -> /home/lanea/ros2_ws/install/mycobot_description/share/mycobot_description/urdf/mecharm_270_m5
+[2.109s] symbolically linking /home/lanea/ros2_ws/build/mycobot_description/urdf/mecharm_270_m5/link2.dae -> /home/lanea/ros2_ws/install/mycobot_description/share/mycobot_description/urdf/mecharm_270_m5
+[2.112s] symbolically linking /home/lanea/ros2_ws/build/mycobot_description/urdf/mecharm_270_m5/link5.dae -> /home/lanea/ros2_ws/install/mycobot_description/share/mycobot_description/urdf/mecharm_270_m5
+[2.113s] symbolically linking /home/lanea/ros2_ws/build/mycobot_description/urdf/mecharm_270_m5/mecharm_270_m5.urdf -> /home/lanea/ros2_ws/install/mycobot_description/share/mycobot_description/urdf/mecharm_270_m5
+[2.114s] symbolically linking /home/lanea/ros2_ws/build/mycobot_description/urdf/mecharm_270_m5/base.dae -> /home/lanea/ros2_ws/install/mycobot_description/share/mycobot_description/urdf/mecharm_270_m5
+[2.114s] creating /home/lanea/ros2_ws/install/mycobot_description/share/mycobot_description/urdf/mecharm_270_pi
+[2.115s] symbolically linking /home/lanea/ros2_ws/build/mycobot_description/urdf/mecharm_270_pi/mecharm_270_pi.urdf -> /home/lanea/ros2_ws/install/mycobot_description/share/mycobot_description/urdf/mecharm_270_pi
+[2.116s] symbolically linking /home/lanea/ros2_ws/build/mycobot_description/urdf/mecharm_270_pi/link4.dae -> /home/lanea/ros2_ws/install/mycobot_description/share/mycobot_description/urdf/mecharm_270_pi
+[2.117s] symbolically linking /home/lanea/ros2_ws/build/mycobot_description/urdf/mecharm_270_pi/link6.dae -> /home/lanea/ros2_ws/install/mycobot_description/share/mycobot_description/urdf/mecharm_270_pi
+[2.119s] symbolically linking /home/lanea/ros2_ws/build/mycobot_description/urdf/mecharm_270_pi/link3.dae -> /home/lanea/ros2_ws/install/mycobot_description/share/mycobot_description/urdf/mecharm_270_pi
+[2.120s] symbolically linking /home/lanea/ros2_ws/build/mycobot_description/urdf/mecharm_270_pi/link1.dae -> /home/lanea/ros2_ws/install/mycobot_description/share/mycobot_description/urdf/mecharm_270_pi
+[2.121s] symbolically linking /home/lanea/ros2_ws/build/mycobot_description/urdf/mecharm_270_pi/link2.dae -> /home/lanea/ros2_ws/install/mycobot_description/share/mycobot_description/urdf/mecharm_270_pi
+[2.121s] symbolically linking /home/lanea/ros2_ws/build/mycobot_description/urdf/mecharm_270_pi/link5.dae -> /home/lanea/ros2_ws/install/mycobot_description/share/mycobot_description/urdf/mecharm_270_pi
+[2.121s] symbolically linking /home/lanea/ros2_ws/build/mycobot_description/urdf/mecharm_270_pi/mecharm_270_pi_adaptive_gripper.urdf -> /home/lanea/ros2_ws/install/mycobot_description/share/mycobot_description/urdf/mecharm_270_pi
+[2.122s] symbolically linking /home/lanea/ros2_ws/build/mycobot_description/urdf/mecharm_270_pi/base.dae -> /home/lanea/ros2_ws/install/mycobot_description/share/mycobot_description/urdf/mecharm_270_pi
+[2.123s] creating /home/lanea/ros2_ws/install/mycobot_description/share/mycobot_description/urdf/mycobot_320_pi_2022
+[2.123s] symbolically linking /home/lanea/ros2_ws/build/mycobot_description/urdf/mycobot_320_pi_2022/link4.dae -> /home/lanea/ros2_ws/install/mycobot_description/share/mycobot_description/urdf/mycobot_320_pi_2022
+[2.123s] symbolically linking /home/lanea/ros2_ws/build/mycobot_description/urdf/mycobot_320_pi_2022/link6.dae -> /home/lanea/ros2_ws/install/mycobot_description/share/mycobot_description/urdf/mycobot_320_pi_2022
+[2.123s] symbolically linking /home/lanea/ros2_ws/build/mycobot_description/urdf/mycobot_320_pi_2022/link3.dae -> /home/lanea/ros2_ws/install/mycobot_description/share/mycobot_description/urdf/mycobot_320_pi_2022
+[2.124s] symbolically linking /home/lanea/ros2_ws/build/mycobot_description/urdf/mycobot_320_pi_2022/link1.dae -> /home/lanea/ros2_ws/install/mycobot_description/share/mycobot_description/urdf/mycobot_320_pi_2022
+[2.124s] symbolically linking /home/lanea/ros2_ws/build/mycobot_description/urdf/mycobot_320_pi_2022/link2.dae -> /home/lanea/ros2_ws/install/mycobot_description/share/mycobot_description/urdf/mycobot_320_pi_2022
+[2.124s] symbolically linking /home/lanea/ros2_ws/build/mycobot_description/urdf/mycobot_320_pi_2022/mycobot_320_pi_2022_force_gripper.urdf -> /home/lanea/ros2_ws/install/mycobot_description/share/mycobot_description/urdf/mycobot_320_pi_2022
+[2.124s] symbolically linking /home/lanea/ros2_ws/build/mycobot_description/urdf/mycobot_320_pi_2022/link5.dae -> /home/lanea/ros2_ws/install/mycobot_description/share/mycobot_description/urdf/mycobot_320_pi_2022
+[2.124s] symbolically linking /home/lanea/ros2_ws/build/mycobot_description/urdf/mycobot_320_pi_2022/mycobot_320_pi_2022_adaptive_gripper.urdf -> /home/lanea/ros2_ws/install/mycobot_description/share/mycobot_description/urdf/mycobot_320_pi_2022
+[2.126s] symbolically linking /home/lanea/ros2_ws/build/mycobot_description/urdf/mycobot_320_pi_2022/mycobot_320_pi_2022.urdf -> /home/lanea/ros2_ws/install/mycobot_description/share/mycobot_description/urdf/mycobot_320_pi_2022
+[2.127s] symbolically linking /home/lanea/ros2_ws/build/mycobot_description/urdf/mycobot_320_pi_2022/base.dae -> /home/lanea/ros2_ws/install/mycobot_description/share/mycobot_description/urdf/mycobot_320_pi_2022
+[2.128s] creating /home/lanea/ros2_ws/install/mycobot_description/share/mycobot_description/urdf/mybuddy
+[2.129s] symbolically linking /home/lanea/ros2_ws/build/mycobot_description/urdf/mybuddy/joint1_R.dae -> /home/lanea/ros2_ws/install/mycobot_description/share/mycobot_description/urdf/mybuddy
+[2.130s] symbolically linking /home/lanea/ros2_ws/build/mycobot_description/urdf/mybuddy/joint2_R.dae -> /home/lanea/ros2_ws/install/mycobot_description/share/mycobot_description/urdf/mybuddy
+[2.131s] symbolically linking /home/lanea/ros2_ws/build/mycobot_description/urdf/mybuddy/joint3_L.dae -> /home/lanea/ros2_ws/install/mycobot_description/share/mycobot_description/urdf/mybuddy
+[2.131s] symbolically linking /home/lanea/ros2_ws/build/mycobot_description/urdf/mybuddy/joint4_L.dae -> /home/lanea/ros2_ws/install/mycobot_description/share/mycobot_description/urdf/mybuddy
+[2.132s] symbolically linking /home/lanea/ros2_ws/build/mycobot_description/urdf/mybuddy/joint4_R.dae -> /home/lanea/ros2_ws/install/mycobot_description/share/mycobot_description/urdf/mybuddy
+[2.133s] symbolically linking /home/lanea/ros2_ws/build/mycobot_description/urdf/mybuddy/joint7.png -> /home/lanea/ros2_ws/install/mycobot_description/share/mycobot_description/urdf/mybuddy
+[2.134s] symbolically linking /home/lanea/ros2_ws/build/mycobot_description/urdf/mybuddy/joint6.png -> /home/lanea/ros2_ws/install/mycobot_description/share/mycobot_description/urdf/mybuddy
+[2.135s] symbolically linking /home/lanea/ros2_ws/build/mycobot_description/urdf/mybuddy/joint5_R.dae -> /home/lanea/ros2_ws/install/mycobot_description/share/mycobot_description/urdf/mybuddy
+[2.136s] symbolically linking /home/lanea/ros2_ws/build/mycobot_description/urdf/mybuddy/joint3.dae -> /home/lanea/ros2_ws/install/mycobot_description/share/mycobot_description/urdf/mybuddy
+[2.136s] symbolically linking /home/lanea/ros2_ws/build/mycobot_description/urdf/mybuddy/joint4.png -> /home/lanea/ros2_ws/install/mycobot_description/share/mycobot_description/urdf/mybuddy
+[2.137s] symbolically linking /home/lanea/ros2_ws/build/mycobot_description/urdf/mybuddy/mybuddy-up.dae -> /home/lanea/ros2_ws/install/mycobot_description/share/mycobot_description/urdf/mybuddy
+[2.137s] symbolically linking /home/lanea/ros2_ws/build/mycobot_description/urdf/mybuddy/joint5_L.dae -> /home/lanea/ros2_ws/install/mycobot_description/share/mycobot_description/urdf/mybuddy
+[2.138s] symbolically linking /home/lanea/ros2_ws/build/mycobot_description/urdf/mybuddy/joint3.png -> /home/lanea/ros2_ws/install/mycobot_description/share/mycobot_description/urdf/mybuddy
+[2.139s] symbolically linking /home/lanea/ros2_ws/build/mycobot_description/urdf/mybuddy/joint2.png -> /home/lanea/ros2_ws/install/mycobot_description/share/mycobot_description/urdf/mybuddy
+[2.140s] symbolically linking /home/lanea/ros2_ws/build/mycobot_description/urdf/mybuddy/joint2_L.dae -> /home/lanea/ros2_ws/install/mycobot_description/share/mycobot_description/urdf/mybuddy
+[2.140s] symbolically linking /home/lanea/ros2_ws/build/mycobot_description/urdf/mybuddy/mybuddy.urdf -> /home/lanea/ros2_ws/install/mycobot_description/share/mycobot_description/urdf/mybuddy
+[2.140s] symbolically linking /home/lanea/ros2_ws/build/mycobot_description/urdf/mybuddy/joint3_R.dae -> /home/lanea/ros2_ws/install/mycobot_description/share/mycobot_description/urdf/mybuddy
+[2.141s] symbolically linking /home/lanea/ros2_ws/build/mycobot_description/urdf/mybuddy/joint6_L.dae -> /home/lanea/ros2_ws/install/mycobot_description/share/mycobot_description/urdf/mybuddy
+[2.142s] symbolically linking /home/lanea/ros2_ws/build/mycobot_description/urdf/mybuddy/mybuddy-down.dae -> /home/lanea/ros2_ws/install/mycobot_description/share/mycobot_description/urdf/mybuddy
+[2.143s] symbolically linking /home/lanea/ros2_ws/build/mycobot_description/urdf/mybuddy/joint5.png -> /home/lanea/ros2_ws/install/mycobot_description/share/mycobot_description/urdf/mybuddy
+[2.143s] symbolically linking /home/lanea/ros2_ws/build/mycobot_description/urdf/mybuddy/joint1_L.dae -> /home/lanea/ros2_ws/install/mycobot_description/share/mycobot_description/urdf/mybuddy
+[2.147s] symbolically linking /home/lanea/ros2_ws/build/mycobot_description/urdf/mybuddy/joint6_R.dae -> /home/lanea/ros2_ws/install/mycobot_description/share/mycobot_description/urdf/mybuddy
+[2.147s] creating /home/lanea/ros2_ws/install/mycobot_description/share/mycobot_description/urdf/ultraArm_p340
+[2.148s] symbolically linking /home/lanea/ros2_ws/build/mycobot_description/urdf/ultraArm_p340/ultraArm_p340.urdf -> /home/lanea/ros2_ws/install/mycobot_description/share/mycobot_description/urdf/ultraArm_p340
+[2.148s] symbolically linking /home/lanea/ros2_ws/build/mycobot_description/urdf/ultraArm_p340/ultraArm-1.dae -> /home/lanea/ros2_ws/install/mycobot_description/share/mycobot_description/urdf/ultraArm_p340
+[2.148s] symbolically linking /home/lanea/ros2_ws/build/mycobot_description/urdf/ultraArm_p340/ultraArm-2.dae -> /home/lanea/ros2_ws/install/mycobot_description/share/mycobot_description/urdf/ultraArm_p340
+[2.149s] symbolically linking /home/lanea/ros2_ws/build/mycobot_description/urdf/ultraArm_p340/suit_env.dae -> /home/lanea/ros2_ws/install/mycobot_description/share/mycobot_description/urdf/ultraArm_p340
+[2.149s] symbolically linking /home/lanea/ros2_ws/build/mycobot_description/urdf/ultraArm_p340/ultraArm-base.dae -> /home/lanea/ros2_ws/install/mycobot_description/share/mycobot_description/urdf/ultraArm_p340
+[2.149s] symbolically linking /home/lanea/ros2_ws/build/mycobot_description/urdf/ultraArm_p340/ultraArm-3.dae -> /home/lanea/ros2_ws/install/mycobot_description/share/mycobot_description/urdf/ultraArm_p340
+[2.150s] symbolically linking /home/lanea/ros2_ws/build/mycobot_description/urdf/ultraArm_p340/ultraArm_p340_aiki.urdf -> /home/lanea/ros2_ws/install/mycobot_description/share/mycobot_description/urdf/ultraArm_p340
+[2.150s] creating /home/lanea/ros2_ws/install/mycobot_description/share/mycobot_description/urdf/mycobot_280_x3pi
+[2.151s] symbolically linking /home/lanea/ros2_ws/build/mycobot_description/urdf/mycobot_280_x3pi/joint5.dae -> /home/lanea/ros2_ws/install/mycobot_description/share/mycobot_description/urdf/mycobot_280_x3pi
+[2.151s] symbolically linking /home/lanea/ros2_ws/build/mycobot_description/urdf/mycobot_280_x3pi/joint6.dae -> /home/lanea/ros2_ws/install/mycobot_description/share/mycobot_description/urdf/mycobot_280_x3pi
+[2.152s] symbolically linking /home/lanea/ros2_ws/build/mycobot_description/urdf/mycobot_280_x3pi/joint7.dae -> /home/lanea/ros2_ws/install/mycobot_description/share/mycobot_description/urdf/mycobot_280_x3pi
+[2.152s] symbolically linking /home/lanea/ros2_ws/build/mycobot_description/urdf/mycobot_280_x3pi/joint1_pi.dae -> /home/lanea/ros2_ws/install/mycobot_description/share/mycobot_description/urdf/mycobot_280_x3pi
+[2.153s] symbolically linking /home/lanea/ros2_ws/build/mycobot_description/urdf/mycobot_280_x3pi/joint7.png -> /home/lanea/ros2_ws/install/mycobot_description/share/mycobot_description/urdf/mycobot_280_x3pi
+[2.155s] symbolically linking /home/lanea/ros2_ws/build/mycobot_description/urdf/mycobot_280_x3pi/joint6.png -> /home/lanea/ros2_ws/install/mycobot_description/share/mycobot_description/urdf/mycobot_280_x3pi
+[2.155s] symbolically linking /home/lanea/ros2_ws/build/mycobot_description/urdf/mycobot_280_x3pi/joint3.dae -> /home/lanea/ros2_ws/install/mycobot_description/share/mycobot_description/urdf/mycobot_280_x3pi
+[2.155s] symbolically linking /home/lanea/ros2_ws/build/mycobot_description/urdf/mycobot_280_x3pi/joint4.png -> /home/lanea/ros2_ws/install/mycobot_description/share/mycobot_description/urdf/mycobot_280_x3pi
+[2.156s] symbolically linking /home/lanea/ros2_ws/build/mycobot_description/urdf/mycobot_280_x3pi/joint3.png -> /home/lanea/ros2_ws/install/mycobot_description/share/mycobot_description/urdf/mycobot_280_x3pi
+[2.158s] symbolically linking /home/lanea/ros2_ws/build/mycobot_description/urdf/mycobot_280_x3pi/joint2.png -> /home/lanea/ros2_ws/install/mycobot_description/share/mycobot_description/urdf/mycobot_280_x3pi
+[2.159s] symbolically linking /home/lanea/ros2_ws/build/mycobot_description/urdf/mycobot_280_x3pi/mycobot_280_x3pi.urdf -> /home/lanea/ros2_ws/install/mycobot_description/share/mycobot_description/urdf/mycobot_280_x3pi
+[2.161s] symbolically linking /home/lanea/ros2_ws/build/mycobot_description/urdf/mycobot_280_x3pi/joint5.png -> /home/lanea/ros2_ws/install/mycobot_description/share/mycobot_description/urdf/mycobot_280_x3pi
+[2.163s] symbolically linking /home/lanea/ros2_ws/build/mycobot_description/urdf/mycobot_280_x3pi/joint2.dae -> /home/lanea/ros2_ws/install/mycobot_description/share/mycobot_description/urdf/mycobot_280_x3pi
+[2.164s] symbolically linking /home/lanea/ros2_ws/build/mycobot_description/urdf/mycobot_280_x3pi/joint1.png -> /home/lanea/ros2_ws/install/mycobot_description/share/mycobot_description/urdf/mycobot_280_x3pi
+[2.166s] symbolically linking /home/lanea/ros2_ws/build/mycobot_description/urdf/mycobot_280_x3pi/joint4.dae -> /home/lanea/ros2_ws/install/mycobot_description/share/mycobot_description/urdf/mycobot_280_x3pi
+[2.166s] creating /home/lanea/ros2_ws/install/mycobot_description/share/mycobot_description/urdf/myarm_300_pi
+[2.166s] symbolically linking /home/lanea/ros2_ws/build/mycobot_description/urdf/myarm_300_pi/j4.dae -> /home/lanea/ros2_ws/install/mycobot_description/share/mycobot_description/urdf/myarm_300_pi
+[2.166s] symbolically linking /home/lanea/ros2_ws/build/mycobot_description/urdf/myarm_300_pi/j2.dae -> /home/lanea/ros2_ws/install/mycobot_description/share/mycobot_description/urdf/myarm_300_pi
+[2.167s] symbolically linking /home/lanea/ros2_ws/build/mycobot_description/urdf/myarm_300_pi/j5.dae -> /home/lanea/ros2_ws/install/mycobot_description/share/mycobot_description/urdf/myarm_300_pi
+[2.168s] symbolically linking /home/lanea/ros2_ws/build/mycobot_description/urdf/myarm_300_pi/j3.dae -> /home/lanea/ros2_ws/install/mycobot_description/share/mycobot_description/urdf/myarm_300_pi
+[2.168s] symbolically linking /home/lanea/ros2_ws/build/mycobot_description/urdf/myarm_300_pi/j6.dae -> /home/lanea/ros2_ws/install/mycobot_description/share/mycobot_description/urdf/myarm_300_pi
+[2.168s] symbolically linking /home/lanea/ros2_ws/build/mycobot_description/urdf/myarm_300_pi/j7.dae -> /home/lanea/ros2_ws/install/mycobot_description/share/mycobot_description/urdf/myarm_300_pi
+[2.169s] symbolically linking /home/lanea/ros2_ws/build/mycobot_description/urdf/myarm_300_pi/base.dae -> /home/lanea/ros2_ws/install/mycobot_description/share/mycobot_description/urdf/myarm_300_pi
+[2.169s] symbolically linking /home/lanea/ros2_ws/build/mycobot_description/urdf/myarm_300_pi/j1.dae -> /home/lanea/ros2_ws/install/mycobot_description/share/mycobot_description/urdf/myarm_300_pi
+[2.169s] symbolically linking /home/lanea/ros2_ws/build/mycobot_description/urdf/myarm_300_pi/myarm_300_pi.urdf -> /home/lanea/ros2_ws/install/mycobot_description/share/mycobot_description/urdf/myarm_300_pi
+[2.169s] creating /home/lanea/ros2_ws/install/mycobot_description/share/mycobot_description/urdf/myarm_c650
+[2.169s] symbolically linking /home/lanea/ros2_ws/build/mycobot_description/urdf/myarm_c650/joint5.dae -> /home/lanea/ros2_ws/install/mycobot_description/share/mycobot_description/urdf/myarm_c650
+[2.169s] symbolically linking /home/lanea/ros2_ws/build/mycobot_description/urdf/myarm_c650/myarm_c650.urdf.xacro -> /home/lanea/ros2_ws/install/mycobot_description/share/mycobot_description/urdf/myarm_c650
+[2.169s] symbolically linking /home/lanea/ros2_ws/build/mycobot_description/urdf/myarm_c650/joint1.dae -> /home/lanea/ros2_ws/install/mycobot_description/share/mycobot_description/urdf/myarm_c650
+[2.169s] symbolically linking /home/lanea/ros2_ws/build/mycobot_description/urdf/myarm_c650/myarm_c650.urdf -> /home/lanea/ros2_ws/install/mycobot_description/share/mycobot_description/urdf/myarm_c650
+[2.169s] symbolically linking /home/lanea/ros2_ws/build/mycobot_description/urdf/myarm_c650/myarm_c_grip_L.dae -> /home/lanea/ros2_ws/install/mycobot_description/share/mycobot_description/urdf/myarm_c650
+[2.169s] symbolically linking /home/lanea/ros2_ws/build/mycobot_description/urdf/myarm_c650/myarm_basic_base.dae -> /home/lanea/ros2_ws/install/mycobot_description/share/mycobot_description/urdf/myarm_c650
+[2.170s] symbolically linking /home/lanea/ros2_ws/build/mycobot_description/urdf/myarm_c650/myarm_c_grip_Base.dae -> /home/lanea/ros2_ws/install/mycobot_description/share/mycobot_description/urdf/myarm_c650
+[2.171s] symbolically linking /home/lanea/ros2_ws/build/mycobot_description/urdf/myarm_c650/joint3.dae -> /home/lanea/ros2_ws/install/mycobot_description/share/mycobot_description/urdf/myarm_c650
+[2.171s] symbolically linking /home/lanea/ros2_ws/build/mycobot_description/urdf/myarm_c650/myarm_c_grip_R.dae -> /home/lanea/ros2_ws/install/mycobot_description/share/mycobot_description/urdf/myarm_c650
+[2.172s] symbolically linking /home/lanea/ros2_ws/build/mycobot_description/urdf/myarm_c650/endeffector.dae -> /home/lanea/ros2_ws/install/mycobot_description/share/mycobot_description/urdf/myarm_c650
+[2.174s] symbolically linking /home/lanea/ros2_ws/build/mycobot_description/urdf/myarm_c650/joint2.dae -> /home/lanea/ros2_ws/install/mycobot_description/share/mycobot_description/urdf/myarm_c650
+[2.175s] symbolically linking /home/lanea/ros2_ws/build/mycobot_description/urdf/myarm_c650/base.dae -> /home/lanea/ros2_ws/install/mycobot_description/share/mycobot_description/urdf/myarm_c650
+[2.176s] symbolically linking /home/lanea/ros2_ws/build/mycobot_description/urdf/myarm_c650/joint4.dae -> /home/lanea/ros2_ws/install/mycobot_description/share/mycobot_description/urdf/myarm_c650
+[2.177s] creating /home/lanea/ros2_ws/install/mycobot_description/share/mycobot_description/urdf/myarm_m750
+[2.179s] symbolically linking /home/lanea/ros2_ws/build/mycobot_description/urdf/myarm_m750/link4.dae -> /home/lanea/ros2_ws/install/mycobot_description/share/mycobot_description/urdf/myarm_m750
+[2.179s] symbolically linking /home/lanea/ros2_ws/build/mycobot_description/urdf/myarm_m750/finger_holder.dae -> /home/lanea/ros2_ws/install/mycobot_description/share/mycobot_description/urdf/myarm_m750
+[2.181s] symbolically linking /home/lanea/ros2_ws/build/mycobot_description/urdf/myarm_m750/link3.dae -> /home/lanea/ros2_ws/install/mycobot_description/share/mycobot_description/urdf/myarm_m750
+[2.182s] symbolically linking /home/lanea/ros2_ws/build/mycobot_description/urdf/myarm_m750/link1.dae -> /home/lanea/ros2_ws/install/mycobot_description/share/mycobot_description/urdf/myarm_m750
+[2.183s] symbolically linking /home/lanea/ros2_ws/build/mycobot_description/urdf/myarm_m750/myarm_m750.urdf.xacro -> /home/lanea/ros2_ws/install/mycobot_description/share/mycobot_description/urdf/myarm_m750
+[2.183s] symbolically linking /home/lanea/ros2_ws/build/mycobot_description/urdf/myarm_m750/link2.dae -> /home/lanea/ros2_ws/install/mycobot_description/share/mycobot_description/urdf/myarm_m750
+[2.183s] symbolically linking /home/lanea/ros2_ws/build/mycobot_description/urdf/myarm_m750/finger_left.dae -> /home/lanea/ros2_ws/install/mycobot_description/share/mycobot_description/urdf/myarm_m750
+[2.183s] symbolically linking /home/lanea/ros2_ws/build/mycobot_description/urdf/myarm_m750/finger_right.dae -> /home/lanea/ros2_ws/install/mycobot_description/share/mycobot_description/urdf/myarm_m750
+[2.183s] symbolically linking /home/lanea/ros2_ws/build/mycobot_description/urdf/myarm_m750/myarm_m750_base.dae -> /home/lanea/ros2_ws/install/mycobot_description/share/mycobot_description/urdf/myarm_m750
+[2.183s] symbolically linking /home/lanea/ros2_ws/build/mycobot_description/urdf/myarm_m750/link5.dae -> /home/lanea/ros2_ws/install/mycobot_description/share/mycobot_description/urdf/myarm_m750
+[2.184s] symbolically linking /home/lanea/ros2_ws/build/mycobot_description/urdf/myarm_m750/endeffector.dae -> /home/lanea/ros2_ws/install/mycobot_description/share/mycobot_description/urdf/myarm_m750
+[2.184s] symbolically linking /home/lanea/ros2_ws/build/mycobot_description/urdf/myarm_m750/myarm_m750.urdf -> /home/lanea/ros2_ws/install/mycobot_description/share/mycobot_description/urdf/myarm_m750
+[2.184s] creating /home/lanea/ros2_ws/install/mycobot_description/share/mycobot_description/urdf/mycobot_pro_630
+[2.184s] symbolically linking /home/lanea/ros2_ws/build/mycobot_description/urdf/mycobot_pro_630/link4.dae -> /home/lanea/ros2_ws/install/mycobot_description/share/mycobot_description/urdf/mycobot_pro_630
+[2.184s] symbolically linking /home/lanea/ros2_ws/build/mycobot_description/urdf/mycobot_pro_630/pro_630_phone_original_height_no_offset.urdf -> /home/lanea/ros2_ws/install/mycobot_description/share/mycobot_description/urdf/mycobot_pro_630
+[2.185s] symbolically linking /home/lanea/ros2_ws/build/mycobot_description/urdf/mycobot_pro_630/link6.dae -> /home/lanea/ros2_ws/install/mycobot_description/share/mycobot_description/urdf/mycobot_pro_630
+[2.185s] symbolically linking /home/lanea/ros2_ws/build/mycobot_description/urdf/mycobot_pro_630/link3.dae -> /home/lanea/ros2_ws/install/mycobot_description/share/mycobot_description/urdf/mycobot_pro_630
+[2.185s] symbolically linking /home/lanea/ros2_ws/build/mycobot_description/urdf/mycobot_pro_630/link1.dae -> /home/lanea/ros2_ws/install/mycobot_description/share/mycobot_description/urdf/mycobot_pro_630
+[2.186s] symbolically linking /home/lanea/ros2_ws/build/mycobot_description/urdf/mycobot_pro_630/mycobot_pro_630.urdf -> /home/lanea/ros2_ws/install/mycobot_description/share/mycobot_description/urdf/mycobot_pro_630
+[2.186s] symbolically linking /home/lanea/ros2_ws/build/mycobot_description/urdf/mycobot_pro_630/phone_original_height.dae -> /home/lanea/ros2_ws/install/mycobot_description/share/mycobot_description/urdf/mycobot_pro_630
+[2.187s] symbolically linking /home/lanea/ros2_ws/build/mycobot_description/urdf/mycobot_pro_630/pro_630_phone_original_height.urdf -> /home/lanea/ros2_ws/install/mycobot_description/share/mycobot_description/urdf/mycobot_pro_630
+[2.188s] symbolically linking /home/lanea/ros2_ws/build/mycobot_description/urdf/mycobot_pro_630/pro_630_phone_increase_height_no_offset.urdf -> /home/lanea/ros2_ws/install/mycobot_description/share/mycobot_description/urdf/mycobot_pro_630
+[2.188s] symbolically linking /home/lanea/ros2_ws/build/mycobot_description/urdf/mycobot_pro_630/link2.dae -> /home/lanea/ros2_ws/install/mycobot_description/share/mycobot_description/urdf/mycobot_pro_630
+[2.189s] symbolically linking /home/lanea/ros2_ws/build/mycobot_description/urdf/mycobot_pro_630/pro_630_phone_increase_height.urdf -> /home/lanea/ros2_ws/install/mycobot_description/share/mycobot_description/urdf/mycobot_pro_630
+[2.189s] symbolically linking /home/lanea/ros2_ws/build/mycobot_description/urdf/mycobot_pro_630/link5.dae -> /home/lanea/ros2_ws/install/mycobot_description/share/mycobot_description/urdf/mycobot_pro_630
+[2.189s] symbolically linking /home/lanea/ros2_ws/build/mycobot_description/urdf/mycobot_pro_630/phone_increase_height.dae -> /home/lanea/ros2_ws/install/mycobot_description/share/mycobot_description/urdf/mycobot_pro_630
+[2.192s] symbolically linking /home/lanea/ros2_ws/build/mycobot_description/urdf/mycobot_pro_630/phone_stand.dae -> /home/lanea/ros2_ws/install/mycobot_description/share/mycobot_description/urdf/mycobot_pro_630
+[2.197s] symbolically linking /home/lanea/ros2_ws/build/mycobot_description/urdf/mycobot_pro_630/base.dae -> /home/lanea/ros2_ws/install/mycobot_description/share/mycobot_description/urdf/mycobot_pro_630
+[2.199s] symbolically linking /home/lanea/ros2_ws/build/mycobot_description/urdf/mycobot_pro_630/mycobot_pro_630_no_offset.urdf -> /home/lanea/ros2_ws/install/mycobot_description/share/mycobot_description/urdf/mycobot_pro_630
+[2.200s] creating /home/lanea/ros2_ws/install/mycobot_description/share/mycobot_description/urdf/mycobot_280_riscv
+[2.201s] symbolically linking /home/lanea/ros2_ws/build/mycobot_description/urdf/mycobot_280_riscv/joint5.dae -> /home/lanea/ros2_ws/install/mycobot_description/share/mycobot_description/urdf/mycobot_280_riscv
+[2.201s] symbolically linking /home/lanea/ros2_ws/build/mycobot_description/urdf/mycobot_280_riscv/mycobot_280_riscv.urdf -> /home/lanea/ros2_ws/install/mycobot_description/share/mycobot_description/urdf/mycobot_280_riscv
+[2.202s] symbolically linking /home/lanea/ros2_ws/build/mycobot_description/urdf/mycobot_280_riscv/joint6.dae -> /home/lanea/ros2_ws/install/mycobot_description/share/mycobot_description/urdf/mycobot_280_riscv
+[2.202s] symbolically linking /home/lanea/ros2_ws/build/mycobot_description/urdf/mycobot_280_riscv/mycobot_280_riscv_with_pump.urdf -> /home/lanea/ros2_ws/install/mycobot_description/share/mycobot_description/urdf/mycobot_280_riscv
+[2.202s] symbolically linking /home/lanea/ros2_ws/build/mycobot_description/urdf/mycobot_280_riscv/mycobot_280_riscv_with_camera_flange_pump.urdf -> /home/lanea/ros2_ws/install/mycobot_description/share/mycobot_description/urdf/mycobot_280_riscv
+[2.202s] symbolically linking /home/lanea/ros2_ws/build/mycobot_description/urdf/mycobot_280_riscv/joint7.dae -> /home/lanea/ros2_ws/install/mycobot_description/share/mycobot_description/urdf/mycobot_280_riscv
+[2.202s] symbolically linking /home/lanea/ros2_ws/build/mycobot_description/urdf/mycobot_280_riscv/pump_head.dae -> /home/lanea/ros2_ws/install/mycobot_description/share/mycobot_description/urdf/mycobot_280_riscv
+[2.202s] symbolically linking /home/lanea/ros2_ws/build/mycobot_description/urdf/mycobot_280_riscv/mycobot_280_riscv_with_camera_flange.urdf -> /home/lanea/ros2_ws/install/mycobot_description/share/mycobot_description/urdf/mycobot_280_riscv
+[2.202s] symbolically linking /home/lanea/ros2_ws/build/mycobot_description/urdf/mycobot_280_riscv/joint1_pi.dae -> /home/lanea/ros2_ws/install/mycobot_description/share/mycobot_description/urdf/mycobot_280_riscv
+[2.202s] symbolically linking /home/lanea/ros2_ws/build/mycobot_description/urdf/mycobot_280_riscv/joint7.png -> /home/lanea/ros2_ws/install/mycobot_description/share/mycobot_description/urdf/mycobot_280_riscv
+[2.203s] symbolically linking /home/lanea/ros2_ws/build/mycobot_description/urdf/mycobot_280_riscv/joint6.png -> /home/lanea/ros2_ws/install/mycobot_description/share/mycobot_description/urdf/mycobot_280_riscv
+[2.203s] symbolically linking /home/lanea/ros2_ws/build/mycobot_description/urdf/mycobot_280_riscv/joint3.dae -> /home/lanea/ros2_ws/install/mycobot_description/share/mycobot_description/urdf/mycobot_280_riscv
+[2.203s] symbolically linking /home/lanea/ros2_ws/build/mycobot_description/urdf/mycobot_280_riscv/joint4.png -> /home/lanea/ros2_ws/install/mycobot_description/share/mycobot_description/urdf/mycobot_280_riscv
+[2.203s] symbolically linking /home/lanea/ros2_ws/build/mycobot_description/urdf/mycobot_280_riscv/joint3.png -> /home/lanea/ros2_ws/install/mycobot_description/share/mycobot_description/urdf/mycobot_280_riscv
+[2.203s] symbolically linking /home/lanea/ros2_ws/build/mycobot_description/urdf/mycobot_280_riscv/joint2.png -> /home/lanea/ros2_ws/install/mycobot_description/share/mycobot_description/urdf/mycobot_280_riscv
+[2.204s] symbolically linking /home/lanea/ros2_ws/build/mycobot_description/urdf/mycobot_280_riscv/camera_flange.dae -> /home/lanea/ros2_ws/install/mycobot_description/share/mycobot_description/urdf/mycobot_280_riscv
+[2.205s] symbolically linking /home/lanea/ros2_ws/build/mycobot_description/urdf/mycobot_280_riscv/pump_box.dae -> /home/lanea/ros2_ws/install/mycobot_description/share/mycobot_description/urdf/mycobot_280_riscv
+[2.205s] symbolically linking /home/lanea/ros2_ws/build/mycobot_description/urdf/mycobot_280_riscv/joint5.png -> /home/lanea/ros2_ws/install/mycobot_description/share/mycobot_description/urdf/mycobot_280_riscv
+[2.206s] symbolically linking /home/lanea/ros2_ws/build/mycobot_description/urdf/mycobot_280_riscv/joint2.dae -> /home/lanea/ros2_ws/install/mycobot_description/share/mycobot_description/urdf/mycobot_280_riscv
+[2.208s] symbolically linking /home/lanea/ros2_ws/build/mycobot_description/urdf/mycobot_280_riscv/G_base.dae -> /home/lanea/ros2_ws/install/mycobot_description/share/mycobot_description/urdf/mycobot_280_riscv
+[2.208s] symbolically linking /home/lanea/ros2_ws/build/mycobot_description/urdf/mycobot_280_riscv/joint1.png -> /home/lanea/ros2_ws/install/mycobot_description/share/mycobot_description/urdf/mycobot_280_riscv
+[2.208s] symbolically linking /home/lanea/ros2_ws/build/mycobot_description/urdf/mycobot_280_riscv/joint4.dae -> /home/lanea/ros2_ws/install/mycobot_description/share/mycobot_description/urdf/mycobot_280_riscv
+[2.208s] creating /home/lanea/ros2_ws/install/mycobot_description/share/mycobot_description/urdf/mycobot_280_rdkx5
+[2.208s] symbolically linking /home/lanea/ros2_ws/build/mycobot_description/urdf/mycobot_280_rdkx5/joint5.dae -> /home/lanea/ros2_ws/install/mycobot_description/share/mycobot_description/urdf/mycobot_280_rdkx5
+[2.208s] symbolically linking /home/lanea/ros2_ws/build/mycobot_description/urdf/mycobot_280_rdkx5/joint6.dae -> /home/lanea/ros2_ws/install/mycobot_description/share/mycobot_description/urdf/mycobot_280_rdkx5
+[2.208s] symbolically linking /home/lanea/ros2_ws/build/mycobot_description/urdf/mycobot_280_rdkx5/joint7.dae -> /home/lanea/ros2_ws/install/mycobot_description/share/mycobot_description/urdf/mycobot_280_rdkx5
+[2.208s] symbolically linking /home/lanea/ros2_ws/build/mycobot_description/urdf/mycobot_280_rdkx5/joint7.png -> /home/lanea/ros2_ws/install/mycobot_description/share/mycobot_description/urdf/mycobot_280_rdkx5
+[2.209s] symbolically linking /home/lanea/ros2_ws/build/mycobot_description/urdf/mycobot_280_rdkx5/mycobot_280_rdkx5_adaptive_gripper.urdf -> /home/lanea/ros2_ws/install/mycobot_description/share/mycobot_description/urdf/mycobot_280_rdkx5
+[2.209s] symbolically linking /home/lanea/ros2_ws/build/mycobot_description/urdf/mycobot_280_rdkx5/joint6.png -> /home/lanea/ros2_ws/install/mycobot_description/share/mycobot_description/urdf/mycobot_280_rdkx5
+[2.209s] symbolically linking /home/lanea/ros2_ws/build/mycobot_description/urdf/mycobot_280_rdkx5/joint3.dae -> /home/lanea/ros2_ws/install/mycobot_description/share/mycobot_description/urdf/mycobot_280_rdkx5
+[2.209s] symbolically linking /home/lanea/ros2_ws/build/mycobot_description/urdf/mycobot_280_rdkx5/joint4.png -> /home/lanea/ros2_ws/install/mycobot_description/share/mycobot_description/urdf/mycobot_280_rdkx5
+[2.209s] symbolically linking /home/lanea/ros2_ws/build/mycobot_description/urdf/mycobot_280_rdkx5/joint3.png -> /home/lanea/ros2_ws/install/mycobot_description/share/mycobot_description/urdf/mycobot_280_rdkx5
+[2.210s] symbolically linking /home/lanea/ros2_ws/build/mycobot_description/urdf/mycobot_280_rdkx5/joint2.png -> /home/lanea/ros2_ws/install/mycobot_description/share/mycobot_description/urdf/mycobot_280_rdkx5
+[2.211s] symbolically linking /home/lanea/ros2_ws/build/mycobot_description/urdf/mycobot_280_rdkx5/joint1_rdkx5.dae -> /home/lanea/ros2_ws/install/mycobot_description/share/mycobot_description/urdf/mycobot_280_rdkx5
+[2.211s] symbolically linking /home/lanea/ros2_ws/build/mycobot_description/urdf/mycobot_280_rdkx5/mycobot_280_rdkx5.urdf -> /home/lanea/ros2_ws/install/mycobot_description/share/mycobot_description/urdf/mycobot_280_rdkx5
+[2.211s] symbolically linking /home/lanea/ros2_ws/build/mycobot_description/urdf/mycobot_280_rdkx5/joint5.png -> /home/lanea/ros2_ws/install/mycobot_description/share/mycobot_description/urdf/mycobot_280_rdkx5
+[2.211s] symbolically linking /home/lanea/ros2_ws/build/mycobot_description/urdf/mycobot_280_rdkx5/joint2.dae -> /home/lanea/ros2_ws/install/mycobot_description/share/mycobot_description/urdf/mycobot_280_rdkx5
+[2.211s] symbolically linking /home/lanea/ros2_ws/build/mycobot_description/urdf/mycobot_280_rdkx5/joint1.png -> /home/lanea/ros2_ws/install/mycobot_description/share/mycobot_description/urdf/mycobot_280_rdkx5
+[2.212s] symbolically linking /home/lanea/ros2_ws/build/mycobot_description/urdf/mycobot_280_rdkx5/joint4.dae -> /home/lanea/ros2_ws/install/mycobot_description/share/mycobot_description/urdf/mycobot_280_rdkx5
+[2.213s] creating /home/lanea/ros2_ws/install/mycobot_description/share/mycobot_description/urdf/mycobot_320_riscv
+[2.213s] symbolically linking /home/lanea/ros2_ws/build/mycobot_description/urdf/mycobot_320_riscv/link4.dae -> /home/lanea/ros2_ws/install/mycobot_description/share/mycobot_description/urdf/mycobot_320_riscv
+[2.213s] symbolically linking /home/lanea/ros2_ws/build/mycobot_description/urdf/mycobot_320_riscv/link6.dae -> /home/lanea/ros2_ws/install/mycobot_description/share/mycobot_description/urdf/mycobot_320_riscv
+[2.213s] symbolically linking /home/lanea/ros2_ws/build/mycobot_description/urdf/mycobot_320_riscv/link3.dae -> /home/lanea/ros2_ws/install/mycobot_description/share/mycobot_description/urdf/mycobot_320_riscv
+[2.213s] symbolically linking /home/lanea/ros2_ws/build/mycobot_description/urdf/mycobot_320_riscv/link1.dae -> /home/lanea/ros2_ws/install/mycobot_description/share/mycobot_description/urdf/mycobot_320_riscv
+[2.214s] symbolically linking /home/lanea/ros2_ws/build/mycobot_description/urdf/mycobot_320_riscv/link2.dae -> /home/lanea/ros2_ws/install/mycobot_description/share/mycobot_description/urdf/mycobot_320_riscv
+[2.215s] symbolically linking /home/lanea/ros2_ws/build/mycobot_description/urdf/mycobot_320_riscv/link5.dae -> /home/lanea/ros2_ws/install/mycobot_description/share/mycobot_description/urdf/mycobot_320_riscv
+[2.216s] symbolically linking /home/lanea/ros2_ws/build/mycobot_description/urdf/mycobot_320_riscv/mycobot_320_riscv.urdf -> /home/lanea/ros2_ws/install/mycobot_description/share/mycobot_description/urdf/mycobot_320_riscv
+[2.217s] symbolically linking /home/lanea/ros2_ws/build/mycobot_description/urdf/mycobot_320_riscv/base.dae -> /home/lanea/ros2_ws/install/mycobot_description/share/mycobot_description/urdf/mycobot_320_riscv
+[2.217s] creating /home/lanea/ros2_ws/install/mycobot_description/share/mycobot_description/urdf/adaptive_gripper
+[2.218s] symbolically linking /home/lanea/ros2_ws/build/mycobot_description/urdf/adaptive_gripper/mycobot_adaptive_gripper.xacro -> /home/lanea/ros2_ws/install/mycobot_description/share/mycobot_description/urdf/adaptive_gripper
+[2.219s] symbolically linking /home/lanea/ros2_ws/build/mycobot_description/urdf/adaptive_gripper/gripper_base.dae -> /home/lanea/ros2_ws/install/mycobot_description/share/mycobot_description/urdf/adaptive_gripper
+[2.219s] symbolically linking /home/lanea/ros2_ws/build/mycobot_description/urdf/adaptive_gripper/gripper_right1.dae -> /home/lanea/ros2_ws/install/mycobot_description/share/mycobot_description/urdf/adaptive_gripper
+[2.219s] symbolically linking /home/lanea/ros2_ws/build/mycobot_description/urdf/adaptive_gripper/gripper_right2.dae -> /home/lanea/ros2_ws/install/mycobot_description/share/mycobot_description/urdf/adaptive_gripper
+[2.219s] symbolically linking /home/lanea/ros2_ws/build/mycobot_description/urdf/adaptive_gripper/gripper_right3.dae -> /home/lanea/ros2_ws/install/mycobot_description/share/mycobot_description/urdf/adaptive_gripper
+[2.219s] symbolically linking /home/lanea/ros2_ws/build/mycobot_description/urdf/adaptive_gripper/mycobot_adaptive_gripper.urdf -> /home/lanea/ros2_ws/install/mycobot_description/share/mycobot_description/urdf/adaptive_gripper
+[2.220s] symbolically linking /home/lanea/ros2_ws/build/mycobot_description/urdf/adaptive_gripper/gripper_left2.dae -> /home/lanea/ros2_ws/install/mycobot_description/share/mycobot_description/urdf/adaptive_gripper
+[2.220s] symbolically linking /home/lanea/ros2_ws/build/mycobot_description/urdf/adaptive_gripper/gripper_left1.dae -> /home/lanea/ros2_ws/install/mycobot_description/share/mycobot_description/urdf/adaptive_gripper
+[2.221s] symbolically linking /home/lanea/ros2_ws/build/mycobot_description/urdf/adaptive_gripper/gripper_left3.dae -> /home/lanea/ros2_ws/install/mycobot_description/share/mycobot_description/urdf/adaptive_gripper
+[2.221s] creating /home/lanea/ros2_ws/install/mycobot_description/share/mycobot_description/urdf/mycobot_280_arduino
+[2.222s] symbolically linking /home/lanea/ros2_ws/build/mycobot_description/urdf/mycobot_280_arduino/joint5.dae -> /home/lanea/ros2_ws/install/mycobot_description/share/mycobot_description/urdf/mycobot_280_arduino
+[2.222s] symbolically linking /home/lanea/ros2_ws/build/mycobot_description/urdf/mycobot_280_arduino/mycobot_280_arduino_adaptive_gripper.urdf -> /home/lanea/ros2_ws/install/mycobot_description/share/mycobot_description/urdf/mycobot_280_arduino
+[2.222s] symbolically linking /home/lanea/ros2_ws/build/mycobot_description/urdf/mycobot_280_arduino/joint1.dae -> /home/lanea/ros2_ws/install/mycobot_description/share/mycobot_description/urdf/mycobot_280_arduino
+[2.223s] symbolically linking /home/lanea/ros2_ws/build/mycobot_description/urdf/mycobot_280_arduino/mycobot_280_arduino.urdf -> /home/lanea/ros2_ws/install/mycobot_description/share/mycobot_description/urdf/mycobot_280_arduino
+[2.224s] symbolically linking /home/lanea/ros2_ws/build/mycobot_description/urdf/mycobot_280_arduino/joint6.dae -> /home/lanea/ros2_ws/install/mycobot_description/share/mycobot_description/urdf/mycobot_280_arduino
+[2.224s] symbolically linking /home/lanea/ros2_ws/build/mycobot_description/urdf/mycobot_280_arduino/joint7.dae -> /home/lanea/ros2_ws/install/mycobot_description/share/mycobot_description/urdf/mycobot_280_arduino
+[2.225s] symbolically linking /home/lanea/ros2_ws/build/mycobot_description/urdf/mycobot_280_arduino/joint7.png -> /home/lanea/ros2_ws/install/mycobot_description/share/mycobot_description/urdf/mycobot_280_arduino
+[2.225s] symbolically linking /home/lanea/ros2_ws/build/mycobot_description/urdf/mycobot_280_arduino/joint6.png -> /home/lanea/ros2_ws/install/mycobot_description/share/mycobot_description/urdf/mycobot_280_arduino
+[2.226s] symbolically linking /home/lanea/ros2_ws/build/mycobot_description/urdf/mycobot_280_arduino/joint3.dae -> /home/lanea/ros2_ws/install/mycobot_description/share/mycobot_description/urdf/mycobot_280_arduino
+[2.226s] symbolically linking /home/lanea/ros2_ws/build/mycobot_description/urdf/mycobot_280_arduino/joint4.png -> /home/lanea/ros2_ws/install/mycobot_description/share/mycobot_description/urdf/mycobot_280_arduino
+[2.227s] symbolically linking /home/lanea/ros2_ws/build/mycobot_description/urdf/mycobot_280_arduino/joint3.png -> /home/lanea/ros2_ws/install/mycobot_description/share/mycobot_description/urdf/mycobot_280_arduino
+[2.228s] symbolically linking /home/lanea/ros2_ws/build/mycobot_description/urdf/mycobot_280_arduino/joint2.png -> /home/lanea/ros2_ws/install/mycobot_description/share/mycobot_description/urdf/mycobot_280_arduino
+[2.228s] symbolically linking /home/lanea/ros2_ws/build/mycobot_description/urdf/mycobot_280_arduino/joint5.png -> /home/lanea/ros2_ws/install/mycobot_description/share/mycobot_description/urdf/mycobot_280_arduino
+[2.229s] symbolically linking /home/lanea/ros2_ws/build/mycobot_description/urdf/mycobot_280_arduino/joint2.dae -> /home/lanea/ros2_ws/install/mycobot_description/share/mycobot_description/urdf/mycobot_280_arduino
+[2.229s] symbolically linking /home/lanea/ros2_ws/build/mycobot_description/urdf/mycobot_280_arduino/G_base.dae -> /home/lanea/ros2_ws/install/mycobot_description/share/mycobot_description/urdf/mycobot_280_arduino
+[2.229s] symbolically linking /home/lanea/ros2_ws/build/mycobot_description/urdf/mycobot_280_arduino/joint1.png -> /home/lanea/ros2_ws/install/mycobot_description/share/mycobot_description/urdf/mycobot_280_arduino
+[2.230s] symbolically linking /home/lanea/ros2_ws/build/mycobot_description/urdf/mycobot_280_arduino/joint4.dae -> /home/lanea/ros2_ws/install/mycobot_description/share/mycobot_description/urdf/mycobot_280_arduino
+[2.232s] creating /home/lanea/ros2_ws/install/mycobot_description/share/mycobot_description/urdf/pro_adaptive_gripper
+[2.232s] symbolically linking /home/lanea/ros2_ws/build/mycobot_description/urdf/pro_adaptive_gripper/mycobot_pro_adaptive_gripper_new.urdf -> /home/lanea/ros2_ws/install/mycobot_description/share/mycobot_description/urdf/pro_adaptive_gripper
+[2.233s] symbolically linking /home/lanea/ros2_ws/build/mycobot_description/urdf/pro_adaptive_gripper/gripper_base.dae -> /home/lanea/ros2_ws/install/mycobot_description/share/mycobot_description/urdf/pro_adaptive_gripper
+[2.234s] symbolically linking /home/lanea/ros2_ws/build/mycobot_description/urdf/pro_adaptive_gripper/gripper_right1.dae -> /home/lanea/ros2_ws/install/mycobot_description/share/mycobot_description/urdf/pro_adaptive_gripper
+[2.234s] symbolically linking /home/lanea/ros2_ws/build/mycobot_description/urdf/pro_adaptive_gripper/gripper_right2.dae -> /home/lanea/ros2_ws/install/mycobot_description/share/mycobot_description/urdf/pro_adaptive_gripper
+[2.234s] symbolically linking /home/lanea/ros2_ws/build/mycobot_description/urdf/pro_adaptive_gripper/pro_camera_flange.dae -> /home/lanea/ros2_ws/install/mycobot_description/share/mycobot_description/urdf/pro_adaptive_gripper
+[2.234s] symbolically linking /home/lanea/ros2_ws/build/mycobot_description/urdf/pro_adaptive_gripper/gripper_right3.dae -> /home/lanea/ros2_ws/install/mycobot_description/share/mycobot_description/urdf/pro_adaptive_gripper
+[2.234s] symbolically linking /home/lanea/ros2_ws/build/mycobot_description/urdf/pro_adaptive_gripper/gripper_left2.dae -> /home/lanea/ros2_ws/install/mycobot_description/share/mycobot_description/urdf/pro_adaptive_gripper
+[2.235s] symbolically linking /home/lanea/ros2_ws/build/mycobot_description/urdf/pro_adaptive_gripper/pro_gripper_camera_flange.urdf -> /home/lanea/ros2_ws/install/mycobot_description/share/mycobot_description/urdf/pro_adaptive_gripper
+[2.235s] symbolically linking /home/lanea/ros2_ws/build/mycobot_description/urdf/pro_adaptive_gripper/gripper_left1.dae -> /home/lanea/ros2_ws/install/mycobot_description/share/mycobot_description/urdf/pro_adaptive_gripper
+[2.235s] symbolically linking /home/lanea/ros2_ws/build/mycobot_description/urdf/pro_adaptive_gripper/gripper_left3.dae -> /home/lanea/ros2_ws/install/mycobot_description/share/mycobot_description/urdf/pro_adaptive_gripper
+[2.235s] creating /home/lanea/ros2_ws/install/mycobot_description/share/mycobot_description/urdf/pro_force_gripper
+[2.235s] symbolically linking /home/lanea/ros2_ws/build/mycobot_description/urdf/pro_force_gripper/pro_gripper_base.dae -> /home/lanea/ros2_ws/install/mycobot_description/share/mycobot_description/urdf/pro_force_gripper
+[2.236s] symbolically linking /home/lanea/ros2_ws/build/mycobot_description/urdf/pro_force_gripper/mygripper_f100_connection.dae -> /home/lanea/ros2_ws/install/mycobot_description/share/mycobot_description/urdf/pro_force_gripper
+[2.236s] symbolically linking /home/lanea/ros2_ws/build/mycobot_description/urdf/pro_force_gripper/pro_gripper_left2.dae -> /home/lanea/ros2_ws/install/mycobot_description/share/mycobot_description/urdf/pro_force_gripper
+[2.236s] symbolically linking /home/lanea/ros2_ws/build/mycobot_description/urdf/pro_force_gripper/pro_gripper_right1.dae -> /home/lanea/ros2_ws/install/mycobot_description/share/mycobot_description/urdf/pro_force_gripper
+[2.236s] symbolically linking /home/lanea/ros2_ws/build/mycobot_description/urdf/pro_force_gripper/pro_gripper_left3.dae -> /home/lanea/ros2_ws/install/mycobot_description/share/mycobot_description/urdf/pro_force_gripper
+[2.236s] symbolically linking /home/lanea/ros2_ws/build/mycobot_description/urdf/pro_force_gripper/pro_gripper_right3.dae -> /home/lanea/ros2_ws/install/mycobot_description/share/mycobot_description/urdf/pro_force_gripper
+[2.236s] symbolically linking /home/lanea/ros2_ws/build/mycobot_description/urdf/pro_force_gripper/pro_gripper_left1.dae -> /home/lanea/ros2_ws/install/mycobot_description/share/mycobot_description/urdf/pro_force_gripper
+[2.237s] symbolically linking /home/lanea/ros2_ws/build/mycobot_description/urdf/pro_force_gripper/pro_gripper_right2.dae -> /home/lanea/ros2_ws/install/mycobot_description/share/mycobot_description/urdf/pro_force_gripper
+[2.237s] creating /home/lanea/ros2_ws/install/mycobot_description/share/mycobot_description/urdf/mycobot_pro_450
+[2.238s] symbolically linking /home/lanea/ros2_ws/build/mycobot_description/urdf/mycobot_pro_450/mycobot_pro_450_force_gripper.urdf -> /home/lanea/ros2_ws/install/mycobot_description/share/mycobot_description/urdf/mycobot_pro_450
+[2.238s] symbolically linking /home/lanea/ros2_ws/build/mycobot_description/urdf/mycobot_pro_450/PRO450_J5.dae -> /home/lanea/ros2_ws/install/mycobot_description/share/mycobot_description/urdf/mycobot_pro_450
+[2.239s] symbolically linking /home/lanea/ros2_ws/build/mycobot_description/urdf/mycobot_pro_450/PRO450_J4.dae -> /home/lanea/ros2_ws/install/mycobot_description/share/mycobot_description/urdf/mycobot_pro_450
+[2.239s] symbolically linking /home/lanea/ros2_ws/build/mycobot_description/urdf/mycobot_pro_450/PRO450_J6.dae -> /home/lanea/ros2_ws/install/mycobot_description/share/mycobot_description/urdf/mycobot_pro_450
+[2.239s] symbolically linking /home/lanea/ros2_ws/build/mycobot_description/urdf/mycobot_pro_450/PRO450_J1.dae -> /home/lanea/ros2_ws/install/mycobot_description/share/mycobot_description/urdf/mycobot_pro_450
+[2.239s] symbolically linking /home/lanea/ros2_ws/build/mycobot_description/urdf/mycobot_pro_450/PRO450_J6_end.dae -> /home/lanea/ros2_ws/install/mycobot_description/share/mycobot_description/urdf/mycobot_pro_450
+[2.239s] symbolically linking /home/lanea/ros2_ws/build/mycobot_description/urdf/mycobot_pro_450/mycobot_pro_450.urdf -> /home/lanea/ros2_ws/install/mycobot_description/share/mycobot_description/urdf/mycobot_pro_450
+[2.239s] symbolically linking /home/lanea/ros2_ws/build/mycobot_description/urdf/mycobot_pro_450/PRO450_J2.dae -> /home/lanea/ros2_ws/install/mycobot_description/share/mycobot_description/urdf/mycobot_pro_450
+[2.239s] symbolically linking /home/lanea/ros2_ws/build/mycobot_description/urdf/mycobot_pro_450/PRO450_J3.dae -> /home/lanea/ros2_ws/install/mycobot_description/share/mycobot_description/urdf/mycobot_pro_450
+[2.285s] Invoked command in '/home/lanea/ros2_ws/build/mycobot_description' returned '0': PYTHONPATH=/home/lanea/ros2_ws/build/mycobot_description/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/lanea/ros2_ws/install/mycobot_description/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/lanea/ros2_ws/build/mycobot_description/build --no-deps symlink_data
