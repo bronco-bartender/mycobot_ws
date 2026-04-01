@@ -1,0 +1,20 @@
+[6.188s] Invoking command in '/home/lanea/ros2_ws/build/mybuddy': AMENT_PREFIX_PATH=/home/lanea/ros2_ws/install/mycobot_description:${AMENT_PREFIX_PATH} PYTHONPATH=/home/lanea/ros2_ws/build/mybuddy/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/lanea/ros2_ws/install/mybuddy/lib/python3.10/site-packages:/home/lanea/ros2_ws/build/mycobot_description:/home/lanea/ros2_ws/install/mycobot_description/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/lanea/ros2_ws/build/mybuddy/build --no-deps symlink_data
+[7.817s] running develop
+[8.621s] running egg_info
+[8.622s] writing mybuddy.egg-info/PKG-INFO
+[8.624s] writing dependency_links to mybuddy.egg-info/dependency_links.txt
+[8.626s] writing entry points to mybuddy.egg-info/entry_points.txt
+[8.627s] writing requirements to mybuddy.egg-info/requires.txt
+[8.628s] writing top-level names to mybuddy.egg-info/top_level.txt
+[8.635s] reading manifest file 'mybuddy.egg-info/SOURCES.txt'
+[8.642s] writing manifest file 'mybuddy.egg-info/SOURCES.txt'
+[8.654s] running build_ext
+[8.660s] Creating /home/lanea/ros2_ws/install/mybuddy/lib/python3.10/site-packages/mybuddy.egg-link (link to .)
+[8.661s] Installing follow_display script to /home/lanea/ros2_ws/install/mybuddy/lib/mybuddy
+[8.663s] Installing listen_real script to /home/lanea/ros2_ws/install/mybuddy/lib/mybuddy
+[8.664s] Installing listen_real_of_topic script to /home/lanea/ros2_ws/install/mybuddy/lib/mybuddy
+[8.667s] Installing slider_control script to /home/lanea/ros2_ws/install/mybuddy/lib/mybuddy
+[8.667s] 
+[8.667s] Installed /home/lanea/ros2_ws/build/mybuddy
+[8.667s] running symlink_data
+[9.483s] Invoked command in '/home/lanea/ros2_ws/build/mybuddy' returned '0': AMENT_PREFIX_PATH=/home/lanea/ros2_ws/install/mycobot_description:${AMENT_PREFIX_PATH} PYTHONPATH=/home/lanea/ros2_ws/build/mybuddy/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/lanea/ros2_ws/install/mybuddy/lib/python3.10/site-packages:/home/lanea/ros2_ws/build/mycobot_description:/home/lanea/ros2_ws/install/mycobot_description/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/lanea/ros2_ws/build/mybuddy/build --no-deps symlink_data

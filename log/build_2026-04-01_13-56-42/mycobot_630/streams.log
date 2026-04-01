@@ -1,0 +1,17 @@
+[5.433s] Invoking command in '/home/lanea/ros2_ws/build/mycobot_630': AMENT_PREFIX_PATH=/home/lanea/ros2_ws/install/mycobot_description:${AMENT_PREFIX_PATH} PYTHONPATH=/home/lanea/ros2_ws/build/mycobot_630/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/lanea/ros2_ws/install/mycobot_630/lib/python3.10/site-packages:/home/lanea/ros2_ws/build/mycobot_description:/home/lanea/ros2_ws/install/mycobot_description/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/lanea/ros2_ws/build/mycobot_630/build --no-deps symlink_data
+[6.632s] running develop
+[6.942s] running egg_info
+[6.942s] writing mycobot_630.egg-info/PKG-INFO
+[6.942s] writing dependency_links to mycobot_630.egg-info/dependency_links.txt
+[6.942s] writing entry points to mycobot_630.egg-info/entry_points.txt
+[6.942s] writing requirements to mycobot_630.egg-info/requires.txt
+[6.942s] writing top-level names to mycobot_630.egg-info/top_level.txt
+[6.945s] reading manifest file 'mycobot_630.egg-info/SOURCES.txt'
+[6.949s] writing manifest file 'mycobot_630.egg-info/SOURCES.txt'
+[6.949s] running build_ext
+[6.949s] Creating /home/lanea/ros2_ws/install/mycobot_630/lib/python3.10/site-packages/mycobot-630.egg-link (link to .)
+[6.949s] Installing slider_control script to /home/lanea/ros2_ws/install/mycobot_630/lib/mycobot_630
+[6.950s] 
+[6.950s] Installed /home/lanea/ros2_ws/build/mycobot_630
+[6.950s] running symlink_data
+[7.246s] Invoked command in '/home/lanea/ros2_ws/build/mycobot_630' returned '0': AMENT_PREFIX_PATH=/home/lanea/ros2_ws/install/mycobot_description:${AMENT_PREFIX_PATH} PYTHONPATH=/home/lanea/ros2_ws/build/mycobot_630/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/lanea/ros2_ws/install/mycobot_630/lib/python3.10/site-packages:/home/lanea/ros2_ws/build/mycobot_description:/home/lanea/ros2_ws/install/mycobot_description/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/lanea/ros2_ws/build/mycobot_630/build --no-deps symlink_data

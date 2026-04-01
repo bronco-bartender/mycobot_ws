@@ -143,6 +143,7 @@ urdf/mycobot_280_m5/joint7.dae
 urdf/mycobot_280_m5/joint7.png
 urdf/mycobot_280_m5/mycobot_280_m5.urdf
 urdf/mycobot_280_m5/mycobot_280_m5_adaptive_gripper.urdf
+urdf/mycobot_280_m5/mycobot_280_m5_holding.urdf
 urdf/mycobot_280_m5/mycobot_280_m5_with_camera_flange.urdf
 urdf/mycobot_280_m5/mycobot_280_m5_with_camera_flange_pump.urdf
 urdf/mycobot_280_m5/mycobot_280_m5_with_pump.urdf

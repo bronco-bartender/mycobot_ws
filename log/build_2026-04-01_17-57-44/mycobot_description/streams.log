@@ -1,0 +1,16 @@
+[2.744s] Invoking command in '/home/lanea/ros2_ws/build/mycobot_description': PYTHONPATH=/home/lanea/ros2_ws/build/mycobot_description/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/lanea/ros2_ws/install/mycobot_description/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/lanea/ros2_ws/build/mycobot_description/build --no-deps symlink_data
+[3.376s] running develop
+[3.781s] running egg_info
+[3.781s] writing mycobot_description.egg-info/PKG-INFO
+[3.782s] writing dependency_links to mycobot_description.egg-info/dependency_links.txt
+[3.783s] writing entry points to mycobot_description.egg-info/entry_points.txt
+[3.783s] writing requirements to mycobot_description.egg-info/requires.txt
+[3.784s] writing top-level names to mycobot_description.egg-info/top_level.txt
+[3.794s] reading manifest file 'mycobot_description.egg-info/SOURCES.txt'
+[3.813s] writing manifest file 'mycobot_description.egg-info/SOURCES.txt'
+[3.824s] running build_ext
+[3.826s] Creating /home/lanea/ros2_ws/install/mycobot_description/lib/python3.10/site-packages/mycobot-description.egg-link (link to .)
+[3.833s] 
+[3.833s] Installed /home/lanea/ros2_ws/build/mycobot_description
+[3.833s] running symlink_data
+[4.720s] Invoked command in '/home/lanea/ros2_ws/build/mycobot_description' returned '0': PYTHONPATH=/home/lanea/ros2_ws/build/mycobot_description/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/lanea/ros2_ws/install/mycobot_description/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/lanea/ros2_ws/build/mycobot_description/build --no-deps symlink_data

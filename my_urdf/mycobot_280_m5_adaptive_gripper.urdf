@@ -390,7 +390,7 @@
   <link name="beer_can">
     <visual>
       <geometry>
-        <cylinder radius="0.033" length="0.122"/>
+        <cylinder radius="0.018" length="0.122"/>
       </geometry>
       <origin xyz="0 0 0" rpy="0 0 0"/>
       <material name="gold">
@@ -404,12 +404,11 @@
     </collision>
   </link>
 
-  <!-- Beer can sits on table: table top = 0.01, half can height = 0.061, total = 0.071 -->
-  <joint name="table_to_beer_can" type="fixed">
+<joint name="table_to_beer_can" type="fixed">
     <parent link="table"/>
     <child link="beer_can"/>
-    <origin xyz="0.05 0.0 0.071" rpy="0 0 0"/>
-  </joint>
+   <origin xyz="0.15 0.05 0.071" rpy="0 0 0"/>
+</joint>
 
   <!-- ========== CUP ========== -->
 
@@ -434,7 +433,7 @@
   <joint name="table_to_cup" type="fixed">
     <parent link="table"/>
     <child link="cup"/>
-    <origin xyz="0.2 0.0 0.055" rpy="0 0 0"/>
+<origin xyz="0.15 -0.1 0.055" rpy="0 0 0"/>
   </joint>
 
 </robot>

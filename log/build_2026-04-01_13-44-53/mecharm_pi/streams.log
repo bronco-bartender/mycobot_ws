@@ -1,0 +1,24 @@
+[6.188s] Invoking command in '/home/lanea/ros2_ws/build/mecharm_pi': AMENT_PREFIX_PATH=/home/lanea/ros2_ws/install/mycobot_description:${AMENT_PREFIX_PATH} PYTHONPATH=/home/lanea/ros2_ws/build/mecharm_pi/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/lanea/ros2_ws/install/mecharm_pi/lib/python3.10/site-packages:/home/lanea/ros2_ws/build/mycobot_description:/home/lanea/ros2_ws/install/mycobot_description/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/lanea/ros2_ws/build/mecharm_pi/build --no-deps symlink_data
+[7.915s] running develop
+[8.673s] running egg_info
+[8.677s] writing mecharm_pi.egg-info/PKG-INFO
+[8.677s] writing dependency_links to mecharm_pi.egg-info/dependency_links.txt
+[8.677s] writing entry points to mecharm_pi.egg-info/entry_points.txt
+[8.677s] writing requirements to mecharm_pi.egg-info/requires.txt
+[8.679s] writing top-level names to mecharm_pi.egg-info/top_level.txt
+[8.696s] reading manifest file 'mecharm_pi.egg-info/SOURCES.txt'
+[8.702s] writing manifest file 'mecharm_pi.egg-info/SOURCES.txt'
+[8.707s] running build_ext
+[8.709s] Creating /home/lanea/ros2_ws/install/mecharm_pi/lib/python3.10/site-packages/mecharm-pi.egg-link (link to .)
+[8.715s] Installing follow_display script to /home/lanea/ros2_ws/install/mecharm_pi/lib/mecharm_pi
+[8.721s] Installing listen_real script to /home/lanea/ros2_ws/install/mecharm_pi/lib/mecharm_pi
+[8.724s] Installing listen_real_of_topic script to /home/lanea/ros2_ws/install/mecharm_pi/lib/mecharm_pi
+[8.729s] Installing listen_real_service script to /home/lanea/ros2_ws/install/mecharm_pi/lib/mecharm_pi
+[8.730s] Installing simple_gui script to /home/lanea/ros2_ws/install/mecharm_pi/lib/mecharm_pi
+[8.732s] Installing slider_control script to /home/lanea/ros2_ws/install/mecharm_pi/lib/mecharm_pi
+[8.732s] Installing slider_control_adaptive_gripper script to /home/lanea/ros2_ws/install/mecharm_pi/lib/mecharm_pi
+[8.732s] Installing teleop_keyboard script to /home/lanea/ros2_ws/install/mecharm_pi/lib/mecharm_pi
+[8.732s] 
+[8.733s] Installed /home/lanea/ros2_ws/build/mecharm_pi
+[8.734s] running symlink_data
+[9.697s] Invoked command in '/home/lanea/ros2_ws/build/mecharm_pi' returned '0': AMENT_PREFIX_PATH=/home/lanea/ros2_ws/install/mycobot_description:${AMENT_PREFIX_PATH} PYTHONPATH=/home/lanea/ros2_ws/build/mecharm_pi/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/lanea/ros2_ws/install/mecharm_pi/lib/python3.10/site-packages:/home/lanea/ros2_ws/build/mycobot_description:/home/lanea/ros2_ws/install/mycobot_description/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/lanea/ros2_ws/build/mecharm_pi/build --no-deps symlink_data

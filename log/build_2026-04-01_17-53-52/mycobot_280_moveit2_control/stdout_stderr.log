@@ -1,0 +1,17 @@
+running develop
+running egg_info
+writing mycobot_280_moveit2_control.egg-info/PKG-INFO
+writing dependency_links to mycobot_280_moveit2_control.egg-info/dependency_links.txt
+writing entry points to mycobot_280_moveit2_control.egg-info/entry_points.txt
+writing requirements to mycobot_280_moveit2_control.egg-info/requires.txt
+writing top-level names to mycobot_280_moveit2_control.egg-info/top_level.txt
+reading manifest file 'mycobot_280_moveit2_control.egg-info/SOURCES.txt'
+writing manifest file 'mycobot_280_moveit2_control.egg-info/SOURCES.txt'
+running build_ext
+Creating /home/lanea/ros2_ws/install/mycobot_280_moveit2_control/lib/python3.10/site-packages/mycobot-280-moveit2-control.egg-link (link to .)
+Installing sync_plan script to /home/lanea/ros2_ws/install/mycobot_280_moveit2_control/lib/mycobot_280_moveit2_control
+Installing sync_plan_arduino script to /home/lanea/ros2_ws/install/mycobot_280_moveit2_control/lib/mycobot_280_moveit2_control
+Installing sync_plan_rdkx5 script to /home/lanea/ros2_ws/install/mycobot_280_moveit2_control/lib/mycobot_280_moveit2_control
+
+Installed /home/lanea/ros2_ws/build/mycobot_280_moveit2_control
+running symlink_data

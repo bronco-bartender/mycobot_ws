@@ -1,0 +1,17 @@
+[2.446s] Invoking command in '/home/lanea/ros2_ws/build/ultraarm': AMENT_PREFIX_PATH=/home/lanea/ros2_ws/install/mycobot_description:${AMENT_PREFIX_PATH} PYTHONPATH=/home/lanea/ros2_ws/build/ultraarm/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/lanea/ros2_ws/install/ultraarm/lib/python3.10/site-packages:/home/lanea/ros2_ws/build/mycobot_description:/home/lanea/ros2_ws/install/mycobot_description/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/lanea/ros2_ws/build/ultraarm/build --no-deps symlink_data
+[2.679s] running develop
+[2.837s] running egg_info
+[2.837s] writing ultraarm.egg-info/PKG-INFO
+[2.838s] writing dependency_links to ultraarm.egg-info/dependency_links.txt
+[2.838s] writing entry points to ultraarm.egg-info/entry_points.txt
+[2.839s] writing requirements to ultraarm.egg-info/requires.txt
+[2.839s] writing top-level names to ultraarm.egg-info/top_level.txt
+[2.842s] reading manifest file 'ultraarm.egg-info/SOURCES.txt'
+[2.843s] writing manifest file 'ultraarm.egg-info/SOURCES.txt'
+[2.845s] running build_ext
+[2.845s] Creating /home/lanea/ros2_ws/install/ultraarm/lib/python3.10/site-packages/ultraarm.egg-link (link to .)
+[2.846s] Installing slider_control script to /home/lanea/ros2_ws/install/ultraarm/lib/ultraarm
+[2.847s] 
+[2.847s] Installed /home/lanea/ros2_ws/build/ultraarm
+[2.847s] running symlink_data
+[2.888s] Invoked command in '/home/lanea/ros2_ws/build/ultraarm' returned '0': AMENT_PREFIX_PATH=/home/lanea/ros2_ws/install/mycobot_description:${AMENT_PREFIX_PATH} PYTHONPATH=/home/lanea/ros2_ws/build/ultraarm/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/lanea/ros2_ws/install/ultraarm/lib/python3.10/site-packages:/home/lanea/ros2_ws/build/mycobot_description:/home/lanea/ros2_ws/install/mycobot_description/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/lanea/ros2_ws/build/ultraarm/build --no-deps symlink_data

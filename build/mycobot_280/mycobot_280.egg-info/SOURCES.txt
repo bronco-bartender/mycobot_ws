@@ -3,6 +3,7 @@ setup.cfg
 setup.py
 config/mycobot.rviz
 config/mycobot_with_marker.rviz
+launch/beer_pour.launch.py
 launch/mycobot_follow.launch.py
 launch/simple_gui.launch.py
 launch/simple_gui_pump.launch.py

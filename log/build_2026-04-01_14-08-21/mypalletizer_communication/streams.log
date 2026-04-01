@@ -1,0 +1,19 @@
+[8.283s] Invoking command in '/home/lanea/ros2_ws/build/mypalletizer_communication': CMAKE_PREFIX_PATH=/home/lanea/ros2_ws/install/mypalletizer_interfaces:/home/lanea/ros2_ws/install/pro450_moveit2:/home/lanea/ros2_ws/install/mycobot_pro450_interfaces:/home/lanea/ros2_ws/install/mycobot_interfaces:/home/lanea/ros2_ws/install/mycobot_630_moveit2:/home/lanea/ros2_ws/install/mycobot_280rdkx5_moveit2:/home/lanea/ros2_ws/install/mycobot_280arduino_moveit2:/home/lanea/ros2_ws/install/mycobot_280_moveit2:/home/lanea/ros2_ws/install/mecharm_interfaces PYTHONPATH=/home/lanea/ros2_ws/build/mypalletizer_communication/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/lanea/ros2_ws/install/mypalletizer_communication/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/lanea/ros2_ws/build/mypalletizer_communication/build --no-deps symlink_data
+[9.113s] running develop
+[10.206s] running egg_info
+[10.207s] writing mypalletizer_communication.egg-info/PKG-INFO
+[10.207s] writing dependency_links to mypalletizer_communication.egg-info/dependency_links.txt
+[10.208s] writing entry points to mypalletizer_communication.egg-info/entry_points.txt
+[10.209s] writing requirements to mypalletizer_communication.egg-info/requires.txt
+[10.210s] writing top-level names to mypalletizer_communication.egg-info/top_level.txt
+[10.215s] reading manifest file 'mypalletizer_communication.egg-info/SOURCES.txt'
+[10.217s] writing manifest file 'mypalletizer_communication.egg-info/SOURCES.txt'
+[10.235s] running build_ext
+[10.235s] Creating /home/lanea/ros2_ws/install/mypalletizer_communication/lib/python3.10/site-packages/mypalletizer-communication.egg-link (link to .)
+[10.237s] Installing mypalletizer_services script to /home/lanea/ros2_ws/install/mypalletizer_communication/lib/mypalletizer_communication
+[10.237s] Installing mypalletizer_topics script to /home/lanea/ros2_ws/install/mypalletizer_communication/lib/mypalletizer_communication
+[10.239s] Installing mypalletizer_topics_seeed script to /home/lanea/ros2_ws/install/mypalletizer_communication/lib/mypalletizer_communication
+[10.241s] 
+[10.242s] Installed /home/lanea/ros2_ws/build/mypalletizer_communication
+[10.242s] running symlink_data
+[10.615s] Invoked command in '/home/lanea/ros2_ws/build/mypalletizer_communication' returned '0': CMAKE_PREFIX_PATH=/home/lanea/ros2_ws/install/mypalletizer_interfaces:/home/lanea/ros2_ws/install/pro450_moveit2:/home/lanea/ros2_ws/install/mycobot_pro450_interfaces:/home/lanea/ros2_ws/install/mycobot_interfaces:/home/lanea/ros2_ws/install/mycobot_630_moveit2:/home/lanea/ros2_ws/install/mycobot_280rdkx5_moveit2:/home/lanea/ros2_ws/install/mycobot_280arduino_moveit2:/home/lanea/ros2_ws/install/mycobot_280_moveit2:/home/lanea/ros2_ws/install/mecharm_interfaces PYTHONPATH=/home/lanea/ros2_ws/build/mypalletizer_communication/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/lanea/ros2_ws/install/mypalletizer_communication/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/lanea/ros2_ws/build/mypalletizer_communication/build --no-deps symlink_data

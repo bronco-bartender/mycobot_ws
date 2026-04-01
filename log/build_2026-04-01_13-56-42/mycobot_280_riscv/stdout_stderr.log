@@ -1,0 +1,22 @@
+running develop
+running egg_info
+writing mycobot_280_riscv.egg-info/PKG-INFO
+writing dependency_links to mycobot_280_riscv.egg-info/dependency_links.txt
+writing entry points to mycobot_280_riscv.egg-info/entry_points.txt
+writing requirements to mycobot_280_riscv.egg-info/requires.txt
+writing top-level names to mycobot_280_riscv.egg-info/top_level.txt
+reading manifest file 'mycobot_280_riscv.egg-info/SOURCES.txt'
+writing manifest file 'mycobot_280_riscv.egg-info/SOURCES.txt'
+running build_ext
+Creating /home/lanea/ros2_ws/install/mycobot_280_riscv/lib/python3.10/site-packages/mycobot-280-riscv.egg-link (link to .)
+Installing camera_display script to /home/lanea/ros2_ws/install/mycobot_280_riscv/lib/mycobot_280_riscv
+Installing follow_display script to /home/lanea/ros2_ws/install/mycobot_280_riscv/lib/mycobot_280_riscv
+Installing listen_real script to /home/lanea/ros2_ws/install/mycobot_280_riscv/lib/mycobot_280_riscv
+Installing listen_real_service script to /home/lanea/ros2_ws/install/mycobot_280_riscv/lib/mycobot_280_riscv
+Installing opencv_camera script to /home/lanea/ros2_ws/install/mycobot_280_riscv/lib/mycobot_280_riscv
+Installing simple_gui script to /home/lanea/ros2_ws/install/mycobot_280_riscv/lib/mycobot_280_riscv
+Installing slider_control script to /home/lanea/ros2_ws/install/mycobot_280_riscv/lib/mycobot_280_riscv
+Installing teleop_keyboard script to /home/lanea/ros2_ws/install/mycobot_280_riscv/lib/mycobot_280_riscv
+
+Installed /home/lanea/ros2_ws/build/mycobot_280_riscv
+running symlink_data

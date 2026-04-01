@@ -1,0 +1,21 @@
+[6.614s] Invoking command in '/home/lanea/ros2_ws/build/mycobot_communication': AMENT_PREFIX_PATH=/home/lanea/ros2_ws/install/mycobot_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/lanea/ros2_ws/install/mycobot_interfaces LD_LIBRARY_PATH=/home/lanea/ros2_ws/install/mycobot_interfaces/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/lanea/ros2_ws/build/mycobot_communication/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/lanea/ros2_ws/install/mycobot_communication/lib/python3.10/site-packages:/home/lanea/ros2_ws/install/mycobot_interfaces/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/lanea/ros2_ws/build/mycobot_communication/build --no-deps symlink_data
+[7.322s] running develop
+[7.969s] running egg_info
+[7.969s] writing mycobot_communication.egg-info/PKG-INFO
+[7.971s] writing dependency_links to mycobot_communication.egg-info/dependency_links.txt
+[7.972s] writing entry points to mycobot_communication.egg-info/entry_points.txt
+[7.972s] writing requirements to mycobot_communication.egg-info/requires.txt
+[7.973s] writing top-level names to mycobot_communication.egg-info/top_level.txt
+[7.983s] reading manifest file 'mycobot_communication.egg-info/SOURCES.txt'
+[7.989s] writing manifest file 'mycobot_communication.egg-info/SOURCES.txt'
+[7.998s] running build_ext
+[7.998s] Creating /home/lanea/ros2_ws/install/mycobot_communication/lib/python3.10/site-packages/mycobot-communication.egg-link (link to .)
+[8.004s] Installing mycobot_services script to /home/lanea/ros2_ws/install/mycobot_communication/lib/mycobot_communication
+[8.012s] Installing mycobot_topics script to /home/lanea/ros2_ws/install/mycobot_communication/lib/mycobot_communication
+[8.014s] Installing mycobot_topics_jsnn script to /home/lanea/ros2_ws/install/mycobot_communication/lib/mycobot_communication
+[8.014s] Installing mycobot_topics_pi script to /home/lanea/ros2_ws/install/mycobot_communication/lib/mycobot_communication
+[8.015s] Installing mycobot_topics_seeed script to /home/lanea/ros2_ws/install/mycobot_communication/lib/mycobot_communication
+[8.015s] 
+[8.015s] Installed /home/lanea/ros2_ws/build/mycobot_communication
+[8.016s] running symlink_data
+[8.454s] Invoked command in '/home/lanea/ros2_ws/build/mycobot_communication' returned '0': AMENT_PREFIX_PATH=/home/lanea/ros2_ws/install/mycobot_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/lanea/ros2_ws/install/mycobot_interfaces LD_LIBRARY_PATH=/home/lanea/ros2_ws/install/mycobot_interfaces/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/lanea/ros2_ws/build/mycobot_communication/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/lanea/ros2_ws/install/mycobot_communication/lib/python3.10/site-packages:/home/lanea/ros2_ws/install/mycobot_interfaces/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/lanea/ros2_ws/build/mycobot_communication/build --no-deps symlink_data

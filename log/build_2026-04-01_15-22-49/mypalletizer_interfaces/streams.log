@@ -1,0 +1,321 @@
+[0.813s] Invoking command in '/home/lanea/ros2_ws/build/mypalletizer_interfaces': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/lanea/ros2_ws/install/ultraarm:/home/lanea/ros2_ws/install/pro450_moveit2_control:/home/lanea/ros2_ws/install/mypalletizer_communication:/home/lanea/ros2_ws/install/mypalletizer_260_pi:/home/lanea/ros2_ws/install/mypalletizer_260:/home/lanea/ros2_ws/install/mycobot_pro_450:/home/lanea/ros2_ws/install/myarm_m750:/home/lanea/ros2_ws/install/myarm_c650:/home/lanea/ros2_ws/install/mycobot_communication:/home/lanea/ros2_ws/install/mecharm_communication:/home/lanea/ros2_ws/install/mycobot_630:/home/lanea/ros2_ws/install/mycobot_600:/home/lanea/ros2_ws/install/mycobot_320pi:/home/lanea/ros2_ws/install/mycobot_320_riscv:/home/lanea/ros2_ws/install/mycobot_320:/home/lanea/ros2_ws/install/mycobot_280pi:/home/lanea/ros2_ws/install/mycobot_280jn:/home/lanea/ros2_ws/install/mycobot_280_x3pi:/home/lanea/ros2_ws/install/mycobot_280_riscv:/home/lanea/ros2_ws/install/mycobot_280_rdkx5:/home/lanea/ros2_ws/install/mycobot_280_moveit2_control:/home/lanea/ros2_ws/install/mycobot_280_arduino:/home/lanea/ros2_ws/install/mycobot_280:/home/lanea/ros2_ws/install/mybuddy:/home/lanea/ros2_ws/install/myarm_300:/home/lanea/ros2_ws/install/mecharm_pi:/home/lanea/ros2_ws/install/mecharm:/home/lanea/ros2_ws/install/mycobot_description:/opt/ros/humble /usr/bin/cmake --build /home/lanea/ros2_ws/build/mypalletizer_interfaces -- -j12 -l12
+[0.935s] [  0%] Built target mypalletizer_interfaces__cpp
+[0.940s] [  0%] Built target ament_cmake_python_symlink_mypalletizer_interfaces
+[0.955s] [ 12%] Built target mypalletizer_interfaces__rosidl_generator_c
+[1.045s] [ 23%] Built target mypalletizer_interfaces__rosidl_typesupport_fastrtps_cpp
+[1.076s] [ 35%] Built target mypalletizer_interfaces__rosidl_typesupport_introspection_c
+[1.076s] [ 47%] Built target mypalletizer_interfaces__rosidl_typesupport_cpp
+[1.083s] [ 59%] Built target mypalletizer_interfaces__rosidl_typesupport_introspection_cpp
+[1.097s] [ 71%] Built target mypalletizer_interfaces__rosidl_typesupport_c
+[1.108s] [ 83%] Built target mypalletizer_interfaces__rosidl_typesupport_fastrtps_c
+[1.168s] [ 83%] Built target mypalletizer_interfaces
+[1.205s] [ 84%] Built target mypalletizer_interfaces__py
+[1.278s] [ 95%] Built target mypalletizer_interfaces__rosidl_generator_py
+[1.344s] [ 96%] Built target mypalletizer_interfaces__rosidl_typesupport_c__pyext
+[1.346s] [ 98%] Built target mypalletizer_interfaces__rosidl_typesupport_introspection_c__pyext
+[1.352s] [100%] Built target mypalletizer_interfaces__rosidl_typesupport_fastrtps_c__pyext
+[1.576s] running egg_info
+[1.577s] writing mypalletizer_interfaces.egg-info/PKG-INFO
+[1.578s] writing dependency_links to mypalletizer_interfaces.egg-info/dependency_links.txt
+[1.578s] writing top-level names to mypalletizer_interfaces.egg-info/top_level.txt
+[1.583s] reading manifest file 'mypalletizer_interfaces.egg-info/SOURCES.txt'
+[1.584s] writing manifest file 'mypalletizer_interfaces.egg-info/SOURCES.txt'
+[1.661s] [100%] Built target ament_cmake_python_build_mypalletizer_interfaces_egg
+[1.677s] Invoked command in '/home/lanea/ros2_ws/build/mypalletizer_interfaces' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/lanea/ros2_ws/install/ultraarm:/home/lanea/ros2_ws/install/pro450_moveit2_control:/home/lanea/ros2_ws/install/mypalletizer_communication:/home/lanea/ros2_ws/install/mypalletizer_260_pi:/home/lanea/ros2_ws/install/mypalletizer_260:/home/lanea/ros2_ws/install/mycobot_pro_450:/home/lanea/ros2_ws/install/myarm_m750:/home/lanea/ros2_ws/install/myarm_c650:/home/lanea/ros2_ws/install/mycobot_communication:/home/lanea/ros2_ws/install/mecharm_communication:/home/lanea/ros2_ws/install/mycobot_630:/home/lanea/ros2_ws/install/mycobot_600:/home/lanea/ros2_ws/install/mycobot_320pi:/home/lanea/ros2_ws/install/mycobot_320_riscv:/home/lanea/ros2_ws/install/mycobot_320:/home/lanea/ros2_ws/install/mycobot_280pi:/home/lanea/ros2_ws/install/mycobot_280jn:/home/lanea/ros2_ws/install/mycobot_280_x3pi:/home/lanea/ros2_ws/install/mycobot_280_riscv:/home/lanea/ros2_ws/install/mycobot_280_rdkx5:/home/lanea/ros2_ws/install/mycobot_280_moveit2_control:/home/lanea/ros2_ws/install/mycobot_280_arduino:/home/lanea/ros2_ws/install/mycobot_280:/home/lanea/ros2_ws/install/mybuddy:/home/lanea/ros2_ws/install/myarm_300:/home/lanea/ros2_ws/install/mecharm_pi:/home/lanea/ros2_ws/install/mecharm:/home/lanea/ros2_ws/install/mycobot_description:/opt/ros/humble /usr/bin/cmake --build /home/lanea/ros2_ws/build/mypalletizer_interfaces -- -j12 -l12
+[1.684s] Invoking command in '/home/lanea/ros2_ws/build/mypalletizer_interfaces': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/lanea/ros2_ws/install/ultraarm:/home/lanea/ros2_ws/install/pro450_moveit2_control:/home/lanea/ros2_ws/install/mypalletizer_communication:/home/lanea/ros2_ws/install/mypalletizer_260_pi:/home/lanea/ros2_ws/install/mypalletizer_260:/home/lanea/ros2_ws/install/mycobot_pro_450:/home/lanea/ros2_ws/install/myarm_m750:/home/lanea/ros2_ws/install/myarm_c650:/home/lanea/ros2_ws/install/mycobot_communication:/home/lanea/ros2_ws/install/mecharm_communication:/home/lanea/ros2_ws/install/mycobot_630:/home/lanea/ros2_ws/install/mycobot_600:/home/lanea/ros2_ws/install/mycobot_320pi:/home/lanea/ros2_ws/install/mycobot_320_riscv:/home/lanea/ros2_ws/install/mycobot_320:/home/lanea/ros2_ws/install/mycobot_280pi:/home/lanea/ros2_ws/install/mycobot_280jn:/home/lanea/ros2_ws/install/mycobot_280_x3pi:/home/lanea/ros2_ws/install/mycobot_280_riscv:/home/lanea/ros2_ws/install/mycobot_280_rdkx5:/home/lanea/ros2_ws/install/mycobot_280_moveit2_control:/home/lanea/ros2_ws/install/mycobot_280_arduino:/home/lanea/ros2_ws/install/mycobot_280:/home/lanea/ros2_ws/install/mybuddy:/home/lanea/ros2_ws/install/myarm_300:/home/lanea/ros2_ws/install/mecharm_pi:/home/lanea/ros2_ws/install/mecharm:/home/lanea/ros2_ws/install/mycobot_description:/opt/ros/humble /usr/bin/cmake --install /home/lanea/ros2_ws/build/mypalletizer_interfaces
+[1.720s] -- Install configuration: ""
+[1.728s] -- Execute custom install script
+[1.729s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mypalletizer_interfaces/share/ament_index/resource_index/rosidl_interfaces/mypalletizer_interfaces
+[1.729s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mypalletizer_interfaces/include/mypalletizer_interfaces/mypalletizer_interfaces/msg/detail/mypal_angles__functions.h
+[1.729s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mypalletizer_interfaces/include/mypalletizer_interfaces/mypalletizer_interfaces/msg/detail/mypal_angles__struct.h
+[1.731s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mypalletizer_interfaces/include/mypalletizer_interfaces/mypalletizer_interfaces/msg/detail/mypal_angles__type_support.h
+[1.732s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mypalletizer_interfaces/include/mypalletizer_interfaces/mypalletizer_interfaces/msg/detail/mypal_coords__functions.h
+[1.763s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mypalletizer_interfaces/include/mypalletizer_interfaces/mypalletizer_interfaces/msg/detail/mypal_coords__struct.h
+[1.767s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mypalletizer_interfaces/include/mypalletizer_interfaces/mypalletizer_interfaces/msg/detail/mypal_coords__type_support.h
+[1.769s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mypalletizer_interfaces/include/mypalletizer_interfaces/mypalletizer_interfaces/msg/detail/mypal_gripper_status__functions.h
+[1.773s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mypalletizer_interfaces/include/mypalletizer_interfaces/mypalletizer_interfaces/msg/detail/mypal_gripper_status__struct.h
+[1.774s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mypalletizer_interfaces/include/mypalletizer_interfaces/mypalletizer_interfaces/msg/detail/mypal_gripper_status__type_support.h
+[1.774s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mypalletizer_interfaces/include/mypalletizer_interfaces/mypalletizer_interfaces/msg/detail/mypal_pump_status__functions.h
+[1.786s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mypalletizer_interfaces/include/mypalletizer_interfaces/mypalletizer_interfaces/msg/detail/mypal_pump_status__struct.h
+[1.790s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mypalletizer_interfaces/include/mypalletizer_interfaces/mypalletizer_interfaces/msg/detail/mypal_pump_status__type_support.h
+[1.796s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mypalletizer_interfaces/include/mypalletizer_interfaces/mypalletizer_interfaces/msg/detail/mypal_set_angles__functions.h
+[1.802s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mypalletizer_interfaces/include/mypalletizer_interfaces/mypalletizer_interfaces/msg/detail/mypal_set_angles__struct.h
+[1.803s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mypalletizer_interfaces/include/mypalletizer_interfaces/mypalletizer_interfaces/msg/detail/mypal_set_angles__type_support.h
+[1.805s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mypalletizer_interfaces/include/mypalletizer_interfaces/mypalletizer_interfaces/msg/detail/mypal_set_coords__functions.h
+[1.806s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mypalletizer_interfaces/include/mypalletizer_interfaces/mypalletizer_interfaces/msg/detail/mypal_set_coords__struct.h
+[1.818s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mypalletizer_interfaces/include/mypalletizer_interfaces/mypalletizer_interfaces/msg/detail/mypal_set_coords__type_support.h
+[1.819s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mypalletizer_interfaces/include/mypalletizer_interfaces/mypalletizer_interfaces/msg/mypal_angles.h
+[1.826s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mypalletizer_interfaces/include/mypalletizer_interfaces/mypalletizer_interfaces/msg/mypal_coords.h
+[1.828s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mypalletizer_interfaces/include/mypalletizer_interfaces/mypalletizer_interfaces/msg/mypal_gripper_status.h
+[1.829s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mypalletizer_interfaces/include/mypalletizer_interfaces/mypalletizer_interfaces/msg/mypal_pump_status.h
+[1.832s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mypalletizer_interfaces/include/mypalletizer_interfaces/mypalletizer_interfaces/msg/mypal_set_angles.h
+[1.837s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mypalletizer_interfaces/include/mypalletizer_interfaces/mypalletizer_interfaces/msg/mypal_set_coords.h
+[1.838s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mypalletizer_interfaces/include/mypalletizer_interfaces/mypalletizer_interfaces/msg/rosidl_generator_c__visibility_control.h
+[1.840s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mypalletizer_interfaces/include/mypalletizer_interfaces/mypalletizer_interfaces/srv/detail/get_angles__functions.h
+[1.841s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mypalletizer_interfaces/include/mypalletizer_interfaces/mypalletizer_interfaces/srv/detail/get_angles__struct.h
+[1.849s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mypalletizer_interfaces/include/mypalletizer_interfaces/mypalletizer_interfaces/srv/detail/get_angles__type_support.h
+[1.849s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mypalletizer_interfaces/include/mypalletizer_interfaces/mypalletizer_interfaces/srv/detail/get_coords__functions.h
+[1.851s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mypalletizer_interfaces/include/mypalletizer_interfaces/mypalletizer_interfaces/srv/detail/get_coords__struct.h
+[1.868s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mypalletizer_interfaces/include/mypalletizer_interfaces/mypalletizer_interfaces/srv/detail/get_coords__type_support.h
+[1.869s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mypalletizer_interfaces/include/mypalletizer_interfaces/mypalletizer_interfaces/srv/detail/gripper_status__functions.h
+[1.870s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mypalletizer_interfaces/include/mypalletizer_interfaces/mypalletizer_interfaces/srv/detail/gripper_status__struct.h
+[1.870s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mypalletizer_interfaces/include/mypalletizer_interfaces/mypalletizer_interfaces/srv/detail/gripper_status__type_support.h
+[1.872s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mypalletizer_interfaces/include/mypalletizer_interfaces/mypalletizer_interfaces/srv/detail/pump_status__functions.h
+[1.876s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mypalletizer_interfaces/include/mypalletizer_interfaces/mypalletizer_interfaces/srv/detail/pump_status__struct.h
+[1.894s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mypalletizer_interfaces/include/mypalletizer_interfaces/mypalletizer_interfaces/srv/detail/pump_status__type_support.h
+[1.896s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mypalletizer_interfaces/include/mypalletizer_interfaces/mypalletizer_interfaces/srv/detail/set_angles__functions.h
+[1.899s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mypalletizer_interfaces/include/mypalletizer_interfaces/mypalletizer_interfaces/srv/detail/set_angles__struct.h
+[1.901s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mypalletizer_interfaces/include/mypalletizer_interfaces/mypalletizer_interfaces/srv/detail/set_angles__type_support.h
+[1.903s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mypalletizer_interfaces/include/mypalletizer_interfaces/mypalletizer_interfaces/srv/detail/set_coords__functions.h
+[1.906s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mypalletizer_interfaces/include/mypalletizer_interfaces/mypalletizer_interfaces/srv/detail/set_coords__struct.h
+[1.908s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mypalletizer_interfaces/include/mypalletizer_interfaces/mypalletizer_interfaces/srv/detail/set_coords__type_support.h
+[1.909s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mypalletizer_interfaces/include/mypalletizer_interfaces/mypalletizer_interfaces/srv/get_angles.h
+[1.913s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mypalletizer_interfaces/include/mypalletizer_interfaces/mypalletizer_interfaces/srv/get_coords.h
+[1.914s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mypalletizer_interfaces/include/mypalletizer_interfaces/mypalletizer_interfaces/srv/gripper_status.h
+[1.915s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mypalletizer_interfaces/include/mypalletizer_interfaces/mypalletizer_interfaces/srv/pump_status.h
+[1.916s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mypalletizer_interfaces/include/mypalletizer_interfaces/mypalletizer_interfaces/srv/set_angles.h
+[1.919s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mypalletizer_interfaces/include/mypalletizer_interfaces/mypalletizer_interfaces/srv/set_coords.h
+[1.925s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mypalletizer_interfaces/share/mypalletizer_interfaces/environment/library_path.sh
+[1.931s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mypalletizer_interfaces/share/mypalletizer_interfaces/environment/library_path.dsv
+[1.937s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mypalletizer_interfaces/include/mypalletizer_interfaces/mypalletizer_interfaces/msg/detail/mypal_angles__rosidl_typesupport_fastrtps_c.h
+[1.945s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mypalletizer_interfaces/include/mypalletizer_interfaces/mypalletizer_interfaces/msg/detail/mypal_coords__rosidl_typesupport_fastrtps_c.h
+[1.946s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mypalletizer_interfaces/include/mypalletizer_interfaces/mypalletizer_interfaces/msg/detail/mypal_gripper_status__rosidl_typesupport_fastrtps_c.h
+[1.947s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mypalletizer_interfaces/include/mypalletizer_interfaces/mypalletizer_interfaces/msg/detail/mypal_pump_status__rosidl_typesupport_fastrtps_c.h
+[1.950s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mypalletizer_interfaces/include/mypalletizer_interfaces/mypalletizer_interfaces/msg/detail/mypal_set_angles__rosidl_typesupport_fastrtps_c.h
+[1.951s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mypalletizer_interfaces/include/mypalletizer_interfaces/mypalletizer_interfaces/msg/detail/mypal_set_coords__rosidl_typesupport_fastrtps_c.h
+[1.951s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mypalletizer_interfaces/include/mypalletizer_interfaces/mypalletizer_interfaces/msg/rosidl_typesupport_fastrtps_c__visibility_control.h
+[1.954s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mypalletizer_interfaces/include/mypalletizer_interfaces/mypalletizer_interfaces/srv/detail/get_angles__rosidl_typesupport_fastrtps_c.h
+[1.955s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mypalletizer_interfaces/include/mypalletizer_interfaces/mypalletizer_interfaces/srv/detail/get_coords__rosidl_typesupport_fastrtps_c.h
+[1.957s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mypalletizer_interfaces/include/mypalletizer_interfaces/mypalletizer_interfaces/srv/detail/gripper_status__rosidl_typesupport_fastrtps_c.h
+[1.976s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mypalletizer_interfaces/include/mypalletizer_interfaces/mypalletizer_interfaces/srv/detail/pump_status__rosidl_typesupport_fastrtps_c.h
+[1.981s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mypalletizer_interfaces/include/mypalletizer_interfaces/mypalletizer_interfaces/srv/detail/set_angles__rosidl_typesupport_fastrtps_c.h
+[1.982s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mypalletizer_interfaces/include/mypalletizer_interfaces/mypalletizer_interfaces/srv/detail/set_coords__rosidl_typesupport_fastrtps_c.h
+[1.983s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mypalletizer_interfaces/include/mypalletizer_interfaces/mypalletizer_interfaces/msg/detail/mypal_angles__rosidl_typesupport_introspection_c.h
+[1.995s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mypalletizer_interfaces/include/mypalletizer_interfaces/mypalletizer_interfaces/msg/detail/mypal_coords__rosidl_typesupport_introspection_c.h
+[1.995s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mypalletizer_interfaces/include/mypalletizer_interfaces/mypalletizer_interfaces/msg/detail/mypal_gripper_status__rosidl_typesupport_introspection_c.h
+[1.996s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mypalletizer_interfaces/include/mypalletizer_interfaces/mypalletizer_interfaces/msg/detail/mypal_pump_status__rosidl_typesupport_introspection_c.h
+[1.997s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mypalletizer_interfaces/include/mypalletizer_interfaces/mypalletizer_interfaces/msg/detail/mypal_set_angles__rosidl_typesupport_introspection_c.h
+[1.997s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mypalletizer_interfaces/include/mypalletizer_interfaces/mypalletizer_interfaces/msg/detail/mypal_set_coords__rosidl_typesupport_introspection_c.h
+[1.997s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mypalletizer_interfaces/include/mypalletizer_interfaces/mypalletizer_interfaces/msg/rosidl_typesupport_introspection_c__visibility_control.h
+[1.997s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mypalletizer_interfaces/include/mypalletizer_interfaces/mypalletizer_interfaces/srv/detail/get_angles__rosidl_typesupport_introspection_c.h
+[1.998s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mypalletizer_interfaces/include/mypalletizer_interfaces/mypalletizer_interfaces/srv/detail/get_coords__rosidl_typesupport_introspection_c.h
+[1.999s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mypalletizer_interfaces/include/mypalletizer_interfaces/mypalletizer_interfaces/srv/detail/gripper_status__rosidl_typesupport_introspection_c.h
+[2.002s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mypalletizer_interfaces/include/mypalletizer_interfaces/mypalletizer_interfaces/srv/detail/pump_status__rosidl_typesupport_introspection_c.h
+[2.003s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mypalletizer_interfaces/include/mypalletizer_interfaces/mypalletizer_interfaces/srv/detail/set_angles__rosidl_typesupport_introspection_c.h
+[2.006s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mypalletizer_interfaces/include/mypalletizer_interfaces/mypalletizer_interfaces/srv/detail/set_coords__rosidl_typesupport_introspection_c.h
+[2.007s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mypalletizer_interfaces/include/mypalletizer_interfaces/mypalletizer_interfaces/msg/detail/mypal_angles__builder.hpp
+[2.011s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mypalletizer_interfaces/include/mypalletizer_interfaces/mypalletizer_interfaces/msg/detail/mypal_angles__struct.hpp
+[2.013s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mypalletizer_interfaces/include/mypalletizer_interfaces/mypalletizer_interfaces/msg/detail/mypal_angles__traits.hpp
+[2.014s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mypalletizer_interfaces/include/mypalletizer_interfaces/mypalletizer_interfaces/msg/detail/mypal_angles__type_support.hpp
+[2.015s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mypalletizer_interfaces/include/mypalletizer_interfaces/mypalletizer_interfaces/msg/detail/mypal_coords__builder.hpp
+[2.016s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mypalletizer_interfaces/include/mypalletizer_interfaces/mypalletizer_interfaces/msg/detail/mypal_coords__struct.hpp
+[2.017s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mypalletizer_interfaces/include/mypalletizer_interfaces/mypalletizer_interfaces/msg/detail/mypal_coords__traits.hpp
+[2.018s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mypalletizer_interfaces/include/mypalletizer_interfaces/mypalletizer_interfaces/msg/detail/mypal_coords__type_support.hpp
+[2.019s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mypalletizer_interfaces/include/mypalletizer_interfaces/mypalletizer_interfaces/msg/detail/mypal_gripper_status__builder.hpp
+[2.019s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mypalletizer_interfaces/include/mypalletizer_interfaces/mypalletizer_interfaces/msg/detail/mypal_gripper_status__struct.hpp
+[2.020s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mypalletizer_interfaces/include/mypalletizer_interfaces/mypalletizer_interfaces/msg/detail/mypal_gripper_status__traits.hpp
+[2.027s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mypalletizer_interfaces/include/mypalletizer_interfaces/mypalletizer_interfaces/msg/detail/mypal_gripper_status__type_support.hpp
+[2.028s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mypalletizer_interfaces/include/mypalletizer_interfaces/mypalletizer_interfaces/msg/detail/mypal_pump_status__builder.hpp
+[2.029s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mypalletizer_interfaces/include/mypalletizer_interfaces/mypalletizer_interfaces/msg/detail/mypal_pump_status__struct.hpp
+[2.031s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mypalletizer_interfaces/include/mypalletizer_interfaces/mypalletizer_interfaces/msg/detail/mypal_pump_status__traits.hpp
+[2.031s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mypalletizer_interfaces/include/mypalletizer_interfaces/mypalletizer_interfaces/msg/detail/mypal_pump_status__type_support.hpp
+[2.033s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mypalletizer_interfaces/include/mypalletizer_interfaces/mypalletizer_interfaces/msg/detail/mypal_set_angles__builder.hpp
+[2.033s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mypalletizer_interfaces/include/mypalletizer_interfaces/mypalletizer_interfaces/msg/detail/mypal_set_angles__struct.hpp
+[2.054s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mypalletizer_interfaces/include/mypalletizer_interfaces/mypalletizer_interfaces/msg/detail/mypal_set_angles__traits.hpp
+[2.064s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mypalletizer_interfaces/include/mypalletizer_interfaces/mypalletizer_interfaces/msg/detail/mypal_set_angles__type_support.hpp
+[2.065s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mypalletizer_interfaces/include/mypalletizer_interfaces/mypalletizer_interfaces/msg/detail/mypal_set_coords__builder.hpp
+[2.074s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mypalletizer_interfaces/include/mypalletizer_interfaces/mypalletizer_interfaces/msg/detail/mypal_set_coords__struct.hpp
+[2.074s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mypalletizer_interfaces/include/mypalletizer_interfaces/mypalletizer_interfaces/msg/detail/mypal_set_coords__traits.hpp
+[2.076s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mypalletizer_interfaces/include/mypalletizer_interfaces/mypalletizer_interfaces/msg/detail/mypal_set_coords__type_support.hpp
+[2.076s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mypalletizer_interfaces/include/mypalletizer_interfaces/mypalletizer_interfaces/msg/mypal_angles.hpp
+[2.093s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mypalletizer_interfaces/include/mypalletizer_interfaces/mypalletizer_interfaces/msg/mypal_coords.hpp
+[2.097s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mypalletizer_interfaces/include/mypalletizer_interfaces/mypalletizer_interfaces/msg/mypal_gripper_status.hpp
+[2.098s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mypalletizer_interfaces/include/mypalletizer_interfaces/mypalletizer_interfaces/msg/mypal_pump_status.hpp
+[2.098s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mypalletizer_interfaces/include/mypalletizer_interfaces/mypalletizer_interfaces/msg/mypal_set_angles.hpp
+[2.099s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mypalletizer_interfaces/include/mypalletizer_interfaces/mypalletizer_interfaces/msg/mypal_set_coords.hpp
+[2.100s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mypalletizer_interfaces/include/mypalletizer_interfaces/mypalletizer_interfaces/msg/rosidl_generator_cpp__visibility_control.hpp
+[2.101s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mypalletizer_interfaces/include/mypalletizer_interfaces/mypalletizer_interfaces/srv/detail/get_angles__builder.hpp
+[2.103s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mypalletizer_interfaces/include/mypalletizer_interfaces/mypalletizer_interfaces/srv/detail/get_angles__struct.hpp
+[2.107s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mypalletizer_interfaces/include/mypalletizer_interfaces/mypalletizer_interfaces/srv/detail/get_angles__traits.hpp
+[2.107s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mypalletizer_interfaces/include/mypalletizer_interfaces/mypalletizer_interfaces/srv/detail/get_angles__type_support.hpp
+[2.109s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mypalletizer_interfaces/include/mypalletizer_interfaces/mypalletizer_interfaces/srv/detail/get_coords__builder.hpp
+[2.109s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mypalletizer_interfaces/include/mypalletizer_interfaces/mypalletizer_interfaces/srv/detail/get_coords__struct.hpp
+[2.109s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mypalletizer_interfaces/include/mypalletizer_interfaces/mypalletizer_interfaces/srv/detail/get_coords__traits.hpp
+[2.115s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mypalletizer_interfaces/include/mypalletizer_interfaces/mypalletizer_interfaces/srv/detail/get_coords__type_support.hpp
+[2.116s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mypalletizer_interfaces/include/mypalletizer_interfaces/mypalletizer_interfaces/srv/detail/gripper_status__builder.hpp
+[2.116s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mypalletizer_interfaces/include/mypalletizer_interfaces/mypalletizer_interfaces/srv/detail/gripper_status__struct.hpp
+[2.116s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mypalletizer_interfaces/include/mypalletizer_interfaces/mypalletizer_interfaces/srv/detail/gripper_status__traits.hpp
+[2.116s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mypalletizer_interfaces/include/mypalletizer_interfaces/mypalletizer_interfaces/srv/detail/gripper_status__type_support.hpp
+[2.117s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mypalletizer_interfaces/include/mypalletizer_interfaces/mypalletizer_interfaces/srv/detail/pump_status__builder.hpp
+[2.117s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mypalletizer_interfaces/include/mypalletizer_interfaces/mypalletizer_interfaces/srv/detail/pump_status__struct.hpp
+[2.130s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mypalletizer_interfaces/include/mypalletizer_interfaces/mypalletizer_interfaces/srv/detail/pump_status__traits.hpp
+[2.133s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mypalletizer_interfaces/include/mypalletizer_interfaces/mypalletizer_interfaces/srv/detail/pump_status__type_support.hpp
+[2.133s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mypalletizer_interfaces/include/mypalletizer_interfaces/mypalletizer_interfaces/srv/detail/set_angles__builder.hpp
+[2.134s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mypalletizer_interfaces/include/mypalletizer_interfaces/mypalletizer_interfaces/srv/detail/set_angles__struct.hpp
+[2.135s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mypalletizer_interfaces/include/mypalletizer_interfaces/mypalletizer_interfaces/srv/detail/set_angles__traits.hpp
+[2.136s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mypalletizer_interfaces/include/mypalletizer_interfaces/mypalletizer_interfaces/srv/detail/set_angles__type_support.hpp
+[2.149s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mypalletizer_interfaces/include/mypalletizer_interfaces/mypalletizer_interfaces/srv/detail/set_coords__builder.hpp
+[2.156s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mypalletizer_interfaces/include/mypalletizer_interfaces/mypalletizer_interfaces/srv/detail/set_coords__struct.hpp
+[2.157s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mypalletizer_interfaces/include/mypalletizer_interfaces/mypalletizer_interfaces/srv/detail/set_coords__traits.hpp
+[2.159s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mypalletizer_interfaces/include/mypalletizer_interfaces/mypalletizer_interfaces/srv/detail/set_coords__type_support.hpp
+[2.173s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mypalletizer_interfaces/include/mypalletizer_interfaces/mypalletizer_interfaces/srv/get_angles.hpp
+[2.174s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mypalletizer_interfaces/include/mypalletizer_interfaces/mypalletizer_interfaces/srv/get_coords.hpp
+[2.175s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mypalletizer_interfaces/include/mypalletizer_interfaces/mypalletizer_interfaces/srv/gripper_status.hpp
+[2.177s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mypalletizer_interfaces/include/mypalletizer_interfaces/mypalletizer_interfaces/srv/pump_status.hpp
+[2.180s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mypalletizer_interfaces/include/mypalletizer_interfaces/mypalletizer_interfaces/srv/set_angles.hpp
+[2.181s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mypalletizer_interfaces/include/mypalletizer_interfaces/mypalletizer_interfaces/srv/set_coords.hpp
+[2.191s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mypalletizer_interfaces/include/mypalletizer_interfaces/mypalletizer_interfaces/msg/detail/mypal_angles__rosidl_typesupport_fastrtps_cpp.hpp
+[2.191s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mypalletizer_interfaces/include/mypalletizer_interfaces/mypalletizer_interfaces/msg/detail/mypal_coords__rosidl_typesupport_fastrtps_cpp.hpp
+[2.191s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mypalletizer_interfaces/include/mypalletizer_interfaces/mypalletizer_interfaces/msg/detail/mypal_gripper_status__rosidl_typesupport_fastrtps_cpp.hpp
+[2.191s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mypalletizer_interfaces/include/mypalletizer_interfaces/mypalletizer_interfaces/msg/detail/mypal_pump_status__rosidl_typesupport_fastrtps_cpp.hpp
+[2.197s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mypalletizer_interfaces/include/mypalletizer_interfaces/mypalletizer_interfaces/msg/detail/mypal_set_angles__rosidl_typesupport_fastrtps_cpp.hpp
+[2.198s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mypalletizer_interfaces/include/mypalletizer_interfaces/mypalletizer_interfaces/msg/detail/mypal_set_coords__rosidl_typesupport_fastrtps_cpp.hpp
+[2.199s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mypalletizer_interfaces/include/mypalletizer_interfaces/mypalletizer_interfaces/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h
+[2.207s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mypalletizer_interfaces/include/mypalletizer_interfaces/mypalletizer_interfaces/srv/detail/get_angles__rosidl_typesupport_fastrtps_cpp.hpp
+[2.214s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mypalletizer_interfaces/include/mypalletizer_interfaces/mypalletizer_interfaces/srv/detail/get_coords__rosidl_typesupport_fastrtps_cpp.hpp
+[2.215s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mypalletizer_interfaces/include/mypalletizer_interfaces/mypalletizer_interfaces/srv/detail/gripper_status__rosidl_typesupport_fastrtps_cpp.hpp
+[2.218s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mypalletizer_interfaces/include/mypalletizer_interfaces/mypalletizer_interfaces/srv/detail/pump_status__rosidl_typesupport_fastrtps_cpp.hpp
+[2.219s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mypalletizer_interfaces/include/mypalletizer_interfaces/mypalletizer_interfaces/srv/detail/set_angles__rosidl_typesupport_fastrtps_cpp.hpp
+[2.220s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mypalletizer_interfaces/include/mypalletizer_interfaces/mypalletizer_interfaces/srv/detail/set_coords__rosidl_typesupport_fastrtps_cpp.hpp
+[2.221s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mypalletizer_interfaces/include/mypalletizer_interfaces/mypalletizer_interfaces/msg/detail/mypal_angles__rosidl_typesupport_introspection_cpp.hpp
+[2.223s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mypalletizer_interfaces/include/mypalletizer_interfaces/mypalletizer_interfaces/msg/detail/mypal_coords__rosidl_typesupport_introspection_cpp.hpp
+[2.224s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mypalletizer_interfaces/include/mypalletizer_interfaces/mypalletizer_interfaces/msg/detail/mypal_gripper_status__rosidl_typesupport_introspection_cpp.hpp
+[2.225s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mypalletizer_interfaces/include/mypalletizer_interfaces/mypalletizer_interfaces/msg/detail/mypal_pump_status__rosidl_typesupport_introspection_cpp.hpp
+[2.227s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mypalletizer_interfaces/include/mypalletizer_interfaces/mypalletizer_interfaces/msg/detail/mypal_set_angles__rosidl_typesupport_introspection_cpp.hpp
+[2.230s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mypalletizer_interfaces/include/mypalletizer_interfaces/mypalletizer_interfaces/msg/detail/mypal_set_coords__rosidl_typesupport_introspection_cpp.hpp
+[2.233s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mypalletizer_interfaces/include/mypalletizer_interfaces/mypalletizer_interfaces/srv/detail/get_angles__rosidl_typesupport_introspection_cpp.hpp
+[2.234s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mypalletizer_interfaces/include/mypalletizer_interfaces/mypalletizer_interfaces/srv/detail/get_coords__rosidl_typesupport_introspection_cpp.hpp
+[2.236s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mypalletizer_interfaces/include/mypalletizer_interfaces/mypalletizer_interfaces/srv/detail/gripper_status__rosidl_typesupport_introspection_cpp.hpp
+[2.237s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mypalletizer_interfaces/include/mypalletizer_interfaces/mypalletizer_interfaces/srv/detail/pump_status__rosidl_typesupport_introspection_cpp.hpp
+[2.238s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mypalletizer_interfaces/include/mypalletizer_interfaces/mypalletizer_interfaces/srv/detail/set_angles__rosidl_typesupport_introspection_cpp.hpp
+[2.239s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mypalletizer_interfaces/include/mypalletizer_interfaces/mypalletizer_interfaces/srv/detail/set_coords__rosidl_typesupport_introspection_cpp.hpp
+[2.255s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mypalletizer_interfaces/share/mypalletizer_interfaces/environment/pythonpath.sh
+[2.256s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mypalletizer_interfaces/share/mypalletizer_interfaces/environment/pythonpath.dsv
+[2.256s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mypalletizer_interfaces/local/lib/python3.10/dist-packages/mypalletizer_interfaces-0.0.0-py3.10.egg-info/PKG-INFO
+[2.256s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mypalletizer_interfaces/local/lib/python3.10/dist-packages/mypalletizer_interfaces-0.0.0-py3.10.egg-info/SOURCES.txt
+[2.256s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mypalletizer_interfaces/local/lib/python3.10/dist-packages/mypalletizer_interfaces-0.0.0-py3.10.egg-info/dependency_links.txt
+[2.258s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mypalletizer_interfaces/local/lib/python3.10/dist-packages/mypalletizer_interfaces-0.0.0-py3.10.egg-info/top_level.txt
+[2.274s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mypalletizer_interfaces/local/lib/python3.10/dist-packages/mypalletizer_interfaces/__init__.py
+[2.275s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mypalletizer_interfaces/local/lib/python3.10/dist-packages/mypalletizer_interfaces/_mypalletizer_interfaces_s.ep.rosidl_typesupport_c.c
+[2.275s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mypalletizer_interfaces/local/lib/python3.10/dist-packages/mypalletizer_interfaces/_mypalletizer_interfaces_s.ep.rosidl_typesupport_fastrtps_c.c
+[2.275s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mypalletizer_interfaces/local/lib/python3.10/dist-packages/mypalletizer_interfaces/_mypalletizer_interfaces_s.ep.rosidl_typesupport_introspection_c.c
+[2.277s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mypalletizer_interfaces/local/lib/python3.10/dist-packages/mypalletizer_interfaces/libmypalletizer_interfaces__rosidl_generator_py.so
+[2.277s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mypalletizer_interfaces/local/lib/python3.10/dist-packages/mypalletizer_interfaces/msg/__init__.py
+[2.280s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mypalletizer_interfaces/local/lib/python3.10/dist-packages/mypalletizer_interfaces/msg/_mypal_angles.py
+[2.281s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mypalletizer_interfaces/local/lib/python3.10/dist-packages/mypalletizer_interfaces/msg/_mypal_angles_s.c
+[2.296s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mypalletizer_interfaces/local/lib/python3.10/dist-packages/mypalletizer_interfaces/msg/_mypal_coords.py
+[2.296s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mypalletizer_interfaces/local/lib/python3.10/dist-packages/mypalletizer_interfaces/msg/_mypal_coords_s.c
+[2.297s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mypalletizer_interfaces/local/lib/python3.10/dist-packages/mypalletizer_interfaces/msg/_mypal_gripper_status.py
+[2.297s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mypalletizer_interfaces/local/lib/python3.10/dist-packages/mypalletizer_interfaces/msg/_mypal_gripper_status_s.c
+[2.297s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mypalletizer_interfaces/local/lib/python3.10/dist-packages/mypalletizer_interfaces/msg/_mypal_pump_status.py
+[2.297s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mypalletizer_interfaces/local/lib/python3.10/dist-packages/mypalletizer_interfaces/msg/_mypal_pump_status_s.c
+[2.298s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mypalletizer_interfaces/local/lib/python3.10/dist-packages/mypalletizer_interfaces/msg/_mypal_set_angles.py
+[2.298s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mypalletizer_interfaces/local/lib/python3.10/dist-packages/mypalletizer_interfaces/msg/_mypal_set_angles_s.c
+[2.298s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mypalletizer_interfaces/local/lib/python3.10/dist-packages/mypalletizer_interfaces/msg/_mypal_set_coords.py
+[2.298s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mypalletizer_interfaces/local/lib/python3.10/dist-packages/mypalletizer_interfaces/msg/_mypal_set_coords_s.c
+[2.298s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mypalletizer_interfaces/local/lib/python3.10/dist-packages/mypalletizer_interfaces/mypalletizer_interfaces_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so
+[2.298s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mypalletizer_interfaces/local/lib/python3.10/dist-packages/mypalletizer_interfaces/mypalletizer_interfaces_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so
+[2.298s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mypalletizer_interfaces/local/lib/python3.10/dist-packages/mypalletizer_interfaces/mypalletizer_interfaces_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so
+[2.299s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mypalletizer_interfaces/local/lib/python3.10/dist-packages/mypalletizer_interfaces/srv/__init__.py
+[2.299s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mypalletizer_interfaces/local/lib/python3.10/dist-packages/mypalletizer_interfaces/srv/_get_angles.py
+[2.299s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mypalletizer_interfaces/local/lib/python3.10/dist-packages/mypalletizer_interfaces/srv/_get_angles_s.c
+[2.299s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mypalletizer_interfaces/local/lib/python3.10/dist-packages/mypalletizer_interfaces/srv/_get_coords.py
+[2.299s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mypalletizer_interfaces/local/lib/python3.10/dist-packages/mypalletizer_interfaces/srv/_get_coords_s.c
+[2.299s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mypalletizer_interfaces/local/lib/python3.10/dist-packages/mypalletizer_interfaces/srv/_gripper_status.py
+[2.299s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mypalletizer_interfaces/local/lib/python3.10/dist-packages/mypalletizer_interfaces/srv/_gripper_status_s.c
+[2.300s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mypalletizer_interfaces/local/lib/python3.10/dist-packages/mypalletizer_interfaces/srv/_pump_status.py
+[2.300s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mypalletizer_interfaces/local/lib/python3.10/dist-packages/mypalletizer_interfaces/srv/_pump_status_s.c
+[2.300s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mypalletizer_interfaces/local/lib/python3.10/dist-packages/mypalletizer_interfaces/srv/_set_angles.py
+[2.300s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mypalletizer_interfaces/local/lib/python3.10/dist-packages/mypalletizer_interfaces/srv/_set_angles_s.c
+[2.300s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mypalletizer_interfaces/local/lib/python3.10/dist-packages/mypalletizer_interfaces/srv/_set_coords.py
+[2.301s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mypalletizer_interfaces/local/lib/python3.10/dist-packages/mypalletizer_interfaces/srv/_set_coords_s.c
+[2.301s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mypalletizer_interfaces/local/lib/python3.10/dist-packages/mypalletizer_interfaces/mypalletizer_interfaces_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so
+[2.303s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mypalletizer_interfaces/local/lib/python3.10/dist-packages/mypalletizer_interfaces/mypalletizer_interfaces_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so
+[2.308s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mypalletizer_interfaces/local/lib/python3.10/dist-packages/mypalletizer_interfaces/mypalletizer_interfaces_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so
+[2.315s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mypalletizer_interfaces/share/mypalletizer_interfaces/msg/MypalAngles.idl
+[2.320s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mypalletizer_interfaces/share/mypalletizer_interfaces/msg/MypalCoords.idl
+[2.320s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mypalletizer_interfaces/share/mypalletizer_interfaces/msg/MypalSetAngles.idl
+[2.320s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mypalletizer_interfaces/share/mypalletizer_interfaces/msg/MypalSetCoords.idl
+[2.321s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mypalletizer_interfaces/share/mypalletizer_interfaces/msg/MypalGripperStatus.idl
+[2.322s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mypalletizer_interfaces/share/mypalletizer_interfaces/msg/MypalPumpStatus.idl
+[2.326s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mypalletizer_interfaces/share/mypalletizer_interfaces/srv/GetAngles.idl
+[2.327s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mypalletizer_interfaces/share/mypalletizer_interfaces/srv/SetAngles.idl
+[2.347s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mypalletizer_interfaces/share/mypalletizer_interfaces/srv/GetCoords.idl
+[2.348s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mypalletizer_interfaces/share/mypalletizer_interfaces/srv/SetCoords.idl
+[2.348s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mypalletizer_interfaces/share/mypalletizer_interfaces/srv/GripperStatus.idl
+[2.349s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mypalletizer_interfaces/share/mypalletizer_interfaces/srv/PumpStatus.idl
+[2.349s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mypalletizer_interfaces/share/mypalletizer_interfaces/msg/MypalAngles.msg
+[2.349s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mypalletizer_interfaces/share/mypalletizer_interfaces/msg/MypalCoords.msg
+[2.349s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mypalletizer_interfaces/share/mypalletizer_interfaces/msg/MypalSetAngles.msg
+[2.349s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mypalletizer_interfaces/share/mypalletizer_interfaces/msg/MypalSetCoords.msg
+[2.349s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mypalletizer_interfaces/share/mypalletizer_interfaces/msg/MypalGripperStatus.msg
+[2.349s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mypalletizer_interfaces/share/mypalletizer_interfaces/msg/MypalPumpStatus.msg
+[2.350s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mypalletizer_interfaces/share/mypalletizer_interfaces/srv/GetAngles.srv
+[2.350s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mypalletizer_interfaces/share/mypalletizer_interfaces/srv/GetAngles_Request.msg
+[2.350s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mypalletizer_interfaces/share/mypalletizer_interfaces/srv/GetAngles_Response.msg
+[2.350s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mypalletizer_interfaces/share/mypalletizer_interfaces/srv/SetAngles.srv
+[2.350s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mypalletizer_interfaces/share/mypalletizer_interfaces/srv/SetAngles_Request.msg
+[2.350s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mypalletizer_interfaces/share/mypalletizer_interfaces/srv/SetAngles_Response.msg
+[2.351s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mypalletizer_interfaces/share/mypalletizer_interfaces/srv/GetCoords.srv
+[2.357s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mypalletizer_interfaces/share/mypalletizer_interfaces/srv/GetCoords_Request.msg
+[2.370s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mypalletizer_interfaces/share/mypalletizer_interfaces/srv/GetCoords_Response.msg
+[2.370s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mypalletizer_interfaces/share/mypalletizer_interfaces/srv/SetCoords.srv
+[2.371s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mypalletizer_interfaces/share/mypalletizer_interfaces/srv/SetCoords_Request.msg
+[2.371s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mypalletizer_interfaces/share/mypalletizer_interfaces/srv/SetCoords_Response.msg
+[2.371s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mypalletizer_interfaces/share/mypalletizer_interfaces/srv/GripperStatus.srv
+[2.373s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mypalletizer_interfaces/share/mypalletizer_interfaces/srv/GripperStatus_Request.msg
+[2.382s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mypalletizer_interfaces/share/mypalletizer_interfaces/srv/GripperStatus_Response.msg
+[2.382s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mypalletizer_interfaces/share/mypalletizer_interfaces/srv/PumpStatus.srv
+[2.382s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mypalletizer_interfaces/share/mypalletizer_interfaces/srv/PumpStatus_Request.msg
+[2.382s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mypalletizer_interfaces/share/mypalletizer_interfaces/srv/PumpStatus_Response.msg
+[2.382s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mypalletizer_interfaces/share/ament_index/resource_index/package_run_dependencies/mypalletizer_interfaces
+[2.383s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mypalletizer_interfaces/share/ament_index/resource_index/parent_prefix_path/mypalletizer_interfaces
+[2.384s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mypalletizer_interfaces/share/mypalletizer_interfaces/environment/ament_prefix_path.sh
+[2.385s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mypalletizer_interfaces/share/mypalletizer_interfaces/environment/ament_prefix_path.dsv
+[2.386s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mypalletizer_interfaces/share/mypalletizer_interfaces/environment/path.sh
+[2.386s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mypalletizer_interfaces/share/mypalletizer_interfaces/environment/path.dsv
+[2.387s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mypalletizer_interfaces/share/mypalletizer_interfaces/local_setup.bash
+[2.388s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mypalletizer_interfaces/share/mypalletizer_interfaces/local_setup.sh
+[2.389s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mypalletizer_interfaces/share/mypalletizer_interfaces/local_setup.zsh
+[2.390s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mypalletizer_interfaces/share/mypalletizer_interfaces/local_setup.dsv
+[2.390s] -- Symlinking: /home/lanea/ros2_ws/install/mypalletizer_interfaces/share/mypalletizer_interfaces/package.dsv
+[2.441s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mypalletizer_interfaces/share/ament_index/resource_index/packages/mypalletizer_interfaces
+[2.442s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mypalletizer_interfaces/share/mypalletizer_interfaces/cmake/rosidl_cmake-extras.cmake
+[2.442s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mypalletizer_interfaces/share/mypalletizer_interfaces/cmake/ament_cmake_export_dependencies-extras.cmake
+[2.445s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mypalletizer_interfaces/share/mypalletizer_interfaces/cmake/ament_cmake_export_include_directories-extras.cmake
+[2.445s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mypalletizer_interfaces/share/mypalletizer_interfaces/cmake/ament_cmake_export_libraries-extras.cmake
+[2.445s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mypalletizer_interfaces/share/mypalletizer_interfaces/cmake/ament_cmake_export_targets-extras.cmake
+[2.446s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mypalletizer_interfaces/share/mypalletizer_interfaces/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake
+[2.446s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mypalletizer_interfaces/share/mypalletizer_interfaces/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake
+[2.447s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mypalletizer_interfaces/share/mypalletizer_interfaces/cmake/mypalletizer_interfacesConfig.cmake
+[2.447s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mypalletizer_interfaces/share/mypalletizer_interfaces/cmake/mypalletizer_interfacesConfig-version.cmake
+[2.448s] -- Up-to-date symlink: /home/lanea/ros2_ws/install/mypalletizer_interfaces/share/mypalletizer_interfaces/package.xml
+[2.450s] -- Up-to-date: /home/lanea/ros2_ws/install/mypalletizer_interfaces/lib/libmypalletizer_interfaces__rosidl_generator_c.so
+[2.452s] -- Up-to-date: /home/lanea/ros2_ws/install/mypalletizer_interfaces/lib/libmypalletizer_interfaces__rosidl_typesupport_fastrtps_c.so
+[2.454s] -- Up-to-date: /home/lanea/ros2_ws/install/mypalletizer_interfaces/lib/libmypalletizer_interfaces__rosidl_typesupport_introspection_c.so
+[2.455s] -- Up-to-date: /home/lanea/ros2_ws/install/mypalletizer_interfaces/lib/libmypalletizer_interfaces__rosidl_typesupport_c.so
+[2.455s] -- Up-to-date: /home/lanea/ros2_ws/install/mypalletizer_interfaces/lib/libmypalletizer_interfaces__rosidl_typesupport_fastrtps_cpp.so
+[2.471s] -- Up-to-date: /home/lanea/ros2_ws/install/mypalletizer_interfaces/lib/libmypalletizer_interfaces__rosidl_typesupport_introspection_cpp.so
+[2.473s] -- Up-to-date: /home/lanea/ros2_ws/install/mypalletizer_interfaces/lib/libmypalletizer_interfaces__rosidl_typesupport_cpp.so
+[2.511s] Listing '/home/lanea/ros2_ws/install/mypalletizer_interfaces/local/lib/python3.10/dist-packages/mypalletizer_interfaces'...
+[2.511s] Listing '/home/lanea/ros2_ws/install/mypalletizer_interfaces/local/lib/python3.10/dist-packages/mypalletizer_interfaces/msg'...
+[2.512s] Listing '/home/lanea/ros2_ws/install/mypalletizer_interfaces/local/lib/python3.10/dist-packages/mypalletizer_interfaces/srv'...
+[2.513s] -- Up-to-date: /home/lanea/ros2_ws/install/mypalletizer_interfaces/lib/libmypalletizer_interfaces__rosidl_generator_py.so
+[2.514s] -- Up-to-date: /home/lanea/ros2_ws/install/mypalletizer_interfaces/share/mypalletizer_interfaces/cmake/export_mypalletizer_interfaces__rosidl_generator_cExport.cmake
+[2.514s] -- Up-to-date: /home/lanea/ros2_ws/install/mypalletizer_interfaces/share/mypalletizer_interfaces/cmake/export_mypalletizer_interfaces__rosidl_generator_cExport-noconfig.cmake
+[2.514s] -- Up-to-date: /home/lanea/ros2_ws/install/mypalletizer_interfaces/share/mypalletizer_interfaces/cmake/export_mypalletizer_interfaces__rosidl_typesupport_fastrtps_cExport.cmake
+[2.514s] -- Up-to-date: /home/lanea/ros2_ws/install/mypalletizer_interfaces/share/mypalletizer_interfaces/cmake/export_mypalletizer_interfaces__rosidl_typesupport_fastrtps_cExport-noconfig.cmake
+[2.514s] -- Up-to-date: /home/lanea/ros2_ws/install/mypalletizer_interfaces/share/mypalletizer_interfaces/cmake/mypalletizer_interfaces__rosidl_typesupport_introspection_cExport.cmake
+[2.515s] -- Up-to-date: /home/lanea/ros2_ws/install/mypalletizer_interfaces/share/mypalletizer_interfaces/cmake/mypalletizer_interfaces__rosidl_typesupport_introspection_cExport-noconfig.cmake
+[2.515s] -- Up-to-date: /home/lanea/ros2_ws/install/mypalletizer_interfaces/share/mypalletizer_interfaces/cmake/mypalletizer_interfaces__rosidl_typesupport_cExport.cmake
+[2.515s] -- Up-to-date: /home/lanea/ros2_ws/install/mypalletizer_interfaces/share/mypalletizer_interfaces/cmake/mypalletizer_interfaces__rosidl_typesupport_cExport-noconfig.cmake
+[2.516s] -- Up-to-date: /home/lanea/ros2_ws/install/mypalletizer_interfaces/share/mypalletizer_interfaces/cmake/export_mypalletizer_interfaces__rosidl_generator_cppExport.cmake
+[2.516s] -- Up-to-date: /home/lanea/ros2_ws/install/mypalletizer_interfaces/share/mypalletizer_interfaces/cmake/export_mypalletizer_interfaces__rosidl_typesupport_fastrtps_cppExport.cmake
+[2.516s] -- Up-to-date: /home/lanea/ros2_ws/install/mypalletizer_interfaces/share/mypalletizer_interfaces/cmake/export_mypalletizer_interfaces__rosidl_typesupport_fastrtps_cppExport-noconfig.cmake
+[2.517s] -- Up-to-date: /home/lanea/ros2_ws/install/mypalletizer_interfaces/share/mypalletizer_interfaces/cmake/mypalletizer_interfaces__rosidl_typesupport_introspection_cppExport.cmake
+[2.518s] -- Up-to-date: /home/lanea/ros2_ws/install/mypalletizer_interfaces/share/mypalletizer_interfaces/cmake/mypalletizer_interfaces__rosidl_typesupport_introspection_cppExport-noconfig.cmake
+[2.519s] -- Up-to-date: /home/lanea/ros2_ws/install/mypalletizer_interfaces/share/mypalletizer_interfaces/cmake/mypalletizer_interfaces__rosidl_typesupport_cppExport.cmake
+[2.520s] -- Up-to-date: /home/lanea/ros2_ws/install/mypalletizer_interfaces/share/mypalletizer_interfaces/cmake/mypalletizer_interfaces__rosidl_typesupport_cppExport-noconfig.cmake
+[2.520s] -- Up-to-date: /home/lanea/ros2_ws/install/mypalletizer_interfaces/share/mypalletizer_interfaces/cmake/export_mypalletizer_interfaces__rosidl_generator_pyExport.cmake
+[2.520s] -- Up-to-date: /home/lanea/ros2_ws/install/mypalletizer_interfaces/share/mypalletizer_interfaces/cmake/export_mypalletizer_interfaces__rosidl_generator_pyExport-noconfig.cmake
+[2.686s] Invoked command in '/home/lanea/ros2_ws/build/mypalletizer_interfaces' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/lanea/ros2_ws/install/ultraarm:/home/lanea/ros2_ws/install/pro450_moveit2_control:/home/lanea/ros2_ws/install/mypalletizer_communication:/home/lanea/ros2_ws/install/mypalletizer_260_pi:/home/lanea/ros2_ws/install/mypalletizer_260:/home/lanea/ros2_ws/install/mycobot_pro_450:/home/lanea/ros2_ws/install/myarm_m750:/home/lanea/ros2_ws/install/myarm_c650:/home/lanea/ros2_ws/install/mycobot_communication:/home/lanea/ros2_ws/install/mecharm_communication:/home/lanea/ros2_ws/install/mycobot_630:/home/lanea/ros2_ws/install/mycobot_600:/home/lanea/ros2_ws/install/mycobot_320pi:/home/lanea/ros2_ws/install/mycobot_320_riscv:/home/lanea/ros2_ws/install/mycobot_320:/home/lanea/ros2_ws/install/mycobot_280pi:/home/lanea/ros2_ws/install/mycobot_280jn:/home/lanea/ros2_ws/install/mycobot_280_x3pi:/home/lanea/ros2_ws/install/mycobot_280_riscv:/home/lanea/ros2_ws/install/mycobot_280_rdkx5:/home/lanea/ros2_ws/install/mycobot_280_moveit2_control:/home/lanea/ros2_ws/install/mycobot_280_arduino:/home/lanea/ros2_ws/install/mycobot_280:/home/lanea/ros2_ws/install/mybuddy:/home/lanea/ros2_ws/install/myarm_300:/home/lanea/ros2_ws/install/mecharm_pi:/home/lanea/ros2_ws/install/mecharm:/home/lanea/ros2_ws/install/mycobot_description:/opt/ros/humble /usr/bin/cmake --install /home/lanea/ros2_ws/build/mypalletizer_interfaces
